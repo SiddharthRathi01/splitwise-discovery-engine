@@ -2,10 +2,12 @@
 
 An AI-powered discovery engine that reads public feedback about Splitwise and shared expenses and turns it into evidence a product team can act on: how people feel, what goes wrong when they add, split and settle expenses, and which product opportunities could raise the share of shared expenses that are **fully settled within 7 days of being added**. Every finding links back to the real review, comment or article behind it.
 
+[![Live app](https://img.shields.io/badge/Live%20app-splitwise--discovery.vercel.app-0e7c7b?style=for-the-badge)](https://splitwise-discovery.vercel.app)
+
 ## Explore the project
 | | |
 |---|---|
-| **Live app** | Link added after deployment: overview, analysis, AI Evidence Log, golden data set, workflow and Ask Questions |
+| **Live app** | [splitwise-discovery.vercel.app](https://splitwise-discovery.vercel.app): overview, analysis, AI Evidence Log, golden data set, workflow and Ask Questions |
 | **AI Evidence Log** | [Splitwise_AI_Evidence_Log.pdf](docs/Splitwise_AI_Evidence_Log.pdf): sources, how the engine works, validation, safeguards and limitations |
 | **Dataset** | [splitwise_discovery_master.csv](output/splitwise_discovery_master.csv): 2,837 public reviews, comments and articles, each with its source link |
 | **Golden data set** | [golden_data_set.csv](golden/golden_data_set.csv): 20 comments labelled by hand to test the engine |

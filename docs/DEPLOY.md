@@ -26,4 +26,4 @@ The whole product is one Vercel project: the built website (static files) and th
 - A function may run for at most 300 seconds (the Hobby plan maximum). Each AI request the site makes takes well under a minute, so a 300-review file is analysed as about 25 short requests.
 - The function's disk is read-only except `/tmp`, which is cleared when the function restarts. That is why nothing is stored.
 - Python functions are limited to 500 MB unzipped. The project is far below that.
-- This engine has not been deployed yet. The first deployment is the real test; the temporary-analysis flow has been tested locally with the live AI provider.
+- Live at https://splitwise-discovery.vercel.app. The temporary-analysis flow was tested locally with the live AI provider.
