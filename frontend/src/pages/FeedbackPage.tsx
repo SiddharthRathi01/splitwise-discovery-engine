@@ -14,8 +14,8 @@ const unhappy = (t: Theme) => t.sentiment.Negative.n + t.sentiment.Mixed.n;
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 const NOW = ["Loading the dataset", "Profiling the sources", "Reading how people feel", "Grouping reviews into themes", "Finding unmet needs and settling speed", "Ranking opportunities and checking quotes"];
 const STAGES = ["Load the dataset", "Profile the sources", "Read how people feel", "Group into themes", "Find unmet needs and settling speed", "Rank opportunities, check quotes"];
-// How long each step takes, in seconds. The whole run is about a minute so each step can be followed.
-const SECONDS = [9, 11, 12, 12, 10, 10];
+// How long each step takes, in seconds. The whole run takes about 85 seconds so each step can be followed.
+const SECONDS = [12, 15, 16, 16, 13, 13];
 
 interface Trust { validation: { quotes: { verified: number; total: number } } }
 interface RunData {
@@ -222,7 +222,7 @@ export default function FeedbackPage() {
         <div className="runcard__head">
           <div>
             <h3 className="gcard__title">{done ? "Run complete" : running ? `Running · step ${Math.min(active + 1, STAGES.length)} of ${STAGES.length}` : "Ready to run"}</h3>
-            <p className="gcard__sub">{done ? "The results are below. You can run it again." : "Press Fetch data. Six steps, from the dataset file to ranked opportunities, about a minute."}</p>
+            <p className="gcard__sub">{done ? "The results are below. You can run it again." : "Press Fetch data. Six steps, from the dataset file to ranked opportunities, about a minute and a half."}</p>
           </div>
           <span className={`livepill ${running ? "livepill--on" : done ? "livepill--done" : ""}`}>
             <i />{running && <b className="livepill__tag">LIVE</b>}{running ? `${NOW[Math.min(active, NOW.length - 1)]} · ${mmss(elapsed)}` : done ? `Done${elapsed ? ` in ${mmss(elapsed)}` : ""}` : "Not running"}
