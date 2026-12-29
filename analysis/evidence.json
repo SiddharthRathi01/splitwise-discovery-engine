@@ -1,7 +1,7 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-28T14:56:25+00:00",
- "count": 340,
+ "generated_at": "2026-12-29T13:01:23+00:00",
+ "count": 341,
  "note": "Every quote is a verbatim extract of the original text (whitespace-normalised; '…' marks a trimmed sentence). review_text is the full original text.",
  "evidence": [
   {
@@ -444,7 +444,8 @@
     "theme:T4",
     "subtheme:T4.awkward_ask",
     "opportunity:O1",
-    "segment:EXP_TRAVEL_STAYS_AND_TRANSPORT"
+    "segment:EXP_TRAVEL_STAYS_AND_TRANSPORT",
+    "segment:SRC_ARTICLES_AND_BLOGS"
    ],
    "themes": [
     "T3",
@@ -2208,7 +2209,9 @@
     "behaviour:Stays open",
     "question:Q2"
    ],
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "group_type": null,
    "settle_method": null
   },
@@ -2229,7 +2232,8 @@
    ],
    "themes": [
     "T2",
-    "T3"
+    "T3",
+    "T4"
    ],
    "group_type": null,
    "settle_method": null
@@ -2272,6 +2276,7 @@
    ],
    "themes": [
     "T2",
+    "T4",
     "T5"
    ],
    "group_type": "Friends (general)",
@@ -2337,7 +2342,8 @@
     "question:Q2"
    ],
    "themes": [
-    "T1"
+    "T1",
+    "T4"
    ],
    "group_type": "Friends (general)",
    "settle_method": null
@@ -2379,7 +2385,9 @@
     "behaviour:Stays open",
     "question:Q2"
    ],
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "group_type": null,
    "settle_method": null
   },
@@ -2399,7 +2407,9 @@
     "role:Chases or reminds",
     "question:Q2"
    ],
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "group_type": "Friends (general)",
    "settle_method": null
   },
@@ -2440,7 +2450,8 @@
     "question:Q2"
    ],
    "themes": [
-    "T3"
+    "T3",
+    "T4"
    ],
    "group_type": "Friends (general)",
    "settle_method": null
@@ -2482,7 +2493,9 @@
     "behaviour:Stays open",
     "question:Q2"
    ],
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "group_type": "Trips and holidays; Friends (general)",
    "settle_method": null
   },
@@ -2522,7 +2535,9 @@
     "behaviour:Stays open",
     "question:Q2"
    ],
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "group_type": null,
    "settle_method": null
   },
@@ -2541,7 +2556,9 @@
     "behaviour:Stays open",
     "question:Q2"
    ],
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "group_type": "Couples and partners",
    "settle_method": null
   },
@@ -2560,7 +2577,9 @@
     "behaviour:Stays open",
     "question:Q2"
    ],
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "group_type": "Flatmates and shared homes; Friends (general)",
    "settle_method": null
   },
@@ -2604,7 +2623,8 @@
     "question:Q2"
    ],
    "themes": [
-    "T1"
+    "T1",
+    "T4"
    ],
    "group_type": "Trips and holidays",
    "settle_method": null
@@ -2624,7 +2644,9 @@
     "behaviour:Stays open",
     "question:Q2"
    ],
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "group_type": "Trips and holidays; Flatmates and shared homes; Friends (general)",
    "settle_method": null
   },
@@ -2664,7 +2686,9 @@
     "behaviour:Stays open",
     "question:Q2"
    ],
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "group_type": "Trips and holidays; Friends (general)",
    "settle_method": null
   },
@@ -2682,7 +2706,6 @@
    "supports": [
     "behaviour:Stays open",
     "segment:GRP_FRIENDS_GENERAL",
-    "segment:SRC_REDDIT",
     "question:Q2"
    ],
    "themes": [
@@ -2729,7 +2752,9 @@
     "behaviour:Stays open",
     "question:Q2"
    ],
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "group_type": "Colleagues and office groups",
    "settle_method": null
   },
@@ -3018,7 +3043,9 @@
     "behaviour:Stays open",
     "question:Q3"
    ],
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "group_type": "Flatmates and shared homes; Friends (general)",
    "settle_method": null
   },
@@ -3038,7 +3065,8 @@
     "question:Q3"
    ],
    "themes": [
-    "T3"
+    "T3",
+    "T4"
    ],
    "group_type": null,
    "settle_method": "Recorded as paid in the app"
@@ -3148,7 +3176,8 @@
     "question:Q3"
    ],
    "themes": [
-    "T2"
+    "T2",
+    "T4"
    ],
    "group_type": "Friends (general)",
    "settle_method": null
@@ -3190,7 +3219,8 @@
     "question:Q3"
    ],
    "themes": [
-    "T2"
+    "T2",
+    "T4"
    ],
    "group_type": "Friends (general)",
    "settle_method": null
@@ -3321,7 +3351,9 @@
     "behaviour:Stays open",
     "question:Q3"
    ],
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "group_type": null,
    "settle_method": null
   },
@@ -3925,7 +3957,9 @@
     "behaviour:Stays open",
     "question:Q3"
    ],
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "group_type": null,
    "settle_method": null
   },
@@ -4087,7 +4121,9 @@
    "supports": [
     "alternative:A3"
    ],
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "group_type": "Trips and holidays; Flatmates and shared homes; Friends (general)",
    "settle_method": null
   },
@@ -4740,8 +4776,7 @@
    "review_text": "We transfer each share to one person and only after that bill is paid. Everyones fine with it, because nobody has to do any chasing and awkwardness is avoided.",
    "supports": [
     "need:N14",
-    "opportunity:O1",
-    "segment:SRC_REDDIT"
+    "opportunity:O1"
    ],
    "themes": [
     "T4"
@@ -5249,6 +5284,68 @@
   },
   {
    "evidence_id": "EV244",
+   "review_id": "AR-0075",
+   "original_review_id": "art_m00089",
+   "quote": "Social awkwardness is holding 46% of Brits from asking for their money back.",
+   "source": "Articles and blogs",
+   "source_url": "https://www.yahoo.com/now/one-in-four-brits-is-owed-money-by-a-friend-research-shows-092342822.html#:~:text=On%20average%20people%20are%20owed%2098%20Social",
+   "review_date": null,
+   "rating": null,
+   "sentiment_label": "Negative",
+   "review_text": "On average, people are owed £98. Social awkwardness is holding 46% of Brits from asking for their money back. And typically, they don’t ask for money they’re owed unless it’s over £15 for fear of appearing “cheap”.",
+   "supports": [
+    "segment:SRC_ARTICLES_AND_BLOGS",
+    "finding:F1"
+   ],
+   "themes": [
+    "T4"
+   ],
+   "group_type": null,
+   "settle_method": null
+  },
+  {
+   "evidence_id": "EV245",
+   "review_id": "RD-0021",
+   "original_review_id": "rd_002_21",
+   "quote": "Then the second time, i just made some excuse and someone else paid it I didn't pay back.",
+   "source": "Reddit",
+   "source_url": "https://www.reddit.com/r/Frugal_Ind/comments/1ynzna4/does_anyone_else_feel_this_way_about_splitting/",
+   "review_date": null,
+   "rating": null,
+   "sentiment_label": "Negative",
+   "review_text": "I remember one of the first time paid a bill in a casual get-together, no one returned it back. Then the second time, i just made some excuse and someone else paid it I didn't pay back. Now i rarely go out and only be with people who split properly or with those i know will repay me back someday. But most scenarios, i try to avoid paying the bill and just ask them to put it on Splitwise.",
+   "supports": [
+    "segment:SRC_REDDIT",
+    "finding:F1"
+   ],
+   "themes": [
+    "T4"
+   ],
+   "group_type": null,
+   "settle_method": null
+  },
+  {
+   "evidence_id": "EV246",
+   "review_id": "RD-0074",
+   "original_review_id": "rd_007_02",
+   "quote": "Asking them the money right away doesn't feel right but they haven't paid me since a week.",
+   "source": "Reddit",
+   "source_url": "https://www.reddit.com/r/india/comments/11800op/colleagues_not_paying_me_back/",
+   "review_date": null,
+   "rating": null,
+   "sentiment_label": "Negative",
+   "review_text": "Asking them the money right away doesn't feel right but they haven't paid me since a week. You're probably not going to see that money till they get their next salary. You might still not see that money cause they know you're letting them get away with it.",
+   "supports": [
+    "segment:SRC_REDDIT"
+   ],
+   "themes": [
+    "T4"
+   ],
+   "group_type": null,
+   "settle_method": null
+  },
+  {
+   "evidence_id": "EV247",
    "review_id": "GP-1507",
    "original_review_id": "gp_9225e27b988e9d",
    "quote": "I like this so far as I generally pay for my daughter on my card when we are out and she pays me back.",
@@ -5268,7 +5365,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV245",
+   "evidence_id": "EV248",
    "review_id": "YT-0018",
    "original_review_id": "yt_UgyfMeP_tORNV9dbZPN4AaABAg",
    "quote": "I typically pay for everything and they pay me back so I 'spend\" the entire expense and categorise to the Payee (e.g.",
@@ -5288,7 +5385,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV246",
+   "evidence_id": "EV249",
    "review_id": "GP-2318",
    "original_review_id": "gp_024bc8c9495da7",
    "quote": "Whether it’s splitting costs with friends or keeping track of purchases my siblings make on my Amazon account (and paying me back later in a lump sum), it keeps everything organized and transparent.",
@@ -5309,7 +5406,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV247",
+   "evidence_id": "EV250",
    "review_id": "YT-0041",
    "original_review_id": "yt_Ugxh6dKtNnyYLoXcvtF4AaABAg",
    "quote": "As a uni student I’ll just pay for the group with my card and they pay me back through banking apps.",
@@ -5327,7 +5424,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV248",
+   "evidence_id": "EV251",
    "review_id": "YT-0080",
    "original_review_id": "yt_Ugxh6dKtNnyYLoXcvtF4AaABAg.A26f8-jPdzdA2b1Ea6dfPN",
    "quote": "one person usually pays..",
@@ -5347,7 +5444,7 @@
    "settle_method": "UPI and Indian payment apps"
   },
   {
-   "evidence_id": "EV249",
+   "evidence_id": "EV252",
    "review_id": "GP-0337",
    "original_review_id": "gp_3e0b8ccf0c815d",
    "quote": "One problem - when you go for a trip or party with friends, at the end of it, if you want to pay or receive and settle amounts through one guy, Splitwise doesn't have such option.",
@@ -5367,7 +5464,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV250",
+   "evidence_id": "EV253",
    "review_id": "GP-0835",
    "original_review_id": "gp_1c322526faa907",
    "quote": "like before starting trip we all have deposit some money to one person.",
@@ -5385,7 +5482,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV251",
+   "evidence_id": "EV254",
    "review_id": "RD-0001",
    "original_review_id": "rd_001_00",
    "quote": "I am a kind of person who generally gets forward to pay for the group (or atleast I used to do earlier).",
@@ -5406,7 +5503,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV252",
+   "evidence_id": "EV255",
    "review_id": "RD-0025",
    "original_review_id": "rd_002_28",
    "quote": "I am the guy in my group who picks up check everytime it arrives, it's not my friends fault, I have been this way from the start, i have never let them pick it up and it became a habit in our group.",
@@ -5427,7 +5524,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV253",
+   "evidence_id": "EV256",
    "review_id": "RD-0029",
    "original_review_id": "rd_002_32",
    "quote": "When I go out with friends, colleagues or even mere acquaintances, I am the one usually taking care of the bill and then everyone else just pays me.",
@@ -5447,7 +5544,7 @@
    "settle_method": "UPI and Indian payment apps"
   },
   {
-   "evidence_id": "EV254",
+   "evidence_id": "EV257",
    "review_id": "RD-0140",
    "original_review_id": "rd_011_00",
    "quote": "I am living with six other people and I am in charge of the bills: they come out of my account.",
@@ -5467,7 +5564,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV255",
+   "evidence_id": "EV258",
    "review_id": "RD-0151",
    "original_review_id": "rd_012_00",
    "quote": "When the time came to pay they didn't and I ended up paying for their part and they said they would send me the money for it.",
@@ -5480,12 +5577,14 @@
    "supports": [
     "role:Pays first and collects later"
    ],
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "group_type": "Trips and holidays; Friends (general)",
    "settle_method": null
   },
   {
-   "evidence_id": "EV256",
+   "evidence_id": "EV259",
    "review_id": "GP-1682",
    "original_review_id": "gp_4e4bb26c4cd473",
    "quote": "Four people traveled together for a week & took turns paying for dinners, accommodation, groceries, taxis, you name it!",
@@ -5506,7 +5605,7 @@
    "settle_method": "Recorded as paid in the app"
   },
   {
-   "evidence_id": "EV257",
+   "evidence_id": "EV260",
    "review_id": "GP-1242",
    "original_review_id": "gp_e89d575560fadf",
    "quote": "Great for road trips and vacation when you may take turns paying and settling up at the end.",
@@ -5527,7 +5626,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV258",
+   "evidence_id": "EV261",
    "review_id": "GP-1986",
    "original_review_id": "gp_8e0d34ff9b9ab5",
    "quote": "the real benefit is that it doesn't matter who throws their card down, as long as they throw it in the app we can just settle up later.",
@@ -5549,7 +5648,7 @@
    "settle_method": "Recorded as paid in the app"
   },
   {
-   "evidence_id": "EV259",
+   "evidence_id": "EV262",
    "review_id": "RD-0108",
    "original_review_id": "rd_009_01",
    "quote": "Honestly my friends are dope, whenever it's a full group of 9 2-3 of us pay and next time we don't.",
@@ -5567,7 +5666,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV260",
+   "evidence_id": "EV263",
    "review_id": "RD-0116",
    "original_review_id": "rd_009_10",
    "quote": "But, if it's small say 200-300 then we adjust, so everyone takes turns paying",
@@ -5585,7 +5684,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV261",
+   "evidence_id": "EV264",
    "review_id": "RD-0120",
    "original_review_id": "rd_009_14",
    "quote": "Over a period of time, it became a habit and later on each of us wud pay once, the other next and so on",
@@ -5603,7 +5702,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV262",
+   "evidence_id": "EV265",
    "review_id": "RD-0121",
    "original_review_id": "rd_009_16",
    "quote": "We've never really discussed who pays or how it is split but each one of us takes turns every time we go out.",
@@ -5621,7 +5720,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV263",
+   "evidence_id": "EV266",
    "review_id": "GP-0850",
    "original_review_id": "gp_adef3757d6e3a4",
    "quote": "I just remind people through the app and so I do not have deal with that akward conversation with friends.",
@@ -5645,7 +5744,7 @@
    "settle_method": "Recorded as paid in the app"
   },
   {
-   "evidence_id": "EV264",
+   "evidence_id": "EV267",
    "review_id": "GP-0483",
    "original_review_id": "gp_3ccaebb8b54e2f",
    "quote": "Right now if we send the remainder it is as good as we are asking for money.",
@@ -5665,7 +5764,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV265",
+   "evidence_id": "EV268",
    "review_id": "AR-0005",
    "original_review_id": "art_00048",
    "quote": "Set a clear payment deadline — say, the 5th of every month.",
@@ -5686,7 +5785,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV266",
+   "evidence_id": "EV269",
    "review_id": "RD-0069",
    "original_review_id": "rd_006_12",
    "quote": "I don't usually pay the entire amount when going out, in the rare occasion that I do, I'll nag the others with stickers on WhatsApp to pay up their share.",
@@ -5706,7 +5805,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV267",
+   "evidence_id": "EV270",
    "review_id": "RD-0058",
    "original_review_id": "rd_005_02",
    "quote": "Had the same issue with my roommate - ill remind him but if he doesnt pay by the end of the month ill just deduct that amount from my rent share.",
@@ -5726,7 +5825,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV268",
+   "evidence_id": "EV271",
    "review_id": "RD-0047",
    "original_review_id": "rd_003_16",
    "quote": "I've handled these situations by personally reaching out to the concerned friends that owe me the amount whilst stating that I have an important payment that's coming up.",
@@ -5744,7 +5843,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV269",
+   "evidence_id": "EV272",
    "review_id": "YT-0037",
    "original_review_id": "yt_UgwDLkJFeYz11_Sjg354AaABAg",
    "quote": "I have never split a bill with someone as anything other than they pay for their stuff, I pay for mine.",
@@ -5762,7 +5861,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV270",
+   "evidence_id": "EV273",
    "review_id": "YT-0056",
    "original_review_id": "yt_UgyLaKif-5sQLqyj3nt4AaABAg",
    "quote": "For us, it's each paying for their own stuff.",
@@ -5780,7 +5879,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV271",
+   "evidence_id": "EV274",
    "review_id": "YT-0075",
    "original_review_id": "yt_Ugw4e1tYsHqUHoTrmvh4AaABAg.A29dvusA2MsA2QltyJZ-Rq",
    "quote": "… I will help my friends out if they forgot their money/card and then they can pay me back later. But just pay for yourself. That ways there absolutely no admin needed.",
@@ -5800,7 +5899,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV272",
+   "evidence_id": "EV275",
    "review_id": "YT-0078",
    "original_review_id": "yt_UgzWcxdm7iJmgPES3L54AaABAg",
    "quote": "Pay for your own.",
@@ -5818,7 +5917,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV273",
+   "evidence_id": "EV276",
    "review_id": "YT-0070",
    "original_review_id": "yt_Ugx-Xwmj9LttV_zo8dR4AaABAg",
    "quote": "We're both averaging one, so just pay for your own each time?",
@@ -5836,7 +5935,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV274",
+   "evidence_id": "EV277",
    "review_id": "RD-0109",
    "original_review_id": "rd_009_02",
    "quote": "i have this weird habit, i never pay bills I let my friends pay it and send em my share.",
@@ -5854,7 +5953,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV275",
+   "evidence_id": "EV278",
    "review_id": "RD-0110",
    "original_review_id": "rd_009_03",
    "quote": "because I just can't ask someone repeatedly to send me their share ..",
@@ -5872,7 +5971,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV276",
+   "evidence_id": "EV279",
    "review_id": "RD-0157",
    "original_review_id": "rd_012_09",
    "quote": "They paid up front or they weren't going.",
@@ -5893,7 +5992,7 @@
    "settle_method": "PayPal, Venmo and international apps"
   },
   {
-   "evidence_id": "EV277",
+   "evidence_id": "EV280",
    "review_id": "AR-0039",
    "original_review_id": "art_00011",
    "quote": "… emotional trigger is avoidance. When a roommate feels embarrassed about their financial situation, they avoid conversations about bills. Instead of saying “I’ll pay tomorrow,” they disappear emotionally—delaying messages or ignoring reminders.",
@@ -5914,7 +6013,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV278",
+   "evidence_id": "EV281",
    "review_id": "RD-0125",
    "original_review_id": "rd_009_21",
    "quote": "I don't ask because it feels cheap and I'm afraid I'll lose them",
@@ -5927,12 +6026,14 @@
    "supports": [
     "outside_talk:Avoiding the conversation"
    ],
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "group_type": "Flatmates and shared homes; Friends (general)",
    "settle_method": null
   },
   {
-   "evidence_id": "EV279",
+   "evidence_id": "EV282",
    "review_id": "RD-0093",
    "original_review_id": "rd_008_00",
    "quote": "I feel awkward in reminding him to pay his share for the food.",
@@ -5952,7 +6053,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV280",
+   "evidence_id": "EV283",
    "review_id": "RD-0096",
    "original_review_id": "rd_008_05",
    "quote": "Why is asking for your own money so difficult aaaah.",
@@ -5973,7 +6074,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV281",
+   "evidence_id": "EV284",
    "review_id": "RD-0001",
    "original_review_id": "rd_001_00",
    "quote": "I dont want to look cheap by asking few of friends who owe me couple of thousand bucks at the same time, i want them to clear this up.",
@@ -5994,7 +6095,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV282",
+   "evidence_id": "EV285",
    "review_id": "AR-0059",
    "original_review_id": "art_00210",
    "quote": "Set expectations before spending money. Whether you’re planning a group dinner, concert, or trip, talk about costs before making purchases. For example, if you’re organizing a night out, let friends know roughly how much they can expect to …",
@@ -6015,7 +6116,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV283",
+   "evidence_id": "EV286",
    "review_id": "AR-0017",
    "original_review_id": "art_00193",
    "quote": "It is always advisable to chat with your friends about the sharing of expenses before your trip takes off.",
@@ -6033,7 +6134,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV284",
+   "evidence_id": "EV287",
    "review_id": "YT-0037",
    "original_review_id": "yt_UgwDLkJFeYz11_Sjg354AaABAg",
    "quote": "Anything else would make me very uncomfortable (and my friends are the same).",
@@ -6051,7 +6152,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV285",
+   "evidence_id": "EV288",
    "review_id": "YT-0089",
    "original_review_id": "yt_Ugx2ONnuKL3ZCasf-tF4AaABAg",
    "quote": "If you have friends that argue over money set a hard boundary that you dont split bills unless its agreed upon beforehand.",
@@ -6072,7 +6173,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV286",
+   "evidence_id": "EV289",
    "review_id": "RD-0163",
    "original_review_id": "rd_013_02",
    "quote": "If you're organizing Splitwise, make a deadline for people to input things they paid for.",
@@ -6093,7 +6194,7 @@
    "settle_method": "PayPal, Venmo and international apps"
   },
   {
-   "evidence_id": "EV287",
+   "evidence_id": "EV290",
    "review_id": "RD-0143",
    "original_review_id": "rd_011_05",
    "quote": "What usually works better than reminding: move the house due date a week before the real bill date.",
@@ -6113,7 +6214,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV288",
+   "evidence_id": "EV291",
    "review_id": "RD-0170",
    "original_review_id": "rd_013_10",
    "quote": "But if you have to, agree that each will transfer funds immediately after the other person pays.",
@@ -6133,7 +6234,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV289",
+   "evidence_id": "EV292",
    "review_id": "RD-0138",
    "original_review_id": "rd_010_16",
    "quote": "Talk about how you want to do it beforehand.",
@@ -6153,7 +6254,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV290",
+   "evidence_id": "EV293",
    "review_id": "GP-1203",
    "original_review_id": "gp_bbf78e66a85fd3",
    "quote": "Very easy, a lot less awkward to settle up with friends & family. No one has to say \"hey, you owe me $$ for dinner\", etc. Just enter all receipts and split...equally or with specific people!! We used it on a girls trip and …",
@@ -6176,7 +6277,7 @@
    "settle_method": "PayPal, Venmo and international apps; Cash; Recorded as paid in the app"
   },
   {
-   "evidence_id": "EV291",
+   "evidence_id": "EV294",
    "review_id": "GP-2150",
    "original_review_id": "gp_63b478d8f24b36",
    "quote": "The app does all the math and helps avoid awkward money talks.",
@@ -6198,7 +6299,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV292",
+   "evidence_id": "EV295",
    "review_id": "RD-0067",
    "original_review_id": "rd_006_06",
    "quote": "It's less awkward when it becomes a habit to track all group expenses in splitwise.",
@@ -6219,7 +6320,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV293",
+   "evidence_id": "EV296",
    "review_id": "RD-0017",
    "original_review_id": "rd_002_16",
    "quote": "But at least it's a nudging tool.",
@@ -6240,7 +6341,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV294",
+   "evidence_id": "EV297",
    "review_id": "GP-0189",
    "original_review_id": "gp_7f09f71b4e9570",
    "quote": "I think reminder should be sent through whatsapp .",
@@ -6261,7 +6362,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV295",
+   "evidence_id": "EV298",
    "review_id": "GP-0382",
    "original_review_id": "gp_df2135c634fddf",
    "quote": "Great App Would Love to see reminders being sent by WhatsApp, Facebook Messenger, Telegram.",
@@ -6282,7 +6383,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV296",
+   "evidence_id": "EV299",
    "review_id": "GP-1480",
    "original_review_id": "gp_759dc5d8974244",
    "quote": "Invitation reminder in the beginning would be better to be connected to WhatsApp or other social messaging apps instead of sms.",
@@ -6305,7 +6406,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV297",
+   "evidence_id": "EV300",
    "review_id": "RD-0117",
    "original_review_id": "rd_009_11",
    "quote": "Call it out immediately post meal/hangout or text the split in the group chat after you've paid.",
@@ -6323,7 +6424,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV298",
+   "evidence_id": "EV301",
    "review_id": "RD-0005",
    "original_review_id": "rd_001_19",
    "quote": "If you guys have a common WhatsApp group, just put the message there that guys please clear up the splitwise debts, need the money!",
@@ -6343,7 +6444,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV299",
+   "evidence_id": "EV302",
    "review_id": "RD-0091",
    "original_review_id": "rd_007_31",
    "quote": "Just drop a text to everyone telling them.",
@@ -6363,7 +6464,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV300",
+   "evidence_id": "EV303",
    "review_id": "GP-0847",
    "original_review_id": "gp_32af3740a74b79",
    "quote": "Really helps when you cant remember who paid for the last round of drinks 😏",
@@ -6383,7 +6484,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV301",
+   "evidence_id": "EV304",
    "review_id": "GP-0726",
    "original_review_id": "gp_dfa4e4915cbbe4",
    "quote": "We always know who owes what and when and also have a record of it.",
@@ -6404,7 +6505,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV302",
+   "evidence_id": "EV305",
    "review_id": "GP-2231",
    "original_review_id": "gp_90d262939a3aec",
    "quote": "We always split the bills equally, but with this people just pay the bill and submit an expense to be shared equally, at the end of the break it calculates who owed who and what.",
@@ -6424,7 +6525,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV303",
+   "evidence_id": "EV306",
    "review_id": "GP-1661",
    "original_review_id": "gp_8472885f501ba4",
    "quote": "No more bits of paper and the headache at the end of thevtrip ensuring all expenses have been accounted for.",
@@ -6444,7 +6545,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV304",
+   "evidence_id": "EV307",
    "review_id": "GP-2312",
    "original_review_id": "gp_5bcf1713686a77",
    "quote": "It removes a level of complexity and annoyance from group trips, group meals, anything that involves spending money as a group, and means you can just focus on having a good time.",
@@ -6462,7 +6563,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV305",
+   "evidence_id": "EV308",
    "review_id": "AR-0051",
    "original_review_id": "art_00090",
    "quote": "Remembering every shared expense can be surprisingly difficult.",
@@ -6480,7 +6581,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV306",
+   "evidence_id": "EV309",
    "review_id": "AR-0048",
    "original_review_id": "art_00099",
    "quote": "You might remember that you paid the electricity bill last month, but do you remember how much your roommate owes you for groceries from two weeks ago?",
@@ -6498,7 +6599,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV307",
+   "evidence_id": "EV310",
    "review_id": "RD-0028",
    "original_review_id": "rd_002_31",
    "quote": "I hate dutching, who remembers who had how many chicken tikka or someone had noodles or not.",
@@ -6518,7 +6619,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV308",
+   "evidence_id": "EV311",
    "review_id": "RD-0176",
    "original_review_id": "rd_013_17",
    "quote": "Everyone makes sure to make a note of every expense, take a pic of bills, and make a special note with every expense.",
@@ -6538,7 +6639,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV309",
+   "evidence_id": "EV312",
    "review_id": "GP-2094",
    "original_review_id": "gp_30f24387bf3925",
    "quote": "We always knew where we stood.",
@@ -6559,7 +6660,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV310",
+   "evidence_id": "EV313",
    "review_id": "GP-1200",
    "original_review_id": "gp_f85a8123e66551",
    "quote": "Completely removes the awkwardness of who owes who what.",
@@ -6581,7 +6682,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV311",
+   "evidence_id": "EV314",
    "review_id": "GP-1939",
    "original_review_id": "gp_db657b4ea6d621",
    "quote": "The best way to keep track of family expenses and maintaining the peace between everyone!",
@@ -6601,7 +6702,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV312",
+   "evidence_id": "EV315",
    "review_id": "GP-2269",
    "original_review_id": "gp_bdee6ef15f6c18",
    "quote": "so useful for holidays, road trips and keeping things fair and transparent without having to constantly discuss money.",
@@ -6622,7 +6723,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV313",
+   "evidence_id": "EV316",
    "review_id": "GP-0968",
    "original_review_id": "gp_096cc38a9989cb",
    "quote": "We can see exactly what we owe and no arguments or calculating to do.",
@@ -6643,7 +6744,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV314",
+   "evidence_id": "EV317",
    "review_id": "GP-2132",
    "original_review_id": "gp_7c0474cfc9edf1",
    "quote": "Great app for those trips away with mates to avoid those uncomfortable \"whose round is it ?\" moments.",
@@ -6663,7 +6764,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV315",
+   "evidence_id": "EV318",
    "review_id": "GP-2285",
    "original_review_id": "gp_8d04593f582ae4",
    "quote": "No awkward conversations required.",
@@ -6684,7 +6785,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV316",
+   "evidence_id": "EV319",
    "review_id": "GP-2298",
    "original_review_id": "gp_2574be9295d77e",
    "quote": "Takes all awkwardness out of joint expenditure with friend - great system",
@@ -6702,7 +6803,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV317",
+   "evidence_id": "EV320",
    "review_id": "GP-1679",
    "original_review_id": "gp_f048c7673d0a3b",
    "quote": "This was a peacemaker and a sanity-saver in the end.",
@@ -6722,7 +6823,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV318",
+   "evidence_id": "EV321",
    "review_id": "GP-1291",
    "original_review_id": "gp_730fa4d359959b",
    "quote": "I write this with no hyperbole when I say that this app probably saved many an argument between my wife and I due to money.",
@@ -6742,7 +6843,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV319",
+   "evidence_id": "EV322",
    "review_id": "GP-2303",
    "original_review_id": "gp_470d99dd619f21",
    "quote": "One person pays for cars, one buys tickets, one picks up dinners, etc.",
@@ -6763,7 +6864,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV320",
+   "evidence_id": "EV323",
    "review_id": "GP-1195",
    "original_review_id": "gp_d1e43a2ef32f20",
    "quote": "This app made it super easy to keep track of who owed what and give everyone a breakdown at the end of the trip.",
@@ -6784,7 +6885,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV321",
+   "evidence_id": "EV324",
    "review_id": "GP-1675",
    "original_review_id": "gp_b276790b6fadbb",
    "quote": "My friends and I use it often for group trips when someone pays for everyone, then we settle up later.",
@@ -6806,7 +6907,7 @@
    "settle_method": "Recorded as paid in the app"
   },
   {
-   "evidence_id": "EV322",
+   "evidence_id": "EV325",
    "review_id": "GP-0873",
    "original_review_id": "gp_579ef3b6261aad",
    "quote": "It makes a very tedious task very simple by simply showing what each member owes every other member of the group at the end of the trip.",
@@ -6826,7 +6927,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV323",
+   "evidence_id": "EV326",
    "review_id": "RD-0166",
    "original_review_id": "rd_013_05",
    "quote": "For refundable stuff and in the moment cabs/food/tickets during the trip I put it into the splitwise app and settle at the end of the trip.",
@@ -6847,7 +6948,7 @@
    "settle_method": "PayPal, Venmo and international apps"
   },
   {
-   "evidence_id": "EV324",
+   "evidence_id": "EV327",
    "review_id": "RD-0044",
    "original_review_id": "rd_003_12",
    "quote": "At the end of the trip, we send them whatever they say we owe.",
@@ -6865,7 +6966,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV325",
+   "evidence_id": "EV328",
    "review_id": "GP-0493",
    "original_review_id": "gp_8faff2e8f7f039",
    "quote": "To verify the purchase made by the group member on behalf of the group.",
@@ -6883,7 +6984,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV326",
+   "evidence_id": "EV329",
    "review_id": "GP-2148",
    "original_review_id": "gp_c18303c5b983d9",
    "quote": "love this app, helps keep track of who owes me money?",
@@ -6903,7 +7004,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV327",
+   "evidence_id": "EV330",
    "review_id": "GP-1650",
    "original_review_id": "gp_5e3745e9660cf5",
    "quote": "I love that it can add up the different bills and then find out who still owes who money at the end.",
@@ -6923,7 +7024,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV328",
+   "evidence_id": "EV331",
    "review_id": "GP-0500",
    "original_review_id": "gp_3dd2481ab29b0f",
    "quote": "For example I wanted to see what was the debt of a group 1 month ago after a specific payment and I couldn't find the information anywhere.",
@@ -6941,7 +7042,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV329",
+   "evidence_id": "EV332",
    "review_id": "RD-0017",
    "original_review_id": "rd_002_16",
    "quote": "At least there's a written record of the money owed.",
@@ -6962,7 +7063,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV330",
+   "evidence_id": "EV333",
    "review_id": "RD-0101",
    "original_review_id": "rd_008_12",
    "quote": "Small small amounts end up getting big, easy to track this way!",
@@ -6983,47 +7084,7 @@
    "settle_method": null
   },
   {
-   "evidence_id": "EV331",
-   "review_id": "RD-0021",
-   "original_review_id": "rd_002_21",
-   "quote": "Then the second time, i just made some excuse and someone else paid it I didn't pay back.",
-   "source": "Reddit",
-   "source_url": "https://www.reddit.com/r/Frugal_Ind/comments/1ynzna4/does_anyone_else_feel_this_way_about_splitting/",
-   "review_date": null,
-   "rating": null,
-   "sentiment_label": "Negative",
-   "review_text": "I remember one of the first time paid a bill in a casual get-together, no one returned it back. Then the second time, i just made some excuse and someone else paid it I didn't pay back. Now i rarely go out and only be with people who split properly or with those i know will repay me back someday. But most scenarios, i try to avoid paying the bill and just ask them to put it on Splitwise.",
-   "supports": [
-    "finding:F1"
-   ],
-   "themes": [
-    "T4"
-   ],
-   "group_type": null,
-   "settle_method": null
-  },
-  {
-   "evidence_id": "EV332",
-   "review_id": "AR-0075",
-   "original_review_id": "art_m00089",
-   "quote": "Social awkwardness is holding 46% of Brits from asking for their money back.",
-   "source": "Articles and blogs",
-   "source_url": "https://www.yahoo.com/now/one-in-four-brits-is-owed-money-by-a-friend-research-shows-092342822.html#:~:text=On%20average%20people%20are%20owed%2098%20Social",
-   "review_date": null,
-   "rating": null,
-   "sentiment_label": "Negative",
-   "review_text": "On average, people are owed £98. Social awkwardness is holding 46% of Brits from asking for their money back. And typically, they don’t ask for money they’re owed unless it’s over £15 for fear of appearing “cheap”.",
-   "supports": [
-    "finding:F1"
-   ],
-   "themes": [
-    "T4"
-   ],
-   "group_type": null,
-   "settle_method": null
-  },
-  {
-   "evidence_id": "EV333",
+   "evidence_id": "EV334",
    "review_id": "GP-0158",
    "original_review_id": "gp_b300407b19a69e",
    "quote": "My roommate and I got the app and we can track expenses related to the apartment and split it equally or put the debt under our name against an individual to keep it seperate, but still shows what the total is to \"Settle Up\".",
@@ -7045,7 +7106,7 @@
    "settle_method": "Recorded as paid in the app"
   },
   {
-   "evidence_id": "EV334",
+   "evidence_id": "EV335",
    "review_id": "RD-0004",
    "original_review_id": "rd_001_18",
    "quote": "Next time, make sure you settle up within a week.",
@@ -7059,13 +7120,14 @@
     "question:Q4"
    ],
    "themes": [
-    "T3"
+    "T3",
+    "T4"
    ],
    "group_type": null,
    "settle_method": "Recorded as paid in the app"
   },
   {
-   "evidence_id": "EV335",
+   "evidence_id": "EV336",
    "review_id": "YT-0006",
    "original_review_id": "yt_Ugxbq3tA-fn--DroMSN4AaABAg",
    "quote": "Deposited $400 so there would be cash that we could use.I now owe money to 2 people in the group.",
@@ -7085,7 +7147,7 @@
    "settle_method": "PayPal, Venmo and international apps; Cash; Bank transfer; Recorded as paid in the app"
   },
   {
-   "evidence_id": "EV336",
+   "evidence_id": "EV337",
    "review_id": "AR-0006",
    "original_review_id": "art_00070",
    "quote": "UPI split bills fix the chasing, not the awkward part.",
@@ -7108,7 +7170,7 @@
    "settle_method": "UPI and Indian payment apps"
   },
   {
-   "evidence_id": "EV337",
+   "evidence_id": "EV338",
    "review_id": "GP-0160",
    "original_review_id": "gp_0f21fd2cda0374",
    "quote": "It would be complete if Paytm could be used to settle the bills.",
@@ -7128,7 +7190,7 @@
    "settle_method": "UPI and Indian payment apps"
   },
   {
-   "evidence_id": "EV338",
+   "evidence_id": "EV339",
    "review_id": "RD-0027",
    "original_review_id": "rd_002_30",
    "quote": "I've never ever understood how is it so hard for people to do a UPI payment instantly???",
@@ -7148,7 +7210,7 @@
    "settle_method": "UPI and Indian payment apps"
   },
   {
-   "evidence_id": "EV339",
+   "evidence_id": "EV340",
    "review_id": "YT-0008",
    "original_review_id": "yt_Ugy-jsbuzxF_XM1UwSV4AaABAg",
    "quote": "Quick question: What happens in the case that you settle up and you owe the other person money in the detailed approach?",
@@ -7168,7 +7230,7 @@
    "settle_method": "Recorded as paid in the app"
   },
   {
-   "evidence_id": "EV340",
+   "evidence_id": "EV341",
    "review_id": "AR-0009",
    "original_review_id": "art_00080",
    "quote": "Most UPI apps, including Shriram One, let you split a bill among a group so each person can see and pay their own share.",

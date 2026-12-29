@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-28T14:56:25+00:00",
+ "generated_at": "2026-12-29T13:01:23+00:00",
  "dataset_reviews": 2837,
  "unmet_needs": [
   {
@@ -54,7 +54,7 @@
     "stays_open_pct": 0.0,
     "stays_open_items": 0,
     "talks_about_settling_pct": 21.9,
-    "baseline_talks_about_settling_pct": 35.3
+    "baseline_talks_about_settling_pct": 35.9
    },
    "rule_precision_estimate": 0.85,
    "linked_opportunity": "O8",
@@ -364,8 +364,8 @@
    "settling_relevance": {
     "stays_open_pct": 3.6,
     "stays_open_items": 4,
-    "talks_about_settling_pct": 33.0,
-    "baseline_talks_about_settling_pct": 35.3
+    "talks_about_settling_pct": 33.9,
+    "baseline_talks_about_settling_pct": 35.9
    },
    "rule_precision_estimate": 1.0,
    "linked_opportunity": "O6",
@@ -541,7 +541,7 @@
     "stays_open_pct": 0.9,
     "stays_open_items": 1,
     "talks_about_settling_pct": 100.0,
-    "baseline_talks_about_settling_pct": 35.3
+    "baseline_talks_about_settling_pct": 35.9
    },
    "rule_precision_estimate": 0.8,
    "linked_opportunity": "O2",
@@ -712,7 +712,7 @@
     "stays_open_pct": 4.5,
     "stays_open_items": 4,
     "talks_about_settling_pct": 45.5,
-    "baseline_talks_about_settling_pct": 35.3
+    "baseline_talks_about_settling_pct": 35.9
    },
    "rule_precision_estimate": 0.7,
    "linked_opportunity": "O9",
@@ -863,7 +863,7 @@
     "stays_open_pct": 1.5,
     "stays_open_items": 1,
     "talks_about_settling_pct": 28.4,
-    "baseline_talks_about_settling_pct": 35.3
+    "baseline_talks_about_settling_pct": 35.9
    },
    "rule_precision_estimate": 0.85,
    "linked_opportunity": "O4",
@@ -992,7 +992,7 @@
     "stays_open_pct": 1.6,
     "stays_open_items": 1,
     "talks_about_settling_pct": 24.6,
-    "baseline_talks_about_settling_pct": 35.3
+    "baseline_talks_about_settling_pct": 35.9
    },
    "rule_precision_estimate": 0.7,
    "linked_opportunity": "O9",
@@ -1115,7 +1115,7 @@
     "stays_open_pct": 3.5,
     "stays_open_items": 2,
     "talks_about_settling_pct": 29.8,
-    "baseline_talks_about_settling_pct": 35.3
+    "baseline_talks_about_settling_pct": 35.9
    },
    "rule_precision_estimate": 0.75,
    "linked_opportunity": "O6",
@@ -1235,7 +1235,7 @@
     "stays_open_pct": 16.1,
     "stays_open_items": 9,
     "talks_about_settling_pct": 100.0,
-    "baseline_talks_about_settling_pct": 35.3
+    "baseline_talks_about_settling_pct": 35.9
    },
    "rule_precision_estimate": 0.75,
    "linked_opportunity": "O1",
@@ -1354,7 +1354,7 @@
     "stays_open_pct": 0.0,
     "stays_open_items": 0,
     "talks_about_settling_pct": 22.5,
-    "baseline_talks_about_settling_pct": 35.3
+    "baseline_talks_about_settling_pct": 35.9
    },
    "rule_precision_estimate": 0.85,
    "linked_opportunity": "O7",
@@ -1458,7 +1458,7 @@
     "stays_open_pct": 33.3,
     "stays_open_items": 13,
     "talks_about_settling_pct": 94.9,
-    "baseline_talks_about_settling_pct": 35.3
+    "baseline_talks_about_settling_pct": 35.9
    },
    "rule_precision_estimate": 0.75,
    "linked_opportunity": "O1",
@@ -1559,7 +1559,7 @@
     "stays_open_pct": 0.0,
     "stays_open_items": 0,
     "talks_about_settling_pct": 93.9,
-    "baseline_talks_about_settling_pct": 35.3
+    "baseline_talks_about_settling_pct": 35.9
    },
    "rule_precision_estimate": 0.85,
    "linked_opportunity": "O3",
@@ -1650,7 +1650,7 @@
     "stays_open_pct": 0.0,
     "stays_open_items": 0,
     "talks_about_settling_pct": 78.3,
-    "baseline_talks_about_settling_pct": 35.3
+    "baseline_talks_about_settling_pct": 35.9
    },
    "rule_precision_estimate": 0.9,
    "linked_opportunity": "O3",
@@ -1730,7 +1730,7 @@
     "stays_open_pct": 0.0,
     "stays_open_items": 0,
     "talks_about_settling_pct": 25.0,
-    "baseline_talks_about_settling_pct": 35.3
+    "baseline_talks_about_settling_pct": 35.9
    },
    "rule_precision_estimate": 0.9,
    "linked_opportunity": "O4",
@@ -1802,7 +1802,7 @@
     "stays_open_pct": 0.0,
     "stays_open_items": 0,
     "talks_about_settling_pct": 33.3,
-    "baseline_talks_about_settling_pct": 35.3
+    "baseline_talks_about_settling_pct": 35.9
    },
    "rule_precision_estimate": 0.8,
    "linked_opportunity": "O6",

@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-28T14:56:25+00:00",
+ "generated_at": "2026-12-29T13:01:23+00:00",
  "dataset_reviews": 2837,
  "sources": [
   {
@@ -140,7 +140,7 @@
    "id": "S7",
    "title": "Check every quote",
    "what": "Each quote shown on the site is tested to be word-for-word in the original text, with its source, link and date.",
-   "numbers": "340 of 340 quotes verified",
+   "numbers": "341 of 341 quotes verified",
    "where": "scripts/sw_lib.py, tests/"
   },
   {
@@ -175,14 +175,14 @@
      "T1": 20.3,
      "T2": 22.0,
      "T3": 28.5,
-     "T4": 9.4,
+     "T4": 10.2,
      "T5": 33.9
     },
     "equal_weight_across_sources": {
      "T1": 11.1,
      "T2": 20.9,
      "T3": 25.0,
-     "T4": 21.0,
+     "T4": 23.9,
      "T5": 19.8
     }
    }
@@ -212,8 +212,8 @@
    "note": "Agreement is between the word-list draft and the analyst's reading of a random sample; it is not a test against several human labellers."
   },
   "quotes": {
-   "verified": 340,
-   "total": 340,
+   "verified": 341,
+   "total": 341,
    "note": "Every quote is an exact extract of the original text (whitespace aside)."
   },
   "urls": {
@@ -373,7 +373,7 @@
    "label": "relevant items analysed, each with its own link"
   },
   {
-   "value": "340/340",
+   "value": "341/341",
    "label": "quotes checked word-for-word against the original"
   },
   {

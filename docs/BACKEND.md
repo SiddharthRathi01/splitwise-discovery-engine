@@ -38,7 +38,7 @@ Restart the API after any rebuild. To add hand-saved Reddit threads: `python scr
 | `segments.json` | patterns by group type, how people pay, expense type, group size and source, plus hand-picked examples of roles, talk outside the app and why people add expenses | `CAT_*`, `SRC_*` and others |
 | `unmet_needs.json` | 14 unmet needs with frequency, evidence and the opportunity each links to | N01 to N14 |
 | `opportunities.json` | 9 prioritised opportunities with scoring, hypotheses and success metrics | O1 to O9 |
-| `evidence.json` | 340 verified quotes: review id, source, URL, date, what each supports | EV001 and up |
+| `evidence.json` | 341 verified quotes: review id, source, URL, date, what each supports | EV001 and up |
 | `limitations.json` | dataset biases and method limits | none |
 | `reviews.json` | all 2,837 items with their theme, issue, need, alternative and settling-speed labels | `record_id` such as `GP-0245`, `RD-0030`, `YT-0156`, `AR-0036` |
 | `trust.json` | workflow stages, collection funnel, source coverage, bias handling, validation numbers, golden-set status | S1 to S8 |

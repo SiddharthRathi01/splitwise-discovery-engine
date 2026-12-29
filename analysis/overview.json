@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-28T14:56:25+00:00",
+ "generated_at": "2026-12-29T13:01:23+00:00",
  "product": "Splitwise",
  "business_metric": "Percentage of shared expenses fully settled within 7 days of being added",
  "dataset": {
@@ -98,8 +98,8 @@
    {
     "theme_id": "T4",
     "name": "Chasing, reminders and awkwardness: who asks, who pays late",
-    "review_count": 268,
-    "pct_of_dataset": 9.4
+    "review_count": 289,
+    "pct_of_dataset": 10.2
    }
   ],
   "return_behaviour": [
@@ -134,7 +134,7 @@
    {
     "finding_id": "F1",
     "title": "Getting paid back depends on someone asking, and people avoid asking",
-    "reviews": 268
+    "reviews": 289
    },
    {
     "finding_id": "F2",
@@ -158,7 +158,7 @@
     "opportunity_id": "O1",
     "title": "Help the person who is owed to ask, without it feeling like asking",
     "priority": "High",
-    "score": 0.781
+    "score": 0.792
    },
    {
     "opportunity_id": "O9",
@@ -179,7 +179,7 @@
     "score": 0.619
    }
   ],
-  "reviews_with_at_least_one_theme": 2120
+  "reviews_with_at_least_one_theme": 2133
  },
  "method": {
   "summary": "Phrase-rule coding of every item (24 problem and praise codes, 14 unmet needs, alternatives, group types and payment methods), with settling-speed statements, roles and quotes read and labelled by hand by the analyst (Claude); every count and score is computed in code. No language model produced these numbers. The same engine runs live on an uploaded file, where a language model reads each comment.",

@@ -1,16 +1,16 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-28T14:56:25+00:00",
+ "generated_at": "2026-12-29T13:01:23+00:00",
  "dataset_reviews": 2837,
  "findings": [
   {
    "finding_id": "F1",
    "rank": 1,
    "title": "Getting paid back depends on someone asking, and people avoid asking",
-   "evidence_summary": "268 items (9.4%) are about what happens between 'added' and 'paid': 182 ask for reminders, 44 describe the awkwardness of asking for money and 75 describe people who pay late, forget or never pay. Of the 139 items that say anything about how fast balances settle, 99 describe balances staying open and the reasons are social: people dislike asking, forget, avoid the conversation or expect it to even out.",
+   "evidence_summary": "289 items (10.2%) are about what happens between 'added' and 'paid': 182 ask for reminders, 44 describe the awkwardness of asking for money and 105 describe people who pay late, forget or never pay. Of the 139 items that say anything about how fast balances settle, 99 describe balances staying open and the reasons are social: people dislike asking, forget, avoid the conversation or expect it to even out.",
    "supporting_volume": {
-    "reviews": 268,
-    "pct_of_dataset": 9.4,
+    "reviews": 289,
+    "pct_of_dataset": 10.2,
     "theme_id": "T4",
     "by_source": [
      {
@@ -30,30 +30,30 @@
      },
      {
       "source": "Reddit",
-      "n": 49,
-      "pct_of_source_reviews": 27.4
+      "n": 70,
+      "pct_of_source_reviews": 39.1
      }
     ],
     "sentiment": {
      "Positive": {
-      "n": 104,
-      "pct": 38.8
+      "n": 108,
+      "pct": 37.4
      },
      "Negative": {
-      "n": 49,
-      "pct": 18.3
+      "n": 55,
+      "pct": 19.0
      },
      "Neutral": {
-      "n": 49,
-      "pct": 18.3
+      "n": 55,
+      "pct": 19.0
      },
      "Mixed": {
-      "n": 63,
+      "n": 68,
       "pct": 23.5
      },
      "Uncertain": {
       "n": 3,
-      "pct": 1.1
+      "pct": 1.0
      }
     },
     "subthemes": [
@@ -67,7 +67,7 @@
      },
      {
       "name": "People who pay late, forget or never pay",
-      "n": 75
+      "n": 105
      }
     ]
    },
@@ -78,9 +78,9 @@
     "EV018",
     "EV019",
     "EV020",
-    "EV331",
+    "EV245",
     "EV083",
-    "EV332"
+    "EV244"
    ],
    "review_ids": [
     "AR-0001",
@@ -289,14 +289,21 @@
     "GP-2403",
     "GP-2405",
     "RD-0001",
+    "RD-0004",
     "RD-0005",
+    "RD-0009",
     "RD-0011",
+    "RD-0012",
+    "RD-0013",
     "RD-0017",
     "RD-0019",
     "RD-0021",
     "RD-0022",
     "RD-0025",
     "RD-0035",
+    "RD-0037",
+    "RD-0039",
+    "RD-0040",
     "RD-0041",
     "RD-0042",
     "RD-0043",
@@ -306,6 +313,8 @@
     "RD-0054",
     "RD-0057",
     "RD-0058",
+    "RD-0059",
+    "RD-0061",
     "RD-0064",
     "RD-0066",
     "RD-0069",
@@ -316,22 +325,34 @@
     "RD-0076",
     "RD-0079",
     "RD-0080",
+    "RD-0081",
     "RD-0082",
     "RD-0085",
+    "RD-0088",
     "RD-0093",
     "RD-0096",
     "RD-0097",
+    "RD-0100",
     "RD-0103",
+    "RD-0105",
     "RD-0107",
+    "RD-0114",
+    "RD-0115",
+    "RD-0124",
+    "RD-0125",
     "RD-0126",
     "RD-0129",
+    "RD-0134",
+    "RD-0136",
     "RD-0140",
     "RD-0143",
     "RD-0147",
     "RD-0148",
+    "RD-0151",
     "RD-0152",
     "RD-0156",
     "RD-0157",
+    "RD-0161",
     "RD-0162",
     "RD-0163",
     "RD-0164",

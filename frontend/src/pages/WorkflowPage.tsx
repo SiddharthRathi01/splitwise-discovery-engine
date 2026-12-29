@@ -1,5 +1,6 @@
-import { Link } from "react-router-dom";
+import { Link, useSearchParams } from "react-router-dom";
 import type { Overview, Question, Trust } from "../api/types";
+import NotebookView from "../components/NotebookView";
 import { Async, Chip, PageHero, Section } from "../components/ui";
 import { useApi } from "../hooks/useApi";
 
@@ -29,10 +30,24 @@ export default function WorkflowPage() {
   const kept = ov.data?.dataset.reviews_analysed ?? 0;
   const themes = useApi<unknown[]>("/themes").data?.length ?? 0;
   const opps = useApi<unknown[]>("/opportunities").data?.length ?? 0;
+  const [params, setParams] = useSearchParams();
+  const tab = params.get("tab") === "notebook" ? "notebook" : "engine";
+  const pick = (t: "engine" | "notebook") => setParams(t === "engine" ? {} : { tab: t }, { replace: true });
   return (
     <>
       <PageHero eyebrow="The workflow" title={<>From scattered posts to <span className="gradient-text">clear opportunities</span></>}
         lede="Six simple steps turn thousands of public texts into a short list of what to look at first, with proof behind every point." />
+      <div className="wtabs" role="tablist" aria-label="Workflow views">
+        <button type="button" role="tab" aria-selected={tab === "engine"} className={`wtab ${tab === "engine" ? "is-on" : ""}`} onClick={() => pick("engine")}>
+          <strong>Engine workflow</strong><small>How comments become decisions</small>
+        </button>
+        <button type="button" role="tab" aria-selected={tab === "notebook"} className={`wtab ${tab === "notebook" ? "is-on" : ""}`} onClick={() => pick("notebook")}>
+          <strong>Colab notebook</strong><small>Run it yourself</small>
+        </button>
+      </div>
+
+      {tab === "notebook" ? <NotebookView /> : (
+      <>
       <Section id="steps" eyebrow="How it works" title="Six steps, from text to decision">
         <ol className="flow">
           {steps(collected, kept, themes, opps).map((s, i) => (
@@ -72,6 +87,8 @@ export default function WorkflowPage() {
           )}
         </Async>
       </Section>
+      </>
+      )}
     </>
   );
 }

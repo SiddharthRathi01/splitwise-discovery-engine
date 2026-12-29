@@ -54,12 +54,14 @@ def main():
     for c, r in C.ISSUE_RE.items():
         b["i_" + c] = b.text.map(lambda t: bool(r.search(t)))
     import sw_curated as CU
+    b["rule_slow_payer"] = b["i_slow_payer"].copy()   # the phrase rule alone, for comparing against the hand-read labels
     b["i_slow_payer"] = b["i_slow_payer"] | b.record_id.isin({r for r, v in CU.BEHAVIOUR.items() if v[0] == CU.OPEN})   # hand-read statements count
     for c in C.ISSUE_RE:      # praise cannot sit in a Negative review
         if c.startswith("pos_"):
             b["i_" + c] = b["i_" + c] & (b.sentiment_label != "Negative")
     for t, (_, codes) in C.THEMES.items():
         b["th_" + t] = b[["i_" + c for c in codes]].any(axis=1)
+    b["rule_T4"] = b[["i_reminder_request", "i_awkward_ask", "rule_slow_payer"]].any(axis=1)
     asks = b.text.map(lambda t: bool(C.REQUEST_RE.search(t))) | b.sentiment_label.isin(["Negative", "Mixed"])
     b["asks"] = asks
     for name, r in C.NEED_RE.items():

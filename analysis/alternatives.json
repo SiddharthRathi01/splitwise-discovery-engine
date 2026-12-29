@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-28T14:56:25+00:00",
+ "generated_at": "2026-12-29T13:01:23+00:00",
  "dataset_reviews": 2837,
  "method": "Four kinds of alternatives were identified by phrase rules and then read. For other apps and for cash, every mention was read and tiered by hand; for payment apps and spreadsheets or chat the tier comes from the wording around the mention (reported use if the writer says they use or did it, considering if they ask for it, general otherwise) and was spot-checked.",
  "summary": {

@@ -191,7 +191,8 @@ ISS_COMPARE = [c for c in C.ISSUE_RE if not c.startswith("pos_")]
 
 
 def prev(s, c):
-    return pct(s["i_" + c].sum(), len(s))
+    # slow_payer is also set by the hand-read labels, so the comparison with those labels uses the phrase rule alone (otherwise it would be true by construction)
+    return pct(s["rule_slow_payer" if c == "slow_payer" else "i_" + c].sum(), len(s))
 
 
 groups = {"all": b[b.read_flag], "return": F_, "non_return": O_, "return_stated_signalled": F_, "non_return_stated_signalled": O_}
@@ -208,7 +209,7 @@ def seg_split(masks, min_n):
 
 
 compare = {"groups": {k: len(v) for k, v in groups.items()},
-           "theme_prevalence_pct": {t: {k: pct(v["th_" + t].sum(), max(1, len(v))) for k, v in groups.items()} for t in TH},
+           "theme_prevalence_pct": {t: {k: pct(v["rule_T4" if t == "T4" else "th_" + t].sum(), max(1, len(v))) for k, v in groups.items()} for t in TH},
            "prevalence_pct": {c: {"label": SUB.get(c, c), **{k: prev(v, c) if len(v) else 0 for k, v in groups.items()}} for c in ISS_COMPARE},
            "return_share_by_segment": {"group_type": seg_split({g: b["grp_" + g] for g in GP}, 30), "source": seg_split({p: b.platform == p for p in SRC}, 1), "settle_method": seg_split({m: b["set_" + m] for m in SM}, 15)},
            "caution": "Only 139 items say anything about how fast a group settles. The other settling-speed labels are predictions from stars, tone and issues, so they show how the review reads, not how fast anyone paid. The comparison of issues between quick and open uses only the 139 read items."}

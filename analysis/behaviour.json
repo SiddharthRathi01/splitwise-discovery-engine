@@ -1,6 +1,6 @@
 {
  "schema_version": "2.0",
- "generated_at": "2026-12-28T14:56:25+00:00",
+ "generated_at": "2026-12-29T13:01:23+00:00",
  "dataset_reviews": 2837,
  "summary": {
   "read_n": 139,
@@ -886,8 +886,8 @@
      "pct_of_class": 39.1
     },
     "T4": {
-     "n": 193,
-     "pct_of_class": 16.0
+     "n": 214,
+     "pct_of_class": 17.7
     },
     "T5": {
      "n": 121,
@@ -1178,7 +1178,9 @@
      "sentiment_label": "Neutral",
      "reason": "kept paying bills expecting repayment, the amount keeps adding up",
      "evidence_id": "EV100",
-     "themes": []
+     "themes": [
+      "T4"
+     ]
     },
     {
      "review_id": "RD-0012",
@@ -1192,7 +1194,8 @@
      "evidence_id": "EV101",
      "themes": [
       "T2",
-      "T3"
+      "T3",
+      "T4"
      ]
     },
     {
@@ -1221,6 +1224,7 @@
      "evidence_id": "EV103",
      "themes": [
       "T2",
+      "T4",
       "T5"
      ]
     },
@@ -1265,7 +1269,8 @@
      "reason": "two close friends never gave the money back",
      "evidence_id": "EV106",
      "themes": [
-      "T1"
+      "T1",
+      "T4"
      ]
     },
     {
@@ -1292,7 +1297,9 @@
      "sentiment_label": "Negative",
      "reason": "debt of over 15k even with a ledger set up",
      "evidence_id": "EV108",
-     "themes": []
+     "themes": [
+      "T4"
+     ]
     },
     {
      "review_id": "RD-0088",
@@ -1304,7 +1311,9 @@
      "sentiment_label": "Neutral",
      "reason": "was always chasing friends to be repaid",
      "evidence_id": "EV109",
-     "themes": []
+     "themes": [
+      "T4"
+     ]
     },
     {
      "review_id": "RD-0093",
@@ -1331,7 +1340,8 @@
      "reason": "had to beg for his own money for amounts of 3 to 4 thousand",
      "evidence_id": "EV111",
      "themes": [
-      "T3"
+      "T3",
+      "T4"
      ]
     },
     {
@@ -1358,7 +1368,9 @@
      "sentiment_label": "Mixed",
      "reason": "new friends did not pay even after the breakup was sent twice",
      "evidence_id": "EV113",
-     "themes": []
+     "themes": [
+      "T4"
+     ]
     },
     {
      "review_id": "RD-0107",
@@ -1384,7 +1396,9 @@
      "sentiment_label": "Neutral",
      "reason": "balances are added on the app but nobody pays up",
      "evidence_id": "EV115",
-     "themes": []
+     "themes": [
+      "T4"
+     ]
     },
     {
      "review_id": "RD-0115",
@@ -1396,7 +1410,9 @@
      "sentiment_label": "Negative",
      "reason": "most take turns paying, a couple never did",
      "evidence_id": "EV116",
-     "themes": []
+     "themes": [
+      "T4"
+     ]
     },
     {
      "review_id": "RD-0125",
@@ -1408,7 +1424,9 @@
      "sentiment_label": "Positive",
      "reason": "flatmates owe about 60k and the writer does not ask",
      "evidence_id": "EV117",
-     "themes": []
+     "themes": [
+      "T4"
+     ]
     },
     {
      "review_id": "RD-0126",
@@ -1436,7 +1454,8 @@
      "reason": "paid only the day before flying home",
      "evidence_id": "EV119",
      "themes": [
-      "T1"
+      "T1",
+      "T4"
      ]
     },
     {
@@ -1449,7 +1468,9 @@
      "sentiment_label": "Mixed",
      "reason": "one friend is slow to pay",
      "evidence_id": "EV120",
-     "themes": []
+     "themes": [
+      "T4"
+     ]
     },
     {
      "review_id": "RD-0140",
@@ -1475,7 +1496,9 @@
      "sentiment_label": "Positive",
      "reason": "a friend has not sent the money after the trip",
      "evidence_id": "EV122",
-     "themes": []
+     "themes": [
+      "T4"
+     ]
     },
     {
      "review_id": "RD-0156",
@@ -1516,7 +1539,9 @@
      "sentiment_label": "Neutral",
      "reason": "a coworker has owed a small amount for a month",
      "evidence_id": "EV125",
-     "themes": []
+     "themes": [
+      "T4"
+     ]
     },
     {
      "review_id": "RD-0162",
@@ -2102,11 +2127,11 @@
     "non_return_stated_signalled": 25.3
    },
    "T4": {
-    "all": 61.9,
+    "all": 33.1,
     "return": 20.0,
-    "non_return": 78.8,
+    "non_return": 38.4,
     "return_stated_signalled": 20.0,
-    "non_return_stated_signalled": 78.8
+    "non_return_stated_signalled": 38.4
    },
    "T5": {
     "all": 28.1,
@@ -2271,11 +2296,11 @@
    },
    "slow_payer": {
     "label": "People who pay late, forget or never pay",
-    "all": 50.4,
+    "all": 10.8,
     "return": 2.5,
-    "non_return": 69.7,
+    "non_return": 14.1,
     "return_stated_signalled": 2.5,
-    "non_return_stated_signalled": 69.7
+    "non_return_stated_signalled": 14.1
    }
   },
   "return_share_by_segment": {
@@ -2403,9 +2428,9 @@
    {
     "issue": "People who pay late, forget or never pay",
     "code": "slow_payer",
-    "non_return_pct": 69.7,
+    "non_return_pct": 14.1,
     "return_pct": 2.5,
-    "gap_points": 67.2
+    "gap_points": 11.6
    },
    {
     "issue": "Reminders and notifications",

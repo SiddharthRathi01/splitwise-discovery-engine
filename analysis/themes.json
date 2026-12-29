@@ -1,49 +1,49 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-28T14:56:25+00:00",
+ "generated_at": "2026-12-29T13:01:23+00:00",
  "dataset_reviews": 2837,
  "max_themes": 5,
- "counting_method": "Each review is tested against every theme and counted once in each theme it touches (multi-label), so theme counts add up to more than 2,837. 2120 reviews (74.7%) touch at least one theme, 922 touch two or more, and 717 (25.3%) touch none (mostly short generic comments). Percentages use the 2,837-review dataset as denominator. A theme is a topic, so it includes praise as well as problems; each subtheme shows how many of its reviews are Negative or Mixed.",
+ "counting_method": "Each review is tested against every theme and counted once in each theme it touches (multi-label), so theme counts add up to more than 2,837. 2133 reviews (75.2%) touch at least one theme, 928 touch two or more, and 704 (24.8%) touch none (mostly short generic comments). Percentages use the 2,837-review dataset as denominator. A theme is a topic, so it includes praise as well as problems; each subtheme shows how many of its reviews are Negative or Mixed.",
  "emergence": "Themes were derived from the nine questions in the brief and then checked against the data: phrase-frequency scans of positive, negative and mixed reviews, reading random hits for every code and re-coding where the hits were off-topic. 24 codes were grouped into five themes.",
  "theme_overlap_matrix": {
   "T1": {
    "T1": 575,
    "T2": 102,
    "T3": 129,
-   "T4": 35,
+   "T4": 37,
    "T5": 202
   },
   "T2": {
    "T1": 102,
    "T2": 624,
    "T3": 164,
-   "T4": 50,
+   "T4": 54,
    "T5": 232
   },
   "T3": {
    "T1": 129,
    "T2": 164,
    "T3": 808,
-   "T4": 70,
+   "T4": 73,
    "T5": 265
   },
   "T4": {
-   "T1": 35,
-   "T2": 50,
-   "T3": 70,
-   "T4": 268,
-   "T5": 82
+   "T1": 37,
+   "T2": 54,
+   "T3": 73,
+   "T4": 289,
+   "T5": 83
   },
   "T5": {
    "T1": 202,
    "T2": 232,
    "T3": 265,
-   "T4": 82,
+   "T4": 83,
    "T5": 962
   }
  },
- "unique_reviews_with_at_least_one_theme": 2120,
- "reviews_with_no_theme": 717,
+ "unique_reviews_with_at_least_one_theme": 2133,
+ "reviews_with_no_theme": 704,
  "top_three_by_evidence": [
   "T3",
   "T5",
@@ -1098,7 +1098,7 @@
     "reach": 1.0,
     "negative_or_mixed_share": 0.234,
     "source_breadth": 1.0,
-    "metric_link": 0.34,
+    "metric_link": 0.341,
     "score": 0.671,
     "formula": "0.40*reach(n/largest theme) + 0.30*share Negative/Mixed + 0.15*share of the 4 sources where the theme is in >=5% of reviews + 0.15*share of the theme's reviews that talk about settling, owing, asking or reminding (closeness to the metric)"
    },
@@ -2224,8 +2224,8 @@
     "reach": 0.598,
     "negative_or_mixed_share": 0.557,
     "source_breadth": 1.0,
-    "metric_link": 0.268,
-    "score": 0.596,
+    "metric_link": 0.271,
+    "score": 0.597,
     "formula": "0.40*reach(n/largest theme) + 0.30*share Negative/Mixed + 0.15*share of the 4 sources where the theme is in >=5% of reviews + 0.15*share of the theme's reviews that talk about settling, owing, asking or reminding (closeness to the metric)"
    },
    "review_ids": [
@@ -2951,8 +2951,8 @@
     "reach": 0.649,
     "negative_or_mixed_share": 0.458,
     "source_breadth": 1.0,
-    "metric_link": 0.312,
-    "score": 0.594,
+    "metric_link": 0.317,
+    "score": 0.595,
     "formula": "0.40*reach(n/largest theme) + 0.30*share Negative/Mixed + 0.15*share of the 4 sources where the theme is in >=5% of reviews + 0.15*share of the theme's reviews that talk about settling, owing, asking or reminding (closeness to the metric)"
    },
    "review_ids": [
@@ -3595,28 +3595,28 @@
    "theme_id": "T4",
    "name": "Chasing, reminders and awkwardness: who asks, who pays late",
    "definition": "What happens between 'added' and 'paid': asking for money, wishing the app would remind people, people who forget or delay, and the awkwardness of raising it.",
-   "review_count": 268,
-   "pct_of_dataset": 9.4,
+   "review_count": 289,
+   "pct_of_dataset": 10.2,
    "sentiment": {
     "Positive": {
-     "n": 104,
-     "pct": 38.8
+     "n": 108,
+     "pct": 37.4
     },
     "Negative": {
-     "n": 49,
-     "pct": 18.3
+     "n": 55,
+     "pct": 19.0
     },
     "Neutral": {
-     "n": 49,
-     "pct": 18.3
+     "n": 55,
+     "pct": 19.0
     },
     "Mixed": {
-     "n": 63,
+     "n": 68,
      "pct": 23.5
     },
     "Uncertain": {
      "n": 3,
-     "pct": 1.1
+     "pct": 1.0
     }
    },
    "by_source": [
@@ -3637,8 +3637,8 @@
     },
     {
      "source": "Reddit",
-     "n": 49,
-     "pct_of_source_reviews": 27.4
+     "n": 70,
+     "pct_of_source_reviews": 39.1
     }
    ],
    "subthemes": [
@@ -3647,7 +3647,7 @@
      "name": "Reminders and notifications",
      "n": 182,
      "pct_of_dataset": 6.4,
-     "pct_of_theme": 67.9,
+     "pct_of_theme": 63.0,
      "negative_or_mixed_share": 40.1,
      "rule_precision_estimate": 0.85,
      "evidence_ids": [
@@ -3659,7 +3659,7 @@
      "name": "Awkwardness of asking for money",
      "n": 44,
      "pct_of_dataset": 1.6,
-     "pct_of_theme": 16.4,
+     "pct_of_theme": 15.2,
      "negative_or_mixed_share": 52.3,
      "rule_precision_estimate": 0.8,
      "evidence_ids": [
@@ -3669,10 +3669,10 @@
     {
      "subtheme_id": "T4.slow_payer",
      "name": "People who pay late, forget or never pay",
-     "n": 75,
-     "pct_of_dataset": 2.6,
-     "pct_of_theme": 28.0,
-     "negative_or_mixed_share": 44.0,
+     "n": 105,
+     "pct_of_dataset": 3.7,
+     "pct_of_theme": 36.3,
+     "negative_or_mixed_share": 49.5,
      "rule_precision_estimate": 1.0,
      "evidence_ids": [
       "EV020"
@@ -3681,18 +3681,18 @@
    ],
    "return_signals": {
     "return": 8,
-    "non_return": 78,
-    "non_return_pct": 29.1,
+    "non_return": 99,
+    "non_return_pct": 34.3,
     "return_stated_or_signalled": 8,
-    "non_return_stated_or_signalled": 78,
-    "non_return_stated_or_signalled_pct": 29.1
+    "non_return_stated_or_signalled": 99,
+    "non_return_stated_or_signalled_pct": 34.3
    },
    "evidence_score": {
-    "reach": 0.279,
-    "negative_or_mixed_share": 0.418,
+    "reach": 0.3,
+    "negative_or_mixed_share": 0.426,
     "source_breadth": 1.0,
     "metric_link": 1.0,
-    "score": 0.537,
+    "score": 0.548,
     "formula": "0.40*reach(n/largest theme) + 0.30*share Negative/Mixed + 0.15*share of the 4 sources where the theme is in >=5% of reviews + 0.15*share of the theme's reviews that talk about settling, owing, asking or reminding (closeness to the metric)"
    },
    "review_ids": [
@@ -3902,14 +3902,21 @@
     "GP-2403",
     "GP-2405",
     "RD-0001",
+    "RD-0004",
     "RD-0005",
+    "RD-0009",
     "RD-0011",
+    "RD-0012",
+    "RD-0013",
     "RD-0017",
     "RD-0019",
     "RD-0021",
     "RD-0022",
     "RD-0025",
     "RD-0035",
+    "RD-0037",
+    "RD-0039",
+    "RD-0040",
     "RD-0041",
     "RD-0042",
     "RD-0043",
@@ -3919,6 +3926,8 @@
     "RD-0054",
     "RD-0057",
     "RD-0058",
+    "RD-0059",
+    "RD-0061",
     "RD-0064",
     "RD-0066",
     "RD-0069",
@@ -3929,22 +3938,34 @@
     "RD-0076",
     "RD-0079",
     "RD-0080",
+    "RD-0081",
     "RD-0082",
     "RD-0085",
+    "RD-0088",
     "RD-0093",
     "RD-0096",
     "RD-0097",
+    "RD-0100",
     "RD-0103",
+    "RD-0105",
     "RD-0107",
+    "RD-0114",
+    "RD-0115",
+    "RD-0124",
+    "RD-0125",
     "RD-0126",
     "RD-0129",
+    "RD-0134",
+    "RD-0136",
     "RD-0140",
     "RD-0143",
     "RD-0147",
     "RD-0148",
+    "RD-0151",
     "RD-0152",
     "RD-0156",
     "RD-0157",
+    "RD-0161",
     "RD-0162",
     "RD-0163",
     "RD-0164",
@@ -3973,7 +3994,7 @@
     "EV037",
     "EV038"
    ],
-   "interpretation": "The shortest theme and the closest to the metric: 182 reviews ask for reminders or notifications, 44 describe the awkwardness of asking for money, and 75 describe people who pay late, forget or never pay. Most reviewers write about the app, so how often this happens cannot be read from here."
+   "interpretation": "The shortest theme and the closest to the metric: 182 reviews ask for reminders or notifications, 44 describe the awkwardness of asking for money, and 105 describe people who pay late, forget or never pay. Most reviewers write about the app, so how often this happens cannot be read from here."
   }
  ],
  "note": "Themes are topics, not only complaints. T5 (what already works) holds most of the praise; T1 is the biggest group of reviews but its largest part is about pricing, not settling."

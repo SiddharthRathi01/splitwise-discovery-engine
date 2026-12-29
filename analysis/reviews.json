@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-28T14:56:25+00:00",
+ "generated_at": "2026-12-29T13:01:23+00:00",
  "reviews": [
   {
    "record_id": "AR-0001",
@@ -67859,7 +67859,8 @@
    "issues": [
     "settle_flow",
     "reminder_request",
-    "awkward_ask"
+    "awkward_ask",
+    "slow_payer"
    ],
    "unmet_needs": [
     "N01",
@@ -67924,7 +67925,8 @@
    "review_title": null,
    "review_text": "Next time, make sure you settle up within a week. Anything more, and they forget all the fun they had and only remember you asking them money.",
    "themes": [
-    "T3"
+    "T3",
+    "T4"
    ],
    "return_class": "Stays open",
    "return_basis": "Signalled",
@@ -67932,7 +67934,8 @@
    "return_reason": "after more than a week people forget and only remember being asked for money",
    "return_subtype": "",
    "issues": [
-    "settle_flow"
+    "settle_flow",
+    "slow_payer"
    ],
    "unmet_needs": [],
    "alternatives": []
@@ -68052,13 +68055,17 @@
    "settle_method": null,
    "review_title": null,
    "review_text": "Exactly, same situation ! I really didn't mind paying bills because I always thought they would pay some day, and then it keeps adding up, and you never really get the value back, I unnecessarily have to pay huge bills which makes going out to eat feel more stressful than enjoyable",
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "return_class": "Stays open",
    "return_basis": "Stated",
    "return_confidence": "High",
    "return_reason": "kept paying bills expecting repayment, the amount keeps adding up",
    "return_subtype": "",
-   "issues": [],
+   "issues": [
+    "slow_payer"
+   ],
    "unmet_needs": [],
    "alternatives": []
   },
@@ -68128,7 +68135,8 @@
    "review_text": "We have simplify debt enabled, so we never really \"pay\" each other explicitly. It just keeps getting adjusted as someone else picks the tab next time. Maybe once in a quarter, we settle the leftover balances.",
    "themes": [
     "T2",
-    "T3"
+    "T3",
+    "T4"
    ],
    "return_class": "Stays open",
    "return_basis": "Stated",
@@ -68137,7 +68145,8 @@
    "return_subtype": "",
    "issues": [
     "simplify_confusion",
-    "settle_flow"
+    "settle_flow",
+    "slow_payer"
    ],
    "unmet_needs": [],
    "alternatives": []
@@ -68154,13 +68163,17 @@
    "settle_method": null,
    "review_title": null,
    "review_text": "You are missing the human factor here. You have good people in your circle and hence you are unable to imagine free loaders who don't want to pay. So in OPs situation no one else will ever pay the tab so the debt will keep rising as a number in Splitwise.",
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "return_class": "Stays open",
    "return_basis": "Signalled",
    "return_confidence": "Medium",
    "return_reason": "with people who do not want to pay the debt keeps rising on the app",
    "return_subtype": "",
-   "issues": [],
+   "issues": [
+    "slow_payer"
+   ],
    "unmet_needs": [],
    "alternatives": []
   },
@@ -68780,6 +68793,7 @@
    "review_text": "AITA for asking everyone to pay back their part immedietely after me paying for the group?\n\nIn college i have made some good friends. The problem here is whenever we go outside and there has to be some payment, one of us pays on everyone's behalf and we pay him our part later.\n\nI'm a type of person who never wants to keep someone else's money, so pay my part on the spot. However others in the group are like we will pay later and like that.\n\nI typically avoid to be the leader at paying for the whole group due to this but sometimes i do. Like i did yesterday.\n\nAlso i expect everyone to be like me and pay upfront and why to give someone else stress about your debts.\n\nI feel very bad for asking money as they all will be like \"kyo pagal hora h itna, de dege terko kaha jare h\".\n\nLike even if i owe 6 guys 400 each. It is 400 to them but it is 2400 for me. If i'm going with 1 person i can manage his 400, like 800 wont hurt me but 2400 for 6 people will for sure keep giving me tension till i get my money back.",
    "themes": [
     "T2",
+    "T4",
     "T5"
    ],
    "return_class": "Stays open",
@@ -68789,6 +68803,7 @@
    "return_subtype": "",
    "issues": [
     "dispute_fairness",
+    "slow_payer",
     "pos_clarity"
    ],
    "unmet_needs": [],
@@ -68835,7 +68850,8 @@
    "review_title": null,
    "review_text": "This is unfortunately, part and parcel of grouping with friends. Back in college, I was in a similar situation like you. The rule I excercise here is - don't expect people(yes, even friends) will pay you back immediately and so only part with the amount of money you can afford to lose. I had a fairly large circle of friends from different departments back in college, so I'd find I was in a situation where I had to pay for the group many times. Granted, I also had good friends who would pay me back but I never actively hounded them for it (the expectation then was because we were broke ass college students, funds were always tight so we would always pitch in for each other.). I paid them back on priority whenever I could.",
    "themes": [
-    "T2"
+    "T2",
+    "T4"
    ],
    "return_class": "Stays open",
    "return_basis": "Signalled",
@@ -68843,7 +68859,8 @@
    "return_reason": "do not expect even friends to pay back immediately",
    "return_subtype": "",
    "issues": [
-    "dispute_fairness"
+    "dispute_fairness",
+    "slow_payer"
    ],
    "unmet_needs": [],
    "alternatives": []
@@ -68861,7 +68878,8 @@
    "review_title": null,
    "review_text": "You probably have friends who are laid back about that stuff, they might pay you later (most likely) or not pay at all (less likely but possible). Make a note of the amount they owe you and just wait for them to pay you back. And now onwards don't be the person who pays for everyone else. Just pay your fair share and always pretend that you are running low on money.",
    "themes": [
-    "T2"
+    "T2",
+    "T4"
    ],
    "return_class": "Stays open",
    "return_basis": "Signalled",
@@ -68869,7 +68887,8 @@
    "return_reason": "friends are laid back and often pay later or not at all",
    "return_subtype": "",
    "issues": [
-    "dispute_fairness"
+    "dispute_fairness",
+    "slow_payer"
    ],
    "unmet_needs": [],
    "alternatives": []
@@ -69101,7 +69120,8 @@
    "issues": [
     "dispute_fairness",
     "settle_flow",
-    "reminder_request"
+    "reminder_request",
+    "slow_payer"
    ],
    "unmet_needs": [],
    "alternatives": []
@@ -69318,7 +69338,8 @@
    "return_reason": "a roommate has not repaid for weeks",
    "return_subtype": "",
    "issues": [
-    "reminder_request"
+    "reminder_request",
+    "slow_payer"
    ],
    "unmet_needs": [],
    "alternatives": []
@@ -69364,7 +69385,8 @@
    "review_title": null,
    "review_text": "This also happened with me, I had two close friends who never gave my money back. If we go to eat somewhere, and during time of bill/cheque one would call someone and another would go to loo. We didn't invite them anywhere and if we went outside, I use to be like \"I am broke\".",
    "themes": [
-    "T1"
+    "T1",
+    "T4"
    ],
    "return_class": "Stays open",
    "return_basis": "Stated",
@@ -69372,7 +69394,8 @@
    "return_reason": "two close friends never gave the money back",
    "return_subtype": "",
    "issues": [
-    "non_user_friction"
+    "non_user_friction",
+    "slow_payer"
    ],
    "unmet_needs": [],
    "alternatives": []
@@ -69415,13 +69438,17 @@
    "settle_method": null,
    "review_title": null,
    "review_text": "Asking for your own money is not a mistake. If he does not return it ask again, it's your money. If you still don't get it back cut that out of the common bills you have to pay. If you let it go once it'll keep going and escalating. My roommate had the same problem with his friend took 2.5 k but returned 1.8 the rest is still not returned.",
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "return_class": "Stays open",
    "return_basis": "Signalled",
    "return_confidence": "Medium",
    "return_reason": "a roommate's friend repaid part of 2.5k and the rest is still owed",
    "return_subtype": "",
-   "issues": [],
+   "issues": [
+    "slow_payer"
+   ],
    "unmet_needs": [],
    "alternatives": []
   },
@@ -69954,13 +69981,17 @@
    "settle_method": null,
    "review_title": null,
    "review_text": "bold of you to assume that they're going to pay even after setting up the ledger (cries in 15k+ debt)",
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "return_class": "Stays open",
    "return_basis": "Stated",
    "return_confidence": "High",
    "return_reason": "debt of over 15k even with a ledger set up",
    "return_subtype": "",
-   "issues": [],
+   "issues": [
+    "slow_payer"
+   ],
    "unmet_needs": [],
    "alternatives": []
   },
@@ -70120,13 +70151,17 @@
    "settle_method": null,
    "review_title": null,
    "review_text": "I faced a similar issue with some of my friends who always had an issue with paying for their food and I made the payment and was always behind them to give me back my money. It happened a couple of times back to back and, since then, i stopped going out with them.",
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "return_class": "Stays open",
    "return_basis": "Stated",
    "return_confidence": "High",
    "return_reason": "was always chasing friends to be repaid",
    "return_subtype": "",
-   "issues": [],
+   "issues": [
+    "slow_payer"
+   ],
    "unmet_needs": [],
    "alternatives": []
   },
@@ -70419,7 +70454,8 @@
    "review_title": null,
    "review_text": "I have this baniya friend since childhood who on books is much more financially stable than I am. When we hang out and if I ever owe him I pay him right away and clear all hisaab instantly. When it comes to him paying me back, he simply makes excuses about how someone else owes him and that I should ask that other person for the same. The owed amounts are barely 3-4k. Used to make me beg for my own money literally. UNTIL, I refused to pay whenever my share on splitwise used to show positive.",
    "themes": [
-    "T3"
+    "T3",
+    "T4"
    ],
    "return_class": "Stays open",
    "return_basis": "Stated",
@@ -70427,7 +70463,8 @@
    "return_reason": "had to beg for his own money for amounts of 3 to 4 thousand",
    "return_subtype": "",
    "issues": [
-    "settle_flow"
+    "settle_flow",
+    "slow_payer"
    ],
    "unmet_needs": [
     "N07"
@@ -70510,7 +70547,8 @@
    "return_subtype": "",
    "issues": [
     "reminder_request",
-    "awkward_ask"
+    "awkward_ask",
+    "slow_payer"
    ],
    "unmet_needs": [
     "N14"
@@ -70557,13 +70595,17 @@
    "settle_method": null,
    "review_title": null,
    "review_text": "Happens to me all d time... just last week I went to dayara bhugyal trek... made friends there... spend some money n even those new friends didnt gave their share even after sending breakup twice... can't help it buddy just ignore n go ahead",
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "return_class": "Stays open",
    "return_basis": "Stated",
    "return_confidence": "High",
    "return_reason": "new friends did not pay even after the breakup was sent twice",
    "return_subtype": "",
-   "issues": [],
+   "issues": [
+    "slow_payer"
+   ],
    "unmet_needs": [],
    "alternatives": []
   },
@@ -70763,13 +70805,17 @@
    "settle_method": null,
    "review_title": null,
    "review_text": "hehe we keep adding and nobody pays up. the money is only on app and will never make it to bank",
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "return_class": "Stays open",
    "return_basis": "Stated",
    "return_confidence": "High",
    "return_reason": "balances are added on the app but nobody pays up",
    "return_subtype": "",
-   "issues": [],
+   "issues": [
+    "slow_payer"
+   ],
    "unmet_needs": [],
    "alternatives": []
   },
@@ -70785,13 +70831,17 @@
    "settle_method": null,
    "review_title": null,
    "review_text": "It's a split, most of us take turns and pay, but i noticed a couple who never did",
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "return_class": "Stays open",
    "return_basis": "Stated",
    "return_confidence": "High",
    "return_reason": "most take turns paying, a couple never did",
    "return_subtype": "",
-   "issues": [],
+   "issues": [
+    "slow_payer"
+   ],
    "unmet_needs": [],
    "alternatives": []
   },
@@ -70989,13 +71039,17 @@
    "settle_method": null,
    "review_title": null,
    "review_text": "I never paid the bill myself because i never paid had the money to cover everyones bill and even if I did most of them would repay but some never even pay the split is what I have noticed. I wait for the bill, divide it evenly and send it to the person who is going to pay before he pays cuz we never know if he himself if he/she is short by a little.",
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "return_class": "Stays open",
    "return_basis": "Signalled",
    "return_confidence": "Medium",
    "return_reason": "most repay, some never pay their split",
    "return_subtype": "",
-   "issues": [],
+   "issues": [
+    "slow_payer"
+   ],
    "unmet_needs": [],
    "alternatives": []
   },
@@ -71011,13 +71065,17 @@
    "settle_method": null,
    "review_title": null,
    "review_text": "My \"friend\" (mostly flatmates who became friends) owe me ~60k. I don't ask because it feels cheap and I'm afraid I'll lose them",
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "return_class": "Stays open",
    "return_basis": "Stated",
    "return_confidence": "High",
    "return_reason": "flatmates owe about 60k and the writer does not ask",
    "return_subtype": "",
-   "issues": [],
+   "issues": [
+    "slow_payer"
+   ],
    "unmet_needs": [],
    "alternatives": []
   },
@@ -71044,7 +71102,8 @@
    "return_subtype": "",
    "issues": [
     "settle_flow",
-    "reminder_request"
+    "reminder_request",
+    "slow_payer"
    ],
    "unmet_needs": [
     "N01"
@@ -71231,7 +71290,8 @@
    "review_title": null,
    "review_text": "Exactly. Made us upset on the last trip and the day before we fly home she hands me 500 euro.",
    "themes": [
-    "T1"
+    "T1",
+    "T4"
    ],
    "return_class": "Stays open",
    "return_basis": "Stated",
@@ -71239,7 +71299,8 @@
    "return_reason": "paid only the day before flying home",
    "return_subtype": "",
    "issues": [
-    "currency"
+    "currency",
+    "slow_payer"
    ],
    "unmet_needs": [
     "N10"
@@ -71286,13 +71347,17 @@
    "settle_method": null,
    "review_title": null,
    "review_text": "My next trip is with four of us and one made a spreadsheet with cost. We split the apartments four ways. One booked all the trains and day tours and we have paid as every bill comes in. We have one friend that is slow to pay and she isn't on this trip. Do it now or there will be hard feelings. I hate getting one dinner bill and trying to figure out who pays what. I love ordering from an app for example wetherspoons. That makes life so much easier.",
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "return_class": "Stays open",
    "return_basis": "Stated",
    "return_confidence": "High",
    "return_reason": "one friend is slow to pay",
    "return_subtype": "",
-   "issues": [],
+   "issues": [
+    "slow_payer"
+   ],
    "unmet_needs": [],
    "alternatives": [
     "A3"
@@ -71389,7 +71454,8 @@
    "return_reason": "six housemates pay on time, one always puts it off and pays last minute or late",
    "return_subtype": "",
    "issues": [
-    "reminder_request"
+    "reminder_request",
+    "slow_payer"
    ],
    "unmet_needs": [],
    "alternatives": []
@@ -71642,13 +71708,17 @@
    "settle_method": null,
    "review_title": null,
    "review_text": "Friend hasn't payed for their part\n\nI recently went on a trip with a friend. This trip had been planned 3 months before we actually left. We came to an agreement that I would pay for the stay and they would pay for something else which added up to about the same amount. When the time came to pay they didn't and I ended up paying for their part and they said they would send me the money for it. The entire trip goes by, we get back home and they still haven't sent the money. Now I feel taken advantaged of and feel like I just gave the friend a free trip while it cost me 2k. What should I do?",
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "return_class": "Stays open",
    "return_basis": "Stated",
    "return_confidence": "High",
    "return_reason": "a friend has not sent the money after the trip",
    "return_subtype": "",
-   "issues": [],
+   "issues": [
+    "slow_payer"
+   ],
    "unmet_needs": [],
    "alternatives": []
   },
@@ -71767,7 +71837,8 @@
    "return_reason": "waited two weeks after a trip, paid a week after asking",
    "return_subtype": "",
    "issues": [
-    "awkward_ask"
+    "awkward_ask",
+    "slow_payer"
    ],
    "unmet_needs": [
     "N14"
@@ -71797,7 +71868,8 @@
    "return_subtype": "",
    "issues": [
     "upi_gap",
-    "awkward_ask"
+    "awkward_ask",
+    "slow_payer"
    ],
    "unmet_needs": [
     "N01",
@@ -71885,13 +71957,17 @@
    "settle_method": null,
    "review_title": null,
    "review_text": "my coworker owes me $6 from a coffee a month ago, and I haven't spoken to them since.",
-   "themes": [],
+   "themes": [
+    "T4"
+   ],
    "return_class": "Stays open",
    "return_basis": "Stated",
    "return_confidence": "High",
    "return_reason": "a coworker has owed a small amount for a month",
    "return_subtype": "",
-   "issues": [],
+   "issues": [
+    "slow_payer"
+   ],
    "unmet_needs": [],
    "alternatives": []
   },
@@ -71918,6 +71994,7 @@
    "return_subtype": "",
    "issues": [
     "reminder_request",
+    "slow_payer",
     "pos_easy"
    ],
    "unmet_needs": [],

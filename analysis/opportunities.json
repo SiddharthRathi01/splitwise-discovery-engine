@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-28T14:56:25+00:00",
+ "generated_at": "2026-12-29T13:01:23+00:00",
  "dataset_reviews": 2837,
  "opportunities": [
   {
@@ -50,7 +50,7 @@
     "stays_open_pct": 2.8,
     "settles_quickly_pct": 1.1,
     "talks_about_settling_pct": 85.4,
-    "baseline_talks_about_settling_pct": 35.3,
+    "baseline_talks_about_settling_pct": 35.9,
     "evidence_ids": [
      "EV014",
      "EV015",
@@ -830,48 +830,48 @@
    "customer_problem": "Getting paid back depends on someone raising it. People describe dreading the conversation, avoiding it, and wishing the app would do it. The brief rules out automated nudges, so the need is a way for the person owed to ask that is easy and does not feel personal.",
    "supporting_segment": "People who paid first: trips, flatmates, couples",
    "top_group_types_in_evidence": {
-    "Friends (general)": 54,
-    "Trips and holidays": 32,
-    "Flatmates and shared homes": 28,
+    "Friends (general)": 62,
+    "Trips and holidays": 36,
+    "Flatmates and shared homes": 30,
     "Family": 7
    },
    "evidence": {
-    "reviews": 201,
-    "pct_of_dataset": 7.1,
+    "reviews": 215,
+    "pct_of_dataset": 7.6,
     "by_source": {
      "Google Play Store": 131,
      "YouTube": 8,
      "Articles and blogs": 26,
-     "Reddit": 36
+     "Reddit": 50
     },
     "sentiment": {
      "Positive": {
-      "n": 57,
-      "pct": 28.4
+      "n": 59,
+      "pct": 27.4
      },
      "Negative": {
-      "n": 49,
-      "pct": 24.4
+      "n": 55,
+      "pct": 25.6
      },
      "Neutral": {
-      "n": 30,
-      "pct": 14.9
+      "n": 31,
+      "pct": 14.4
      },
      "Mixed": {
-      "n": 64,
-      "pct": 31.8
+      "n": 69,
+      "pct": 32.1
      },
      "Uncertain": {
       "n": 1,
       "pct": 0.5
      }
     },
-    "negative_share_pct": 24.4,
+    "negative_share_pct": 25.6,
     "rating_1_2_share_of_rated_pct": 24.4,
-    "stays_open_pct": 25.9,
-    "settles_quickly_pct": 2.0,
-    "talks_about_settling_pct": 99.0,
-    "baseline_talks_about_settling_pct": 35.3,
+    "stays_open_pct": 30.7,
+    "settles_quickly_pct": 1.9,
+    "talks_about_settling_pct": 99.1,
+    "baseline_talks_about_settling_pct": 35.9,
     "evidence_ids": [
      "EV019",
      "EV020",
@@ -1038,12 +1038,16 @@
      "GP-2405",
      "RD-0001",
      "RD-0005",
+     "RD-0012",
+     "RD-0013",
      "RD-0017",
      "RD-0019",
      "RD-0021",
      "RD-0022",
      "RD-0025",
      "RD-0034",
+     "RD-0037",
+     "RD-0039",
      "RD-0041",
      "RD-0045",
      "RD-0049",
@@ -1051,20 +1055,30 @@
      "RD-0054",
      "RD-0057",
      "RD-0058",
+     "RD-0061",
      "RD-0064",
      "RD-0066",
      "RD-0070",
      "RD-0071",
      "RD-0074",
+     "RD-0081",
      "RD-0085",
+     "RD-0088",
      "RD-0093",
+     "RD-0100",
      "RD-0103",
+     "RD-0105",
      "RD-0107",
+     "RD-0115",
+     "RD-0124",
      "RD-0126",
      "RD-0129",
+     "RD-0134",
+     "RD-0136",
      "RD-0140",
      "RD-0143",
      "RD-0147",
+     "RD-0151",
      "RD-0152",
      "RD-0156",
      "RD-0157",
@@ -1092,17 +1106,17 @@
    "suggested_improvement_hypothesis": "(1) Help me word it: The person owed taps once and gets a message in their own tone, based on what they tell the app (who, how much, how well they know the person). They choose whether and where to send it; the app never sends anything itself. (2) Choose the channel the group already uses: Offer the text for WhatsApp, SMS or a spoken line, because reviewers ask for reminders through WhatsApp, not email. (3) Say what is owed and why: Attach the list of open expenses so the message is factual, not a vague nudge.",
    "suggested_success_metric": "More open balances cleared within 7 days after the person owed uses the helper; fewer balances older than 30 days.",
    "prioritisation": {
-    "frequency": 0.473,
-    "severity": 0.562,
+    "frequency": 0.507,
+    "severity": 0.577,
     "evidence_strength": 1.0,
     "settling_relevance": 1.0,
     "impact_judgement_1_to_5": 5,
-    "score": 0.781,
+    "score": 0.792,
     "formula": "0.25*frequency(share of dataset/15%, cap 1) + 0.20*severity(share Negative or Mixed) + 0.20*evidence(source breadth and volume) + 0.20*metric relevance(2 x share of its reviews that talk about settling, owing, asking or reminding, cap 1) + 0.15*impact(analyst judgement 1-5 on the 7-day settling metric, a hypothesis)"
    },
    "priority_rank": 2,
    "priority": "High",
-   "priority_rationale": "Affects 201 items (7.1% of the dataset), 56.2% Negative or Mixed, present in 4 of 4 sources; 50% of these items talk about settling, owing, asking or reminding.",
+   "priority_rationale": "Affects 215 items (7.6% of the dataset), 57.7% Negative or Mixed, present in 4 of 4 sources; 50% of these items talk about settling, owing, asking or reminding.",
    "pm_brief": {
     "problem": "The balance is visible to everyone, yet the person who paid first still has to raise it. People describe avoiding the conversation, letting small amounts go, and wishing the app would 'say it for them'. Automatic reminders to the person who owes are out of scope, so any answer must be started by the person who is owed.",
     "who_is_affected": "The person who paid first or lent money, in trips, flatmates and couples.",
@@ -1182,7 +1196,7 @@
     "stays_open_pct": 2.2,
     "settles_quickly_pct": 0.4,
     "talks_about_settling_pct": 35.3,
-    "baseline_talks_about_settling_pct": 35.3,
+    "baseline_talks_about_settling_pct": 35.9,
     "evidence_ids": [
      "EV013",
      "EV011",
@@ -1557,7 +1571,7 @@
     "stays_open_pct": 0.8,
     "settles_quickly_pct": 0.0,
     "talks_about_settling_pct": 32.4,
-    "baseline_talks_about_settling_pct": 35.3,
+    "baseline_talks_about_settling_pct": 35.9,
     "evidence_ids": [
      "EV008",
      "EV009",
@@ -1914,7 +1928,7 @@
     "stays_open_pct": 0.4,
     "settles_quickly_pct": 0.7,
     "talks_about_settling_pct": 21.8,
-    "baseline_talks_about_settling_pct": 35.3,
+    "baseline_talks_about_settling_pct": 35.9,
     "evidence_ids": [
      "EV001",
      "EV003",
@@ -2298,7 +2312,7 @@
     "stays_open_pct": 1.2,
     "settles_quickly_pct": 0.0,
     "talks_about_settling_pct": 85.7,
-    "baseline_talks_about_settling_pct": 35.3,
+    "baseline_talks_about_settling_pct": 35.9,
     "evidence_ids": [
      "EV017",
      "EV016",
@@ -2491,7 +2505,7 @@
     "stays_open_pct": 0.4,
     "settles_quickly_pct": 0.4,
     "talks_about_settling_pct": 22.7,
-    "baseline_talks_about_settling_pct": 35.3,
+    "baseline_talks_about_settling_pct": 35.9,
     "evidence_ids": [
      "EV006"
     ],
@@ -2847,8 +2861,8 @@
     "rating_1_2_share_of_rated_pct": 28.6,
     "stays_open_pct": 3.3,
     "settles_quickly_pct": 0.0,
-    "talks_about_settling_pct": 33.3,
-    "baseline_talks_about_settling_pct": 35.3,
+    "talks_about_settling_pct": 33.8,
+    "baseline_talks_about_settling_pct": 35.9,
     "evidence_ids": [
      "EV002",
      "EV004",
@@ -3085,14 +3099,14 @@
     "frequency": 0.5,
     "severity": 0.531,
     "evidence_strength": 0.6,
-    "settling_relevance": 0.667,
+    "settling_relevance": 0.676,
     "impact_judgement_1_to_5": 3,
-    "score": 0.574,
+    "score": 0.576,
     "formula": "0.25*frequency(share of dataset/15%, cap 1) + 0.20*severity(share Negative or Mixed) + 0.20*evidence(source breadth and volume) + 0.20*metric relevance(2 x share of its reviews that talk about settling, owing, asking or reminding, cap 1) + 0.15*impact(analyst judgement 1-5 on the 7-day settling metric, a hypothesis)"
    },
    "priority_rank": 8,
    "priority": "Low",
-   "priority_rationale": "Affects 213 items (7.5% of the dataset), 53.1% Negative or Mixed, present in 1 of 4 sources; 33% of these items talk about settling, owing, asking or reminding.",
+   "priority_rationale": "Affects 213 items (7.5% of the dataset), 53.1% Negative or Mixed, present in 1 of 4 sources; 34% of these items talk about settling, owing, asking or reminding.",
    "pm_brief": {
     "problem": "Real splits are unequal or partial, in several currencies or repeating monthly. When the app cannot express them, people split elsewhere and the record drifts away from what they think they owe.",
     "who_is_affected": "Flatmates, international trips.",
@@ -3168,7 +3182,7 @@
     "stays_open_pct": 1.8,
     "settles_quickly_pct": 3.5,
     "talks_about_settling_pct": 26.3,
-    "baseline_talks_about_settling_pct": 35.3,
+    "baseline_talks_about_settling_pct": 35.9,
     "evidence_ids": [
      "EV005"
     ],

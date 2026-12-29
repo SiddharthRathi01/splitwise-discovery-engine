@@ -22,7 +22,7 @@ An AI-powered discovery engine that reads public feedback about Splitwise and sh
 | **3 · Read** | Each item is read for sentiment, the problem raised and what it says about how fast a balance settles | 92.5% given a settling-speed reading |
 | **4 · Group** | Problems and unmet needs are grouped into recurring themes | 5 themes, 14 unmet needs |
 | **5 · Prioritise** | Opportunities are scored on reach, how unhappy people are, evidence strength, closeness to settling and impact | 9 ranked opportunities, each with a product brief |
-| **6 · Prove** | Every finding links to verbatim quotes and their source | 340 quotes, each checked word for word |
+| **6 · Prove** | Every finding links to verbatim quotes and their source | 341 quotes, each checked word for word |
 
 The live app also runs the engine on a CSV a visitor uploads (with an LLM on Cloudflare Workers AI) and answers free-text questions about the feedback, each answer backed by quotes that are checked word for word. A visitor's file is analysed for that visit only and is never stored.
 
@@ -32,13 +32,13 @@ The live app also runs the engine on a CSV a visitor uploads (with an LLM on Clo
 - **Most requested change:** free use for regular groups with no daily cap, raised in 247 reviews (8.7%).
 - **Top opportunities:**
   1. Make "who pays whom, how much, and how" unmistakable at the end (score 88)
-  2. Help the person who is owed to ask, without it feeling like asking (78)
+  2. Help the person who is owed to ask, without it feeling like asking (79)
   3. A group view of what is still open, and a clear way to close it (73)
 - **Settling speed:** 99 items describe balances staying open and 40 describe settling quickly. These are what people wrote, not settling rates.
 
 ## How the results were checked
 - **Golden set:** 20 comments labelled by hand, then analysed by the engine: 15 full matches, 2 partial, 3 non-matches (sentiment 80% agreement, settling speed 80%).
-- **Quotes:** all 340 quotes shown in the analysis appear word for word in the original text.
+- **Quotes:** all 341 quotes shown in the analysis appear word for word in the original text.
 - **Sentiment:** a random re-read of 60 labels agreed on 47 (78%).
 - **Bias:** Google Play is 85% of the data, so every mood chart is shown per source; the AI Evidence Log explains this and the quiet settlers who leave no post.
 

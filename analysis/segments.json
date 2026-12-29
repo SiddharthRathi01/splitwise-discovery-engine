@@ -1,6 +1,6 @@
 {
  "schema_version": "1.0",
- "generated_at": "2026-12-28T14:56:25+00:00",
+ "generated_at": "2026-12-29T13:01:23+00:00",
  "dataset_reviews": 2837,
  "group_type": {
   "min_n_for_listing": 15,
@@ -32,8 +32,8 @@
       "pct": 22.7
      },
      "T4": {
-      "n": 44,
-      "pct": 7.2
+      "n": 48,
+      "pct": 7.9
      },
      "T5": {
       "n": 323,
@@ -715,8 +715,8 @@
       "pct": 22.7
      },
      "T4": {
-      "n": 40,
-      "pct": 17.2
+      "n": 43,
+      "pct": 18.5
      },
      "T5": {
       "n": 106,
@@ -734,14 +734,14 @@
       "pct": 16.7
      },
      {
+      "issue": "People who pay late, forget or never pay",
+      "n": 26,
+      "pct": 11.2
+     },
+     {
       "issue": "Free-tier daily cap, Pro paywall and ads",
       "n": 24,
       "pct": 10.3
-     },
-     {
-      "issue": "Reminders and notifications",
-      "n": 22,
-      "pct": 9.4
      }
     ],
     "return_signals": {
@@ -749,7 +749,7 @@
      "Stays open": 80,
      "Insufficient Evidence": 19
     },
-    "important_difference": "Over-indexes on 'People who pay late, forget or never pay' (8.6% of its reviews vs 2.6% overall)",
+    "important_difference": "Over-indexes on 'People who pay late, forget or never pay' (11.2% of its reviews vs 3.7% overall)",
     "avg_rating_where_rated": 3.77,
     "by_source": {
      "Google Play Store": 183,
@@ -1023,8 +1023,8 @@
       "pct": 19.8
      },
      "T4": {
-      "n": 8,
-      "pct": 7.9
+      "n": 9,
+      "pct": 8.9
      },
      "T5": {
       "n": 45,
@@ -1199,8 +1199,8 @@
       "pct": 29.6
      },
      "T4": {
-      "n": 2,
-      "pct": 7.4
+      "n": 3,
+      "pct": 11.1
      },
      "T5": {
       "n": 7,
@@ -1218,12 +1218,12 @@
       "pct": 22.2
      },
      {
-      "issue": "Fairness, trust and arguments",
-      "n": 2,
-      "pct": 7.4
+      "issue": "People who pay late, forget or never pay",
+      "n": 3,
+      "pct": 11.1
      },
      {
-      "issue": "Wanting a clearer overview of who owes whom",
+      "issue": "Fairness, trust and arguments",
       "n": 2,
       "pct": 7.4
      }
@@ -1335,7 +1335,7 @@
      "Stays open": 28,
      "Insufficient Evidence": 7
     },
-    "important_difference": "Over-indexes on 'People who pay late, forget or never pay' (7.4% of its reviews vs 2.6% overall)",
+    "important_difference": "Over-indexes on 'People who pay late, forget or never pay' (8.4% of its reviews vs 3.7% overall)",
     "avg_rating_where_rated": 3.97,
     "by_source": {
      "Google Play Store": 73,
@@ -1470,8 +1470,8 @@
       "pct": 21.5
      },
      "T4": {
-      "n": 80,
-      "pct": 9.6
+      "n": 91,
+      "pct": 10.9
      },
      "T5": {
       "n": 298,
@@ -2379,8 +2379,8 @@
       "pct": 34.6
      },
      "T4": {
-      "n": 126,
-      "pct": 8.8
+      "n": 133,
+      "pct": 9.3
      },
      "T5": {
       "n": 399,
@@ -4529,8 +4529,8 @@
       "pct": 99.7
      },
      "T4": {
-      "n": 22,
-      "pct": 7.5
+      "n": 23,
+      "pct": 7.8
      },
      "T5": {
       "n": 107,
@@ -4898,8 +4898,8 @@
       "pct": 14.9
      },
      "T4": {
-      "n": 217,
-      "pct": 9.4
+      "n": 237,
+      "pct": 10.3
      },
      "T5": {
       "n": 781,
@@ -7305,8 +7305,8 @@
      },
      {
       "issue": "People who pay late, forget or never pay",
-      "n": 9,
-      "pct": 9.7
+      "n": 10,
+      "pct": 10.8
      }
     ],
     "return_signals": {
@@ -7448,8 +7448,8 @@
       "pct": 26.5
      },
      "T4": {
-      "n": 55,
-      "pct": 14.6
+      "n": 62,
+      "pct": 16.4
      },
      "T5": {
       "n": 115,
@@ -7900,8 +7900,8 @@
       "pct": 26.6
      },
      "T4": {
-      "n": 38,
-      "pct": 8.8
+      "n": 41,
+      "pct": 9.5
      },
      "T5": {
       "n": 211,
@@ -8594,8 +8594,8 @@
       "pct": 29.8
      },
      "T4": {
-      "n": 173,
-      "pct": 8.7
+      "n": 185,
+      "pct": 9.3
      },
      "T5": {
       "n": 629,
@@ -10656,8 +10656,8 @@
       "pct": 20.4
      },
      "T4": {
-      "n": 7,
-      "pct": 7.5
+      "n": 9,
+      "pct": 9.7
      },
      "T5": {
       "n": 30,
@@ -10824,8 +10824,8 @@
       "pct": 26.0
      },
      "T4": {
-      "n": 4,
-      "pct": 5.5
+      "n": 6,
+      "pct": 8.2
      },
      "T5": {
       "n": 25,
@@ -11116,8 +11116,8 @@
       "pct": 28.7
      },
      "T4": {
-      "n": 252,
-      "pct": 9.6
+      "n": 269,
+      "pct": 10.3
      },
      "T5": {
       "n": 876,
@@ -16335,7 +16335,7 @@
      "Stays open": 57,
      "Insufficient Evidence": 27
     },
-    "important_difference": "Over-indexes on 'People who pay late, forget or never pay' (8.3% of its reviews vs 2.6% overall)",
+    "important_difference": "Over-indexes on 'People who pay late, forget or never pay' (8.3% of its reviews vs 3.7% overall)",
     "avg_rating_where_rated": null,
     "by_source": {
      "Google Play Store": 0,
@@ -16565,7 +16565,7 @@
      "Stays open": 53,
      "Insufficient Evidence": 9
     },
-    "important_difference": "Over-indexes on 'People who pay late, forget or never pay' (23.6% of its reviews vs 2.6% overall)",
+    "important_difference": "Over-indexes on 'Awkwardness of asking for money' (13.5% of its reviews vs 1.6% overall)",
     "avg_rating_where_rated": null,
     "by_source": {
      "Google Play Store": 0,
@@ -16664,7 +16664,10 @@
      "AR-0088",
      "AR-0089"
     ],
-    "evidence_ids": []
+    "evidence_ids": [
+     "EV019",
+     "EV244"
+    ]
    },
    {
     "segment_id": "SRC_REDDIT",
@@ -16692,8 +16695,8 @@
       "pct": 24.6
      },
      "T4": {
-      "n": 49,
-      "pct": 27.4
+      "n": 70,
+      "pct": 39.1
      },
      "T5": {
       "n": 13,
@@ -16706,6 +16709,11 @@
     ],
     "top_issues": [
      {
+      "issue": "People who pay late, forget or never pay",
+      "n": 38,
+      "pct": 21.2
+     },
+     {
       "issue": "The settle-up flow itself",
       "n": 34,
       "pct": 19.0
@@ -16714,11 +16722,6 @@
       "issue": "Reminders and notifications",
       "n": 31,
       "pct": 17.3
-     },
-     {
-      "issue": "Payment methods: UPI, PayPal, Venmo, bank transfer",
-      "n": 15,
-      "pct": 8.4
      }
     ],
     "return_signals": {
@@ -16726,7 +16729,7 @@
      "Stays open": 94,
      "Insufficient Evidence": 23
     },
-    "important_difference": "Over-indexes on 'Awkwardness of asking for money' (8.4% of its reviews vs 1.6% overall)",
+    "important_difference": "Over-indexes on 'People who pay late, forget or never pay' (21.2% of its reviews vs 3.7% overall)",
     "avg_rating_where_rated": null,
     "by_source": {
      "Google Play Store": 0,
@@ -16916,8 +16919,8 @@
      "RD-0179"
     ],
     "evidence_ids": [
-     "EV219",
-     "EV123"
+     "EV245",
+     "EV246"
     ]
    }
   ],
@@ -16926,14 +16929,14 @@
     "T1": 20.3,
     "T2": 22.0,
     "T3": 28.5,
-    "T4": 9.4,
+    "T4": 10.2,
     "T5": 33.9
    },
    "equal_weight_across_sources": {
     "T1": 11.1,
     "T2": 20.9,
     "T3": 25.0,
-    "T4": 21.0,
+    "T4": 23.9,
     "T5": 19.8
    }
   },
@@ -16983,8 +16986,8 @@
       "pct": 50.0
      },
      "T4": {
-      "n": 7,
-      "pct": 43.8
+      "n": 8,
+      "pct": 50.0
      },
      "T5": {
       "n": 2,
@@ -17025,14 +17028,11 @@
      "YT-0110"
     ],
     "evidence_ids": [
-     "EV244",
-     "EV245",
+     "EV247",
+     "EV248",
      "EV176",
      "EV153",
      "EV174",
-     "EV246",
-     "EV247",
-     "EV248",
      "EV249",
      "EV250",
      "EV251",
@@ -17040,6 +17040,9 @@
      "EV253",
      "EV254",
      "EV255",
+     "EV256",
+     "EV257",
+     "EV258",
      "EV112"
     ]
    },
@@ -17120,15 +17123,15 @@
      "RD-0178"
     ],
     "evidence_ids": [
-     "EV256",
-     "EV257",
-     "EV046",
-     "EV258",
-     "EV049",
      "EV259",
      "EV260",
+     "EV046",
      "EV261",
+     "EV049",
      "EV262",
+     "EV263",
+     "EV264",
+     "EV265",
      "EV071"
     ]
    },
@@ -17173,8 +17176,8 @@
       "pct": 25.0
      },
      "T4": {
-      "n": 9,
-      "pct": 75.0
+      "n": 10,
+      "pct": 83.3
      },
      "T5": {
       "n": 4,
@@ -17213,16 +17216,16 @@
     "evidence_ids": [
      "EV090",
      "EV095",
-     "EV263",
-     "EV160",
-     "EV264",
-     "EV265",
-     "EV211",
      "EV266",
+     "EV160",
+     "EV267",
+     "EV268",
+     "EV211",
+     "EV269",
      "EV109",
      "EV124",
-     "EV267",
-     "EV268"
+     "EV270",
+     "EV271"
     ]
    },
    {
@@ -17384,15 +17387,15 @@
      "YT-0078"
     ],
     "evidence_ids": [
-     "EV269",
-     "EV270",
-     "EV271",
      "EV272",
      "EV273",
-     "EV024",
      "EV274",
      "EV275",
-     "EV276"
+     "EV276",
+     "EV024",
+     "EV277",
+     "EV278",
+     "EV279"
     ]
    }
   ]
@@ -17441,8 +17444,8 @@
       "pct": 30.0
      },
      "T4": {
-      "n": 9,
-      "pct": 90.0
+      "n": 10,
+      "pct": 100.0
      },
      "T5": {
       "n": 2,
@@ -17479,14 +17482,14 @@
     "evidence_ids": [
      "EV131",
      "EV160",
-     "EV277",
-     "EV157",
-     "EV263",
-     "EV278",
-     "EV279",
-     "EV107",
      "EV280",
-     "EV281"
+     "EV157",
+     "EV266",
+     "EV281",
+     "EV282",
+     "EV107",
+     "EV283",
+     "EV284"
     ]
    },
    {
@@ -17568,14 +17571,14 @@
     "evidence_ids": [
      "EV173",
      "EV211",
-     "EV282",
-     "EV283",
-     "EV284",
      "EV285",
      "EV286",
      "EV287",
      "EV288",
-     "EV289"
+     "EV289",
+     "EV290",
+     "EV291",
+     "EV292"
     ]
    },
    {
@@ -17656,11 +17659,11 @@
      "EV164",
      "EV140",
      "EV159",
-     "EV290",
+     "EV293",
      "EV163",
-     "EV291",
-     "EV292",
-     "EV293"
+     "EV294",
+     "EV295",
+     "EV296"
     ]
    },
    {
@@ -17738,14 +17741,14 @@
      "RD-0117"
     ],
     "evidence_ids": [
-     "EV294",
-     "EV295",
-     "EV296",
-     "EV192",
-     "EV193",
      "EV297",
      "EV298",
-     "EV299"
+     "EV299",
+     "EV192",
+     "EV193",
+     "EV300",
+     "EV301",
+     "EV302"
     ]
    }
   ]
@@ -17829,15 +17832,15 @@
      "RD-0176"
     ],
     "evidence_ids": [
-     "EV300",
-     "EV301",
-     "EV302",
      "EV303",
      "EV304",
      "EV305",
      "EV306",
      "EV307",
-     "EV308"
+     "EV308",
+     "EV309",
+     "EV310",
+     "EV311"
     ]
    },
    {
@@ -17912,11 +17915,11 @@
      "GP-2269"
     ],
     "evidence_ids": [
-     "EV309",
-     "EV310",
-     "EV311",
      "EV312",
-     "EV313"
+     "EV313",
+     "EV314",
+     "EV315",
+     "EV316"
     ]
    },
    {
@@ -17992,12 +17995,12 @@
      "RD-0067"
     ],
     "evidence_ids": [
-     "EV314",
-     "EV315",
-     "EV316",
      "EV317",
      "EV318",
-     "EV292"
+     "EV319",
+     "EV320",
+     "EV321",
+     "EV295"
     ]
    },
    {
@@ -18075,13 +18078,13 @@
      "RD-0178"
     ],
     "evidence_ids": [
-     "EV256",
-     "EV319",
-     "EV320",
-     "EV321",
+     "EV259",
      "EV322",
      "EV323",
      "EV324",
+     "EV325",
+     "EV326",
+     "EV327",
      "EV071"
     ]
    },
@@ -18158,12 +18161,12 @@
      "RD-0101"
     ],
     "evidence_ids": [
-     "EV325",
-     "EV326",
-     "EV327",
      "EV328",
      "EV329",
-     "EV330"
+     "EV330",
+     "EV331",
+     "EV332",
+     "EV333"
     ]
    }
   ]
