@@ -3,6 +3,7 @@
 An AI-powered discovery engine that reads public feedback about Splitwise and shared expenses and turns it into evidence a product team can act on: how people feel, what goes wrong when they add, split and settle expenses, and which product opportunities could raise the share of shared expenses that are **fully settled within 7 days of being added**. Every finding links back to the real review, comment or article behind it.
 
 [![Live app](https://img.shields.io/badge/Live%20app-splitwise--discovery.vercel.app-0e7c7b?style=for-the-badge)](https://splitwise-discovery.vercel.app)
+[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SiddharthRathi01/splitwise-discovery-engine/blob/main/notebook/Splitwise_Discovery_Engine.ipynb)
 
 ## Explore the project
 | | |
@@ -11,6 +12,7 @@ An AI-powered discovery engine that reads public feedback about Splitwise and sh
 | **AI Evidence Log** | [Splitwise_AI_Evidence_Log.pdf](docs/Splitwise_AI_Evidence_Log.pdf): sources, how the engine works, validation, safeguards and limitations |
 | **Dataset** | [splitwise_discovery_master.csv](output/splitwise_discovery_master.csv): 2,837 public reviews, comments and articles, each with its source link |
 | **Golden data set** | [golden_data_set.csv](golden/golden_data_set.csv): 20 comments labelled by hand to test the engine |
+| **Runnable workflow** | [Colab notebook](notebook/Splitwise_Discovery_Engine.ipynb): the six steps written out; press *Run all* |
 
 ## What the engine does
 | Step | What happens | Result |
@@ -51,6 +53,7 @@ React and TypeScript (website), FastAPI (API), Cloudflare Workers AI (LLM for li
 | `analysis/` | The analysis results the website reads (read-only) |
 | `output/` | The dataset: 2,837 public items, each with its source link |
 | `golden/` | The hand-labelled golden set |
+| `notebook/` | The runnable Colab notebook of the six-step workflow |
 | `docs/` | The AI Evidence Log (PDF), backend notes and the deployment guide |
 | `scripts/` | The collection, cleaning, analysis and report-building scripts |
 | `tests/` | Automated tests |
