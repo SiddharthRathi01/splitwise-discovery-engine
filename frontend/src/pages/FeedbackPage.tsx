@@ -233,7 +233,7 @@ export default function FeedbackPage() {
         {error && <p className="state state--error" role="alert">The run stopped: {error}</p>}
       </Card></div>
 
-      <DatasetCard done={done} />
+      {done && <DatasetCard done />}
 
       <Results d={data} stage={stage} onDrawer={setDrawer} />
       <CommentsDrawer target={drawer} onClose={() => setDrawer(null)} />
