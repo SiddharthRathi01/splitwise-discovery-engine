@@ -1,0 +1,36 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2026-12-28T14:56:25+00:00",
+ "source_dataset": {
+  "file": "output/splitwise_discovery_master.csv",
+  "sha256": "d0ec82a3fb636d128ef39765070c1e860a1e52a1dff0d6c58195dd4f89ea5299",
+  "reviews": 2837
+ },
+ "files": {
+  "overview.json": 5118,
+  "themes.json": 72412,
+  "findings.json": 34759,
+  "questions.json": 12152,
+  "behaviour.json": 76270,
+  "alternatives.json": 17190,
+  "segments.json": 315481,
+  "unmet_needs.json": 37246,
+  "opportunities.json": 81343,
+  "evidence.json": 351948,
+  "limitations.json": 3918,
+  "reviews.json": 2995237,
+  "trust.json": 14155
+ },
+ "evidence_items": 340,
+ "id_scheme": {
+  "themes": "T1-T5",
+  "findings": "F1-F3",
+  "opportunities": "O1-O9",
+  "unmet_needs": "N01-N14",
+  "alternatives": "A1-A4",
+  "questions": "Q1-Q9",
+  "evidence": "EV001...",
+  "reviews": "record_id from the master"
+ },
+ "method": "Phrase-rule coding of every item (24 problem and praise codes, 14 unmet needs, alternatives, group types and payment methods), with settling-speed statements, roles and quotes read and labelled by hand by the analyst (Claude); every count and score is computed in code. No language model produced these numbers. The same engine runs live on an uploaded file, where a language model reads each comment."
+}

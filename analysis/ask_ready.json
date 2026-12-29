@@ -1,0 +1,217 @@
+{
+ "note": "Written by the AI ahead of time from the reviews; every quote checked to be verbatim. Rebuild with scripts/build_ask_ready.py after the analysis or prompts change.",
+ "answers": {
+  "why is it awkward to ask friends for money": {
+   "query": "Why is it awkward to ask friends for money?",
+   "headline": "It causes relationship strain and mental tax",
+   "answer": "Asking for money can strain relationships and cause anxiety. It is also described as mentally taxing and uncomfortable when delayed.",
+   "evidence_strength": "moderate",
+   "citations": [
+    {
+     "review_id": "AR-0082",
+     "quote": "she finds reminding friends to pay her back so “mentally taxing,”",
+     "source": "Articles and blogs",
+     "source_url": "https://www.bustle.com/life/how-to-ask-someone-to-pay-you-back-without-being-awkward#:~:text=Jamie%2029%20is%20one%20of%20those%20responsible",
+     "review_date": "2024-02-20",
+     "sentiment_label": "Mixed"
+    }
+   ],
+   "reviews_considered": 8,
+   "reviews_matching": 1982,
+   "citations_dropped_unverifiable": 1,
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "provider": "cloudflare_workers_ai",
+   "cached": true
+  },
+  "do people trust the balances splitwise shows": {
+   "query": "Do people trust the balances Splitwise shows?",
+   "headline": "Mixed: Users report inaccuracies in multi-currency balance displays",
+   "answer": "Reviews indicate that balances may be untrustworthy because they often only show a single currency. Some users report that individual balances are not displayed correctly.",
+   "evidence_strength": "moderate",
+   "citations": [
+    {
+     "review_id": "GP-0145",
+     "quote": "the group balance (tapping BALANCES) shows only one currency.",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=d724315c-7fd9-4b5f-884f-648b4ae5aeef",
+     "review_date": "2016-08-13",
+     "sentiment_label": "Negative"
+    },
+    {
+     "review_id": "GP-0516",
+     "quote": "It didn't show all balances of individuals",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=a9919952-7c15-4bd9-9652-bd5fdd40bc8c",
+     "review_date": "2018-03-12",
+     "sentiment_label": "Negative"
+    }
+   ],
+   "reviews_considered": 8,
+   "reviews_matching": 305,
+   "citations_dropped_unverifiable": 0,
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "provider": "cloudflare_workers_ai",
+   "cached": true
+  },
+  "what do people say about paying through upi": {
+   "query": "What do people say about paying through UPI?",
+   "headline": "Users want direct UPI integration for easier settlements",
+   "answer": "Some users settle immediately via UPI outside the app. Others suggest connecting Splitwise to UPI services to automate the payment process.",
+   "evidence_strength": "moderate",
+   "citations": [
+    {
+     "review_id": "RD-0030",
+     "quote": "I don't leave the table unless I send my share through UPI to whoever has paid the bill.",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/Frugal_Ind/comments/1ynzna4/does_anyone_else_feel_this_way_about_splitting/",
+     "review_date": null,
+     "sentiment_label": "Positive"
+    },
+    {
+     "review_id": "GP-1343",
+     "quote": "app should be connected to upi or something so that when person pays the money through splitwise, it automatically",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=482d5c31-7acf-4fd7-8b92-d7d2085f0603",
+     "review_date": "2022-07-01",
+     "sentiment_label": "Positive"
+    }
+   ],
+   "reviews_considered": 8,
+   "reviews_matching": 1338,
+   "citations_dropped_unverifiable": 0,
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "provider": "cloudflare_workers_ai",
+   "cached": true
+  },
+  "why do people stop using the app": {
+   "query": "Why do people stop using the app?",
+   "headline": "Subscription costs and unskippable ads drive users away",
+   "answer": "Users stop using the app due to the subscription model restricting basic features and the presence of unskippable advertisements.",
+   "evidence_strength": "moderate",
+   "citations": [
+    {
+     "review_id": "GP-1601",
+     "quote": "they have now forced me and my friends to stop using the app by implementing a subscription approach",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=d3de338b-ab63-4f05-a639-ef47491a8298",
+     "review_date": "2023-11-29",
+     "sentiment_label": "Negative"
+    },
+    {
+     "review_id": "RD-0068",
+     "quote": "We have been using splitwise app until the ads in it became unsahikkable.",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/Kochi/comments/1db7k79/how_you_all_deal_with_splitting_expense_among/",
+     "review_date": null,
+     "sentiment_label": "Positive"
+    }
+   ],
+   "reviews_considered": 8,
+   "reviews_matching": 231,
+   "citations_dropped_unverifiable": 0,
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "provider": "cloudflare_workers_ai",
+   "cached": true
+  },
+  "what goes wrong when someone leaves the group": {
+   "query": "What goes wrong when someone leaves the group?",
+   "headline": "Group dynamics and splitting methods may change.",
+   "answer": "When someone leaves a group, the dynamic changes. This can lead to disagreements if members no longer agree on splitting expenses evenly.",
+   "evidence_strength": "weak",
+   "citations": [
+    {
+     "review_id": "YT-0091",
+     "quote": "I have a little group where we, as a group, decide that we always split evenly but, when someone else goes, there's not the same dynamic",
+     "source": "YouTube",
+     "source_url": "https://www.youtube.com/watch?v=ah7Njefo3mo&lc=Ugx6wiEI7b1uZrVyl4V4AaABAg.A4llxw9qYrUA4loRnl2LMm",
+     "review_date": "2024-06-17",
+     "sentiment_label": "Negative"
+    }
+   ],
+   "reviews_considered": 8,
+   "reviews_matching": 1275,
+   "citations_dropped_unverifiable": 0,
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "provider": "cloudflare_workers_ai",
+   "cached": true
+  },
+  "do flatmates and trip groups behave differently": {
+   "query": "Do flatmates and trip groups behave differently?",
+   "headline": "Not enough evidence to answer",
+   "answer": "The retrieved reviews do not give enough verifiable evidence to answer this confidently.",
+   "evidence_strength": "insufficient",
+   "citations": [],
+   "reviews_considered": 8,
+   "reviews_matching": 1379,
+   "citations_dropped_unverifiable": 0,
+   "model": "@cf/google/gemma-4-26b-a4b-it",
+   "provider": "cloudflare_workers_ai",
+   "cached": true
+  }
+ },
+ "briefs": {
+  "Q1": {
+   "question_id": "Q1",
+   "headline": "Users seek accurate records and clarity to avoid social awkwardness",
+   "answer": "People use the app to simplify calculations and maintain clear records of debts. Most users expect visibility into balances rather than automated payment collection, though few mention the settling process.",
+   "cached": false,
+   "model": "@cf/google/gemma-4-26b-a4b-it"
+  },
+  "Q2": {
+   "question_id": "Q2",
+   "headline": "Settlement delays stem from manual recording errors and social friction",
+   "answer": "Users experience delays due to forgetting, avoiding, or delaying payments. Friction occurs when manual recording fails, confirmation is difficult, or users must request reminders. Data is limited to a small number of reviews.",
+   "cached": false,
+   "model": "@cf/google/gemma-4-26b-a4b-it"
+  },
+  "Q3": {
+   "question_id": "Q3",
+   "headline": "Social friction and timing drive settlement speed more than app features",
+   "answer": "Balances remain open due to social awkwardness, small amounts, or disputed totals. Quick settlement occurs when groups agree on specific timing and clear payment methods. Data is limited as most users do not comment on settlement speed.",
+   "cached": true,
+   "model": "@cf/google/gemma-4-26b-a4b-it"
+  },
+  "Q4": {
+   "question_id": "Q4",
+   "headline": "Users settle via external payment methods and manually mark debts as paid",
+   "answer": "Payments occur through UPI, cash, or bank transfers outside the app. Users then manually record these transactions to clear their balances, though some report issues with this process.",
+   "cached": false,
+   "model": "@cf/google/gemma-4-26b-a4b-it"
+  },
+  "Q5": {
+   "question_id": "Q5",
+   "headline": "Initial payers often become the primary collectors and chasers",
+   "answer": "The person who pays first typically manages collections and reminders. Users rarely identify as late settlers, instead attributing delays to forgetting or expecting balances to even out.",
+   "cached": false,
+   "model": "@cf/google/gemma-4-26b-a4b-it"
+  },
+  "Q6": {
+   "question_id": "Q6",
+   "headline": "Users verify totals manually and distrust silent edits or simplified debts",
+   "answer": "Users cross-check balances against manual calculations and distrust changes made without visibility. Confusion arises from simplified debts and synchronization issues, though qualitative feedback is limited.",
+   "cached": false,
+   "model": "@cf/google/gemma-4-26b-a4b-it"
+  },
+  "Q7": {
+   "question_id": "Q7",
+   "headline": "Users avoid direct confrontation by letting the app handle reminders",
+   "answer": "Many people avoid discussing debt to preserve relationships or rely on the app to mediate. When they do communicate, they use group chats or private messages to request statements and reminders.",
+   "cached": false,
+   "model": "@cf/google/gemma-4-26b-a4b-it"
+  },
+  "Q8": {
+   "question_id": "Q8",
+   "headline": "Trips favor end-of-trip settlement while flatmates manage recurring balances.",
+   "answer": "Trips involve one-time settlements, whereas flatmates and couples manage ongoing balances and frequent edits. Data regarding group size and transaction amounts is insufficient for comparison.",
+   "cached": false,
+   "model": "@cf/google/gemma-4-26b-a4b-it"
+  },
+  "Q9": {
+   "question_id": "Q9",
+   "headline": "Users demand free group access, multi-currency support, and integrated payments.",
+   "answer": "Key unmet needs include cost-effective access, multi-currency handling, and direct payment integration. Users also seek improved balance accuracy and better group visibility, though qualitative feedback is limited.",
+   "cached": false,
+   "model": "@cf/google/gemma-4-26b-a4b-it"
+  }
+ }
+}

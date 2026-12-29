@@ -1,0 +1,2491 @@
+{
+ "schema_version": "2.0",
+ "generated_at": "2026-12-28T14:56:25+00:00",
+ "dataset_reviews": 2837,
+ "summary": {
+  "read_n": 139,
+  "read_pct": 4.9,
+  "read_open": 99,
+  "read_fast": 40,
+  "classified": 2625,
+  "classified_pct": 92.5,
+  "target_pct": 10,
+  "target_met": true,
+  "return": 1416,
+  "return_pct": 49.9,
+  "non_return": 1209,
+  "non_return_pct": 42.6,
+  "insufficient": 212,
+  "insufficient_pct": 7.5,
+  "by_basis": {
+   "Stated": {
+    "n": 87,
+    "pct_of_dataset": 3.1
+   },
+   "Signalled": {
+    "n": 52,
+    "pct_of_dataset": 1.8
+   },
+   "Inferred": {
+    "n": 2486,
+    "pct_of_dataset": 87.6
+   }
+  },
+  "by_confidence_of_classified": {
+   "High": {
+    "n": 87,
+    "pct_of_classified": 3.3
+   },
+   "Medium": {
+    "n": 1406,
+    "pct_of_classified": 53.6
+   },
+   "Low": {
+    "n": 1132,
+    "pct_of_classified": 43.1
+   }
+  }
+ },
+ "definitions": {
+  "Settles quickly": "The writer says their group settles soon after the trip or each month, or that the app keeps people from forgetting or delaying.",
+  "Stays open": "The writer says balances stay open, that people forget, avoid, delay or never pay, or that asking for money is awkward enough that it does not happen.",
+  "Insufficient Evidence": "No cue at all: no rating, neutral wording and no issue raised, so there is nothing to read or predict from."
+ },
+ "basis_definitions": {
+  "Stated": "The writer describes their own group or own behaviour (read and confirmed by hand).",
+  "Signalled": "A general statement about how people or groups behave, not about the writer's own group (read and confirmed by hand).",
+  "Inferred": "Not stated. A prediction from the star rating, the sentiment and which issues the text raises: low stars, anger and friction point to Stays open; high stars, praise and 'easy' point to Settles quickly. Medium or Low confidence, never High."
+ },
+ "caution": "Only 139 items say anything about how fast a group settles. The other settling-speed labels are predictions from stars, tone and issues, so they show how the review reads, not how fast anyone paid. The comparison of issues between quick and open uses only the 139 read items.",
+ "distribution": [
+  {
+   "class": "Settles quickly",
+   "n": 1416,
+   "pct_of_dataset": 49.9,
+   "by_basis": {
+    "Stated": 33,
+    "Signalled": 7,
+    "Inferred": 1376
+   }
+  },
+  {
+   "class": "Stays open",
+   "n": 1209,
+   "pct_of_dataset": 42.6,
+   "by_basis": {
+    "Stated": 54,
+    "Signalled": 45,
+    "Inferred": 1110
+   }
+  },
+  {
+   "class": "Insufficient Evidence",
+   "n": 212,
+   "pct_of_dataset": 7.5,
+   "by_basis": {}
+  }
+ ],
+ "classes": {
+  "Settles quickly": {
+   "class": "Settles quickly",
+   "n": 1416,
+   "pct_of_dataset": 49.9,
+   "by_basis": {
+    "Stated": 33,
+    "Signalled": 7,
+    "Inferred": 1376
+   },
+   "by_confidence": {
+    "High": 33,
+    "Medium": 867,
+    "Low": 516
+   },
+   "by_source": {
+    "Google Play Store": 1255,
+    "YouTube": 72,
+    "Articles and blogs": 27,
+    "Reddit": 62
+   },
+   "sentiment": {
+    "Positive": {
+     "n": 1140,
+     "pct": 80.5
+    },
+    "Negative": {
+     "n": 10,
+     "pct": 0.7
+    },
+    "Neutral": {
+     "n": 99,
+     "pct": 7.0
+    },
+    "Mixed": {
+     "n": 152,
+     "pct": 10.7
+    },
+    "Uncertain": {
+     "n": 15,
+     "pct": 1.1
+    }
+   },
+   "reasons": {
+    "predicted from high stars, positive tone or praise (not stated)": 1298,
+    "predicted from mixed cues (not stated)": 78,
+    "trip groups pay each person once at the end of the weekend": 1,
+    "settled at the end of the trip": 3,
+    "trip groups enter expenses as they go and settle once at the end": 1,
+    "settled with a few transfers at the end of the trip": 1,
+    "settled every month": 1,
+    "a trip group settles once at the end of the trip": 1,
+    "paying friends quickly": 1,
+    "a travelling group settles at the end of the trip": 1,
+    "settled in one go at the end": 1,
+    "a trip group of 11 settled up after the trip": 1,
+    "paid at the end of the trip, nobody forgets": 1,
+    "trip groups record as they go and settle at the end": 1,
+    "trip groups settle once at the end": 1,
+    "trip groups enter expenses and settle at the end": 1,
+    "settled soon after a long trip": 1,
+    "money came back within minutes after an urgent message": 1,
+    "pays own share within five minutes of the bill": 1,
+    "friends send the money right away because they know they will be asked": 1,
+    "everyone pays eagerly, a few pay at month end when salary arrives": 1,
+    "the group settles by UPI on the spot before going home": 1,
+    "most pay back in a day or two, sometimes before the payer gets home": 1,
+    "shares sometimes arrive before the payer has paid": 1,
+    "sometimes forgets to pay for a day or so": 1,
+    "at the end of the trip they send what they owe and repay the first time asked": 1,
+    "settles as soon as the balance crosses 150 rupees": 1,
+    "a house of six settles by the end of each week": 1,
+    "people pay on the instant or within the agreed time": 1,
+    "in Germany you get a message minutes after lunch about what you owe": 1,
+    "a friend paid two days later, after being reminded": 1,
+    "for big expenses everyone sends their share without being asked": 1,
+    "sends own share right away or before the payer pays": 1,
+    "clears the share within a few days": 1,
+    "settles up before the trip begins so the group starts at zero": 1,
+    "sends the share right after booking for fixed bookings": 1,
+    "totals up and evens out in cash at the end of each day": 1,
+    "the group pays the payer straight after leaving the restaurant": 1,
+    "friends and family pay straight after dinner": 1,
+    "friends paid straight after the card was swiped": 1
+   },
+   "theme_prevalence": {
+    "T1": {
+     "n": 258,
+     "pct_of_class": 18.2
+    },
+    "T2": {
+     "n": 259,
+     "pct_of_class": 18.3
+    },
+    "T3": {
+     "n": 335,
+     "pct_of_class": 23.7
+    },
+    "T4": {
+     "n": 75,
+     "pct_of_class": 5.3
+    },
+    "T5": {
+     "n": 841,
+     "pct_of_class": 59.4
+    }
+   },
+   "stated_records": [
+    {
+     "review_id": "GP-1243",
+     "original_review_id": "gp_00826294da8ddf",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=00826294-4e3a-429f-98be-7134e305c756",
+     "review_date": "2021-11-12",
+     "rating": "5",
+     "sentiment_label": "Positive",
+     "reason": "settled at the end of the trip",
+     "evidence_id": "EV042",
+     "themes": [
+      "T3",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "GP-1682",
+     "original_review_id": "gp_4e4bb26c4cd473",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=4e4bb26c-1eb5-4278-a84b-122ca3f34800",
+     "review_date": "2024-01-16",
+     "rating": "5",
+     "sentiment_label": "Neutral",
+     "reason": "settled with a few transfers at the end of the trip",
+     "evidence_id": "EV043",
+     "themes": [
+      "T3"
+     ]
+    },
+    {
+     "review_id": "GP-1778",
+     "original_review_id": "gp_d07e571af3d9df",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=d07e571a-1bd9-4775-bee8-ef25ee1ab9f1",
+     "review_date": "2024-04-21",
+     "rating": "1",
+     "sentiment_label": "Negative",
+     "reason": "settled every month",
+     "evidence_id": "EV044",
+     "themes": [
+      "T1",
+      "T3"
+     ]
+    },
+    {
+     "review_id": "GP-1779",
+     "original_review_id": "gp_0bca5e10e1e14e",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=0bca5e10-72a2-409e-97b2-fc7727817e43",
+     "review_date": "2024-04-22",
+     "rating": "5",
+     "sentiment_label": "Positive",
+     "reason": "a trip group settles once at the end of the trip",
+     "evidence_id": "EV045",
+     "themes": [
+      "T2",
+      "T3",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "GP-1920",
+     "original_review_id": "gp_a3dbf6d64de1de",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=a3dbf6d6-f617-4a42-b1a1-39db11e4df2d",
+     "review_date": "2024-09-01",
+     "rating": "5",
+     "sentiment_label": "Positive",
+     "reason": "settled at the end of the trip",
+     "evidence_id": "EV046",
+     "themes": [
+      "T1",
+      "T3",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "GP-2027",
+     "original_review_id": "gp_d65452d8aff042",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=d65452d8-464d-4782-b9af-8c810e68762d",
+     "review_date": "2025-01-01",
+     "rating": "5",
+     "sentiment_label": "Positive",
+     "reason": "settled at the end of the trip",
+     "evidence_id": "EV047",
+     "themes": [
+      "T3",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "GP-2055",
+     "original_review_id": "gp_407b6d39ea57f3",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=407b6d39-12ed-45d6-a506-902756b90127",
+     "review_date": "2025-02-10",
+     "rating": "5",
+     "sentiment_label": "Positive",
+     "reason": "a travelling group settles at the end of the trip",
+     "evidence_id": "EV048",
+     "themes": [
+      "T1",
+      "T3",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "GP-2103",
+     "original_review_id": "gp_a67218354b9d2f",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=a6721835-ec20-4da1-a7c6-b6b5b836e628",
+     "review_date": "2025-04-05",
+     "rating": "5",
+     "sentiment_label": "Positive",
+     "reason": "settled in one go at the end",
+     "evidence_id": "EV049",
+     "themes": [
+      "T3",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "GP-2133",
+     "original_review_id": "gp_900551a00ae3ed",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=900551a0-a345-42d2-bca9-4187f5f74b7a",
+     "review_date": "2025-05-13",
+     "rating": "5",
+     "sentiment_label": "Positive",
+     "reason": "a trip group of 11 settled up after the trip",
+     "evidence_id": "EV050",
+     "themes": [
+      "T3",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "GP-2135",
+     "original_review_id": "gp_aaed10c315bcf1",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=aaed10c3-4685-4c58-bf3a-dfdc57fda609",
+     "review_date": "2025-05-16",
+     "rating": "5",
+     "sentiment_label": "Positive",
+     "reason": "paid at the end of the trip, nobody forgets",
+     "evidence_id": "EV051",
+     "themes": [
+      "T3",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "GP-2303",
+     "original_review_id": "gp_470d99dd619f21",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=470d99dd-8845-44b6-b2d4-2c4dea9013ff",
+     "review_date": "2026-02-08",
+     "rating": "5",
+     "sentiment_label": "Positive",
+     "reason": "settled soon after a long trip",
+     "evidence_id": "EV052",
+     "themes": [
+      "T3",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "RD-0003",
+     "original_review_id": "rd_001_15",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/AskIndia/comments/1g8msmf/few_friends_havent_paid_and_cleared_their/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Neutral",
+     "reason": "money came back within minutes after an urgent message",
+     "evidence_id": "EV053",
+     "themes": []
+    },
+    {
+     "review_id": "RD-0022",
+     "original_review_id": "rd_002_22",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/Frugal_Ind/comments/1ynzna4/does_anyone_else_feel_this_way_about_splitting/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Mixed",
+     "reason": "pays own share within five minutes of the bill",
+     "evidence_id": "EV054",
+     "themes": [
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0025",
+     "original_review_id": "rd_002_28",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/Frugal_Ind/comments/1ynzna4/does_anyone_else_feel_this_way_about_splitting/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Neutral",
+     "reason": "friends send the money right away because they know they will be asked",
+     "evidence_id": "EV055",
+     "themes": [
+      "T1",
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0029",
+     "original_review_id": "rd_002_32",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/Frugal_Ind/comments/1ynzna4/does_anyone_else_feel_this_way_about_splitting/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "everyone pays eagerly, a few pay at month end when salary arrives",
+     "evidence_id": "EV056",
+     "themes": [
+      "T3"
+     ]
+    },
+    {
+     "review_id": "RD-0031",
+     "original_review_id": "rd_002_34",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/Frugal_Ind/comments/1ynzna4/does_anyone_else_feel_this_way_about_splitting/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "the group settles by UPI on the spot before going home",
+     "evidence_id": "EV057",
+     "themes": [
+      "T1",
+      "T3"
+     ]
+    },
+    {
+     "review_id": "RD-0032",
+     "original_review_id": "rd_002_36",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/Frugal_Ind/comments/1ynzna4/does_anyone_else_feel_this_way_about_splitting/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Neutral",
+     "reason": "most pay back in a day or two, sometimes before the payer gets home",
+     "evidence_id": "EV058",
+     "themes": [
+      "T1"
+     ]
+    },
+    {
+     "review_id": "RD-0035",
+     "original_review_id": "rd_002_39",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/Frugal_Ind/comments/1ynzna4/does_anyone_else_feel_this_way_about_splitting/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Neutral",
+     "reason": "shares sometimes arrive before the payer has paid",
+     "evidence_id": "EV059",
+     "themes": [
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0042",
+     "original_review_id": "rd_003_10",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/india/comments/1hlyd7i/aita_for_asking_everyone_to_pay_back_their_part/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Neutral",
+     "reason": "sometimes forgets to pay for a day or so",
+     "evidence_id": "EV060",
+     "themes": [
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0044",
+     "original_review_id": "rd_003_12",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/india/comments/1hlyd7i/aita_for_asking_everyone_to_pay_back_their_part/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Mixed",
+     "reason": "at the end of the trip they send what they owe and repay the first time asked",
+     "evidence_id": "EV061",
+     "themes": []
+    },
+    {
+     "review_id": "RD-0050",
+     "original_review_id": "rd_004_01",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/gurgaon/comments/18rgyp1/splitwise_rant/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "settles as soon as the balance crosses 150 rupees",
+     "evidence_id": "EV062",
+     "themes": [
+      "T3"
+     ]
+    },
+    {
+     "review_id": "RD-0062",
+     "original_review_id": "rd_005_07",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/india/comments/11685ct/asked_my_roommate_to_repay_my_money_back/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "a house of six settles by the end of each week",
+     "evidence_id": "EV063",
+     "themes": [
+      "T3",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "RD-0071",
+     "original_review_id": "rd_006_18",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/Kochi/comments/1db7k79/how_you_all_deal_with_splitting_expense_among/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Mixed",
+     "reason": "people pay on the instant or within the agreed time",
+     "evidence_id": "EV064",
+     "themes": [
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0096",
+     "original_review_id": "rd_008_05",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/noida/comments/1q1b19f/suggestion_requiredfriend_forgets_to_pay_his/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "a friend paid two days later, after being reminded",
+     "evidence_id": "EV065",
+     "themes": [
+      "T2",
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0106",
+     "original_review_id": "rd_008_21",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/noida/comments/1q1b19f/suggestion_requiredfriend_forgets_to_pay_his/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "for big expenses everyone sends their share without being asked",
+     "evidence_id": "EV066",
+     "themes": [
+      "T2"
+     ]
+    },
+    {
+     "review_id": "RD-0109",
+     "original_review_id": "rd_009_02",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/hyderabad/comments/1k97zy0/friends_who_dont_pay_the_bill/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "sends own share right away or before the payer pays",
+     "evidence_id": "EV067",
+     "themes": []
+    },
+    {
+     "review_id": "RD-0112",
+     "original_review_id": "rd_009_05",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/hyderabad/comments/1k97zy0/friends_who_dont_pay_the_bill/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "clears the share within a few days",
+     "evidence_id": "EV068",
+     "themes": []
+    },
+    {
+     "review_id": "RD-0133",
+     "original_review_id": "rd_010_10",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/travel/comments/1j6uxnj/splitting_costs_settle_up_before_trip/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "settles up before the trip begins so the group starts at zero",
+     "evidence_id": "EV069",
+     "themes": [
+      "T3"
+     ]
+    },
+    {
+     "review_id": "RD-0166",
+     "original_review_id": "rd_013_05",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/TravelHacks/comments/1ikqioc/how_do_you_split_costs_with_travel_buddies/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Negative",
+     "reason": "sends the share right after booking for fixed bookings",
+     "evidence_id": "EV070",
+     "themes": [
+      "T3",
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0178",
+     "original_review_id": "rd_013_19",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/TravelHacks/comments/1ikqioc/how_do_you_split_costs_with_travel_buddies/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "totals up and evens out in cash at the end of each day",
+     "evidence_id": "EV071",
+     "themes": []
+    },
+    {
+     "review_id": "YT-0146",
+     "original_review_id": "yt_Ugy8XTBGxVb_bxGV9zt4AaABAg",
+     "source": "YouTube",
+     "source_url": "https://www.youtube.com/watch?v=cKufeFkC9po&lc=Ugy8XTBGxVb_bxGV9zt4AaABAg",
+     "review_date": "2026-06-20",
+     "rating": null,
+     "sentiment_label": "Neutral",
+     "reason": "the group pays the payer straight after leaving the restaurant",
+     "evidence_id": "EV072",
+     "themes": [
+      "T1",
+      "T3"
+     ]
+    },
+    {
+     "review_id": "YT-0151",
+     "original_review_id": "yt_UgwiPSs7ANWJtVN2GOZ4AaABAg",
+     "source": "YouTube",
+     "source_url": "https://www.youtube.com/watch?v=qIKMo4H9vAg&lc=UgwiPSs7ANWJtVN2GOZ4AaABAg",
+     "review_date": "2026-07-16",
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "friends and family pay straight after dinner",
+     "evidence_id": "EV073",
+     "themes": [
+      "T3"
+     ]
+    },
+    {
+     "review_id": "YT-0156",
+     "original_review_id": "yt_UgwFfgG03QJvCNZApgx4AaABAg",
+     "source": "YouTube",
+     "source_url": "https://www.youtube.com/watch?v=qIKMo4H9vAg&lc=UgwFfgG03QJvCNZApgx4AaABAg",
+     "review_date": "2026-12-07",
+     "rating": null,
+     "sentiment_label": "Mixed",
+     "reason": "friends paid straight after the card was swiped",
+     "evidence_id": "EV074",
+     "themes": [
+      "T2",
+      "T3"
+     ]
+    }
+   ],
+   "signalled_reasons": {
+    "in Germany you get a message minutes after lunch about what you owe": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV075"
+     ]
+    },
+    "paying friends quickly": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV076"
+     ]
+    },
+    "trip groups enter expenses and settle at the end": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV077"
+     ]
+    },
+    "trip groups enter expenses as they go and settle once at the end": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV078"
+     ]
+    },
+    "trip groups pay each person once at the end of the weekend": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV079"
+     ]
+    },
+    "trip groups record as they go and settle at the end": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV080"
+     ]
+    },
+    "trip groups settle once at the end": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV081"
+     ]
+    }
+   },
+   "representative_evidence_ids": [
+    "EV042",
+    "EV043",
+    "EV044",
+    "EV045",
+    "EV046",
+    "EV047"
+   ],
+   "inferred_evidence_ids": []
+  },
+  "Stays open": {
+   "class": "Stays open",
+   "n": 1209,
+   "pct_of_dataset": 42.6,
+   "by_basis": {
+    "Stated": 54,
+    "Signalled": 45,
+    "Inferred": 1110
+   },
+   "by_confidence": {
+    "High": 54,
+    "Medium": 539,
+    "Low": 616
+   },
+   "by_source": {
+    "Google Play Store": 1005,
+    "YouTube": 57,
+    "Articles and blogs": 53,
+    "Reddit": 94
+   },
+   "sentiment": {
+    "Positive": {
+     "n": 85,
+     "pct": 7.0
+    },
+    "Negative": {
+     "n": 479,
+     "pct": 39.6
+    },
+    "Neutral": {
+     "n": 148,
+     "pct": 12.2
+    },
+    "Mixed": {
+     "n": 454,
+     "pct": 37.6
+    },
+    "Uncertain": {
+     "n": 43,
+     "pct": 3.6
+    }
+   },
+   "reasons": {
+    "a roommate leaves a shared bill unpaid for weeks": 1,
+    "unpaid bills end friendships": 1,
+    "predicted from mixed cues, tipped by a friction issue (not stated)": 151,
+    "someone is consistently late with their share": 1,
+    "one person pays and then chases everyone": 1,
+    "predicted from low stars, negative tone or a friction issue (not stated)": 959,
+    "someone pays first and others settle later": 1,
+    "roommates delay paying their share": 1,
+    "roommates delay paying shared bills": 1,
+    "roommates delay payments, often for emotional reasons": 1,
+    "roommates avoid conversations and ignore reminders": 1,
+    "roommates procrastinate on bills": 1,
+    "some roommates routinely delay paying": 1,
+    "a roommate delays shared bills": 1,
+    "friends are slow to pay back group expenses": 1,
+    "most people who cover a group expense are never fully repaid": 1,
+    "only 28% of people who borrow for shared expenses repay immediately; many take months": 1,
+    "people delay, ignore or avoid the money conversation instead of paying": 1,
+    "friends say they will pay back and it just delays and delays": 1,
+    "former roommates did not cover their share of house expenses": 1,
+    "people do not ask for small amounts they are owed": 1,
+    "friends often fail to pay back group trip costs": 1,
+    "each roommate repays on their own schedule, and late ones are chased for weeks": 1,
+    "people who do not pay on time": 1,
+    "forget to collect and to pay": 1,
+    "a long-standing debt": 1,
+    "people dislike asking, so balances wait": 1,
+    "debts piled on one person end up as delayed payments": 1,
+    "small amounts are not claimed and pile up": 1,
+    "recurring rent shows settled but ends up paid late": 1,
+    "slow payers need friendly reminders": 1,
+    "stubborn friends do not give money": 1,
+    "people avoid seeing what they owe": 1,
+    "reminding someone they owe is an awful situation": 1,
+    "a roommate is not expected to pay right away; it evens out over days": 1,
+    "saying 'you owe me' out loud is awkward": 1,
+    "people feel bad asking for money": 1,
+    "people not comfortable asking for money back": 1,
+    "a group member does not pay back": 1,
+    "loses money because chasing is hard": 1,
+    "repayment is not expected to be immediate": 1,
+    "people who do not pay back on time": 1,
+    "friends forget and the lender does not want to bother them": 1,
+    "asking people to pay you back is awkward": 1,
+    "takes weeks to settle after trips": 1,
+    "balances left open for years": 1,
+    "friends forget to pay up": 1,
+    "payments from a changing group are always owed": 1,
+    "a payment through the app takes many days to arrive": 1,
+    "unpaid shares need personal reminders": 1,
+    "collecting after the trip is awkward": 1,
+    "a payment through the app took almost two weeks to arrive": 1,
+    "reminders about who owes whom cause anxiety": 1,
+    "a payment through the app took three days to clear": 1,
+    "most friends pay in weeks or months, a few have not paid in over a year": 1,
+    "after more than a week people forget and only remember being asked for money": 1,
+    "kept paying bills expecting repayment, the amount keeps adding up": 1,
+    "balances are simplified and only settled about once a quarter": 1,
+    "with people who do not want to pay the debt keeps rising on the app": 1,
+    "paid a bill and nobody returned it": 1,
+    "the group says they will pay later": 1,
+    "do not expect even friends to pay back immediately": 1,
+    "friends are laid back and often pay later or not at all": 1,
+    "60k of added expenses over three months, flatmates keep putting off settling": 1,
+    "a roommate has not repaid for weeks": 1,
+    "two close friends never gave the money back": 1,
+    "a roommate's friend repaid part of 2.5k and the rest is still owed": 1,
+    "colleagues have not paid for a week": 1,
+    "colleagues pay only after their next salary, if at all": 1,
+    "debt of over 15k even with a ledger set up": 1,
+    "was always chasing friends to be repaid": 1,
+    "a friend has stopped paying his share": 1,
+    "had to beg for his own money for amounts of 3 to 4 thousand": 1,
+    "two of four pay on the spot, the third never pays": 1,
+    "new friends did not pay even after the breakup was sent twice": 1,
+    "friends do not send their share even when asked": 1,
+    "balances are added on the app but nobody pays up": 1,
+    "most take turns paying, a couple never did": 1,
+    "most repay, some never pay their split": 1,
+    "flatmates owe about 60k and the writer does not ask": 1,
+    "three months after booking, no one has paid into the Splitwise": 1,
+    "paid only the day before flying home": 1,
+    "one friend is slow to pay": 1,
+    "six housemates pay on time, one always puts it off and pays last minute or late": 1,
+    "a friend has not sent the money after the trip": 1,
+    "waited two weeks after a trip, paid a week after asking": 1,
+    "chased friends for months for a hotel share": 1,
+    "a coworker has owed a small amount for a month": 1,
+    "even friends need to be reminded several times": 1,
+    "company reimbursement arrives a month later": 1,
+    "partners never settle, just keep paying for each other": 1,
+    "chooses not to settle, expects it to even out": 1,
+    "plans weekly, in practice every other week": 1,
+    "avoids confrontation and lets the bill go": 1,
+    "people never pay or intend to pay": 1,
+    "some friends never pay each other back": 1,
+    "roommates who do not pay up": 1,
+    "the person who paid has to chase the others": 1,
+    "before payment apps, getting money back from friends was slow and hard": 1,
+    "friends agreed to pay back but were broke when it was time": 1,
+    "the payer was short and had to chase people down": 1
+   },
+   "theme_prevalence": {
+    "T1": {
+     "n": 284,
+     "pct_of_class": 23.5
+    },
+    "T2": {
+     "n": 357,
+     "pct_of_class": 29.5
+    },
+    "T3": {
+     "n": 473,
+     "pct_of_class": 39.1
+    },
+    "T4": {
+     "n": 193,
+     "pct_of_class": 16.0
+    },
+    "T5": {
+     "n": 121,
+     "pct_of_class": 10.0
+    }
+   },
+   "stated_records": [
+    {
+     "review_id": "AR-0069",
+     "original_review_id": "art_m00063",
+     "source": "Articles and blogs",
+     "source_url": "https://www.cbsnews.com/news/sharing-expenses-with-roommates-heres-how-to-make-it-work#:~:text=Olsen%20a%20communications%20professional%20in%20Portland%20Oregon",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Negative",
+     "reason": "former roommates did not cover their share of house expenses",
+     "evidence_id": "EV082",
+     "themes": [
+      "T4"
+     ]
+    },
+    {
+     "review_id": "GP-0189",
+     "original_review_id": "gp_7f09f71b4e9570",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=7f09f71b-a90e-431d-92fb-88f6c374a259",
+     "review_date": "2016-11-06",
+     "rating": "4",
+     "sentiment_label": "Mixed",
+     "reason": "forget to collect and to pay",
+     "evidence_id": "EV083",
+     "themes": [
+      "T4",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "GP-0326",
+     "original_review_id": "gp_fc4fe589e75d9d",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=fc4fe589-ea51-40a3-94cd-b0c3a654e818",
+     "review_date": "2017-05-11",
+     "rating": "4",
+     "sentiment_label": "Neutral",
+     "reason": "a long-standing debt",
+     "evidence_id": "EV084",
+     "themes": [
+      "T2",
+      "T3",
+      "T4"
+     ]
+    },
+    {
+     "review_id": "GP-0538",
+     "original_review_id": "gp_bd196aee93ae7c",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=bd196aee-1c25-4a41-a2ea-b0326d7528a9",
+     "review_date": "2018-05-05",
+     "rating": "4",
+     "sentiment_label": "Positive",
+     "reason": "debts piled on one person end up as delayed payments",
+     "evidence_id": "EV085",
+     "themes": [
+      "T4",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "GP-0671",
+     "original_review_id": "gp_0c311c0779bf54",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=0c311c07-996d-4718-b896-3415479aa4a6",
+     "review_date": "2018-11-25",
+     "rating": "5",
+     "sentiment_label": "Positive",
+     "reason": "small amounts are not claimed and pile up",
+     "evidence_id": "EV086",
+     "themes": [
+      "T4",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "GP-0694",
+     "original_review_id": "gp_d9c12cd403e60b",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=d9c12cd4-5805-4a83-83d5-86e4b4e73373",
+     "review_date": "2018-12-26",
+     "rating": "3",
+     "sentiment_label": "Mixed",
+     "reason": "recurring rent shows settled but ends up paid late",
+     "evidence_id": "EV087",
+     "themes": [
+      "T3",
+      "T4"
+     ]
+    },
+    {
+     "review_id": "GP-1120",
+     "original_review_id": "gp_7cd803f6614e88",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=7cd803f6-ef4c-4810-9a8e-c75b030a8a69",
+     "review_date": "2020-11-01",
+     "rating": "5",
+     "sentiment_label": "Positive",
+     "reason": "a roommate is not expected to pay right away; it evens out over days",
+     "evidence_id": "EV088",
+     "themes": [
+      "T1",
+      "T2",
+      "T4",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "GP-1312",
+     "original_review_id": "gp_4aacd01c58a29b",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=4aacd01c-efae-4a0a-a0e9-f01e209cc6ba",
+     "review_date": "2022-05-09",
+     "rating": "3",
+     "sentiment_label": "Mixed",
+     "reason": "a group member does not pay back",
+     "evidence_id": "EV089",
+     "themes": [
+      "T4"
+     ]
+    },
+    {
+     "review_id": "GP-1321",
+     "original_review_id": "gp_c419424234980b",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=c4194242-01be-4608-9b96-d35abb151714",
+     "review_date": "2022-05-23",
+     "rating": "5",
+     "sentiment_label": "Mixed",
+     "reason": "loses money because chasing is hard",
+     "evidence_id": "EV090",
+     "themes": [
+      "T4",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "GP-1440",
+     "original_review_id": "gp_7037d92205cff0",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=7037d922-a48d-42b3-b15e-df4f73630a2f",
+     "review_date": "2023-01-25",
+     "rating": "5",
+     "sentiment_label": "Positive",
+     "reason": "repayment is not expected to be immediate",
+     "evidence_id": "EV091",
+     "themes": [
+      "T2",
+      "T4",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "GP-1698",
+     "original_review_id": "gp_2072880170f99c",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=20728801-c66b-4487-ac50-775df624d1e9",
+     "review_date": "2024-01-29",
+     "rating": "5",
+     "sentiment_label": "Positive",
+     "reason": "takes weeks to settle after trips",
+     "evidence_id": "EV092",
+     "themes": [
+      "T3",
+      "T4",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "GP-1712",
+     "original_review_id": "gp_a7c03b14e72a52",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=a7c03b14-a639-4a75-942a-91938bac5afe",
+     "review_date": "2024-02-11",
+     "rating": "4",
+     "sentiment_label": "Mixed",
+     "reason": "balances left open for years",
+     "evidence_id": "EV093",
+     "themes": [
+      "T3",
+      "T4"
+     ]
+    },
+    {
+     "review_id": "GP-1791",
+     "original_review_id": "gp_eb5374b5784357",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=eb5374b5-6ba6-4ec8-a7ee-eb1e57025017",
+     "review_date": "2024-05-05",
+     "rating": "5",
+     "sentiment_label": "Positive",
+     "reason": "friends forget to pay up",
+     "evidence_id": "EV094",
+     "themes": [
+      "T4"
+     ]
+    },
+    {
+     "review_id": "GP-1804",
+     "original_review_id": "gp_670e28fc2c92bb",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=670e28fc-c100-42ea-8e05-605fc338ce7e",
+     "review_date": "2024-05-18",
+     "rating": "5",
+     "sentiment_label": "Positive",
+     "reason": "payments from a changing group are always owed",
+     "evidence_id": "EV095",
+     "themes": [
+      "T2",
+      "T4",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "GP-1995",
+     "original_review_id": "gp_0655a7ca53fd0e",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=0655a7ca-6392-4c5a-8896-3583269e109a",
+     "review_date": "2024-11-23",
+     "rating": "3",
+     "sentiment_label": "Mixed",
+     "reason": "a payment through the app takes many days to arrive",
+     "evidence_id": "EV096",
+     "themes": [
+      "T3",
+      "T4",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "GP-2227",
+     "original_review_id": "gp_ac162911595ddd",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=ac162911-f74c-493a-baa2-6532485d15cf",
+     "review_date": "2025-10-07",
+     "rating": "1",
+     "sentiment_label": "Negative",
+     "reason": "a payment through the app took almost two weeks to arrive",
+     "evidence_id": "EV097",
+     "themes": [
+      "T4"
+     ]
+    },
+    {
+     "review_id": "GP-2367",
+     "original_review_id": "gp_880d9adffcc9ca",
+     "source": "Google Play Store",
+     "source_url": "https://play.google.com/store/apps/details?id=com.Splitwise.SplitwiseMobile&reviewId=880d9adf-84dd-48c9-aa4f-c8fe9f1bdbaa",
+     "review_date": "2026-07-15",
+     "rating": "1",
+     "sentiment_label": "Mixed",
+     "reason": "a payment through the app took three days to clear",
+     "evidence_id": "EV098",
+     "themes": [
+      "T3",
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0001",
+     "original_review_id": "rd_001_00",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/AskIndia/comments/1g8msmf/few_friends_havent_paid_and_cleared_their/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Mixed",
+     "reason": "most friends pay in weeks or months, a few have not paid in over a year",
+     "evidence_id": "EV099",
+     "themes": [
+      "T3",
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0009",
+     "original_review_id": "rd_002_05",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/Frugal_Ind/comments/1ynzna4/does_anyone_else_feel_this_way_about_splitting/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Neutral",
+     "reason": "kept paying bills expecting repayment, the amount keeps adding up",
+     "evidence_id": "EV100",
+     "themes": []
+    },
+    {
+     "review_id": "RD-0012",
+     "original_review_id": "rd_002_11",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/Frugal_Ind/comments/1ynzna4/does_anyone_else_feel_this_way_about_splitting/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Negative",
+     "reason": "balances are simplified and only settled about once a quarter",
+     "evidence_id": "EV101",
+     "themes": [
+      "T2",
+      "T3"
+     ]
+    },
+    {
+     "review_id": "RD-0021",
+     "original_review_id": "rd_002_21",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/Frugal_Ind/comments/1ynzna4/does_anyone_else_feel_this_way_about_splitting/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Negative",
+     "reason": "paid a bill and nobody returned it",
+     "evidence_id": "EV102",
+     "themes": [
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0037",
+     "original_review_id": "rd_003_00",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/india/comments/1hlyd7i/aita_for_asking_everyone_to_pay_back_their_part/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Mixed",
+     "reason": "the group says they will pay later",
+     "evidence_id": "EV103",
+     "themes": [
+      "T2",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "RD-0049",
+     "original_review_id": "rd_004_00",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/gurgaon/comments/18rgyp1/splitwise_rant/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Mixed",
+     "reason": "60k of added expenses over three months, flatmates keep putting off settling",
+     "evidence_id": "EV104",
+     "themes": [
+      "T2",
+      "T3",
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0057",
+     "original_review_id": "rd_005_00",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/india/comments/11685ct/asked_my_roommate_to_repay_my_money_back/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Negative",
+     "reason": "a roommate has not repaid for weeks",
+     "evidence_id": "EV105",
+     "themes": [
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0059",
+     "original_review_id": "rd_005_03",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/india/comments/11685ct/asked_my_roommate_to_repay_my_money_back/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Neutral",
+     "reason": "two close friends never gave the money back",
+     "evidence_id": "EV106",
+     "themes": [
+      "T1"
+     ]
+    },
+    {
+     "review_id": "RD-0073",
+     "original_review_id": "rd_007_00",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/india/comments/11800op/colleagues_not_paying_me_back/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "colleagues have not paid for a week",
+     "evidence_id": "EV107",
+     "themes": [
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0081",
+     "original_review_id": "rd_007_15",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/india/comments/11800op/colleagues_not_paying_me_back/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Negative",
+     "reason": "debt of over 15k even with a ledger set up",
+     "evidence_id": "EV108",
+     "themes": []
+    },
+    {
+     "review_id": "RD-0088",
+     "original_review_id": "rd_007_26",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/india/comments/11800op/colleagues_not_paying_me_back/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Neutral",
+     "reason": "was always chasing friends to be repaid",
+     "evidence_id": "EV109",
+     "themes": []
+    },
+    {
+     "review_id": "RD-0093",
+     "original_review_id": "rd_008_00",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/noida/comments/1q1b19f/suggestion_requiredfriend_forgets_to_pay_his/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Mixed",
+     "reason": "a friend has stopped paying his share",
+     "evidence_id": "EV110",
+     "themes": [
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0100",
+     "original_review_id": "rd_008_09",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/noida/comments/1q1b19f/suggestion_requiredfriend_forgets_to_pay_his/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "had to beg for his own money for amounts of 3 to 4 thousand",
+     "evidence_id": "EV111",
+     "themes": [
+      "T3"
+     ]
+    },
+    {
+     "review_id": "RD-0103",
+     "original_review_id": "rd_008_17",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/noida/comments/1q1b19f/suggestion_requiredfriend_forgets_to_pay_his/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Mixed",
+     "reason": "two of four pay on the spot, the third never pays",
+     "evidence_id": "EV112",
+     "themes": [
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0105",
+     "original_review_id": "rd_008_20",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/noida/comments/1q1b19f/suggestion_requiredfriend_forgets_to_pay_his/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Mixed",
+     "reason": "new friends did not pay even after the breakup was sent twice",
+     "evidence_id": "EV113",
+     "themes": []
+    },
+    {
+     "review_id": "RD-0107",
+     "original_review_id": "rd_009_00",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/hyderabad/comments/1k97zy0/friends_who_dont_pay_the_bill/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "friends do not send their share even when asked",
+     "evidence_id": "EV114",
+     "themes": [
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0114",
+     "original_review_id": "rd_009_07",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/hyderabad/comments/1k97zy0/friends_who_dont_pay_the_bill/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Neutral",
+     "reason": "balances are added on the app but nobody pays up",
+     "evidence_id": "EV115",
+     "themes": []
+    },
+    {
+     "review_id": "RD-0115",
+     "original_review_id": "rd_009_09",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/hyderabad/comments/1k97zy0/friends_who_dont_pay_the_bill/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Negative",
+     "reason": "most take turns paying, a couple never did",
+     "evidence_id": "EV116",
+     "themes": []
+    },
+    {
+     "review_id": "RD-0125",
+     "original_review_id": "rd_009_21",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/hyderabad/comments/1k97zy0/friends_who_dont_pay_the_bill/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "flatmates owe about 60k and the writer does not ask",
+     "evidence_id": "EV117",
+     "themes": []
+    },
+    {
+     "review_id": "RD-0126",
+     "original_review_id": "rd_010_00",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/travel/comments/1j6uxnj/splitting_costs_settle_up_before_trip/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Negative",
+     "reason": "three months after booking, no one has paid into the Splitwise",
+     "evidence_id": "EV118",
+     "themes": [
+      "T3",
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0134",
+     "original_review_id": "rd_010_11",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/travel/comments/1j6uxnj/splitting_costs_settle_up_before_trip/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Negative",
+     "reason": "paid only the day before flying home",
+     "evidence_id": "EV119",
+     "themes": [
+      "T1"
+     ]
+    },
+    {
+     "review_id": "RD-0136",
+     "original_review_id": "rd_010_13",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/travel/comments/1j6uxnj/splitting_costs_settle_up_before_trip/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Mixed",
+     "reason": "one friend is slow to pay",
+     "evidence_id": "EV120",
+     "themes": []
+    },
+    {
+     "review_id": "RD-0140",
+     "original_review_id": "rd_011_00",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/Advice/comments/1wuig9x/what_to_do_about_a_roommate_who_never_pays_bills/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Mixed",
+     "reason": "six housemates pay on time, one always puts it off and pays last minute or late",
+     "evidence_id": "EV121",
+     "themes": [
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0151",
+     "original_review_id": "rd_012_00",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/travel/comments/1qkrt2e/friend_hasnt_payed_for_their_part/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "a friend has not sent the money after the trip",
+     "evidence_id": "EV122",
+     "themes": []
+    },
+    {
+     "review_id": "RD-0156",
+     "original_review_id": "rd_012_08",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/travel/comments/1qkrt2e/friend_hasnt_payed_for_their_part/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Negative",
+     "reason": "waited two weeks after a trip, paid a week after asking",
+     "evidence_id": "EV123",
+     "themes": [
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0157",
+     "original_review_id": "rd_012_09",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/travel/comments/1qkrt2e/friend_hasnt_payed_for_their_part/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Negative",
+     "reason": "chased friends for months for a hotel share",
+     "evidence_id": "EV124",
+     "themes": [
+      "T3",
+      "T4"
+     ]
+    },
+    {
+     "review_id": "RD-0161",
+     "original_review_id": "rd_012_15",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/travel/comments/1qkrt2e/friend_hasnt_payed_for_their_part/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Neutral",
+     "reason": "a coworker has owed a small amount for a month",
+     "evidence_id": "EV125",
+     "themes": []
+    },
+    {
+     "review_id": "RD-0162",
+     "original_review_id": "rd_013_00",
+     "source": "Reddit",
+     "source_url": "https://www.reddit.com/r/TravelHacks/comments/1ikqioc/how_do_you_split_costs_with_travel_buddies/",
+     "review_date": null,
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "even friends need to be reminded several times",
+     "evidence_id": "EV126",
+     "themes": [
+      "T4",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "YT-0015",
+     "original_review_id": "yt_Ugyx8W8CKuznU8XNsBp4AaABAg",
+     "source": "YouTube",
+     "source_url": "https://www.youtube.com/watch?v=keb9rXjh8eA&lc=Ugyx8W8CKuznU8XNsBp4AaABAg",
+     "review_date": "2023-04-01",
+     "rating": null,
+     "sentiment_label": "Mixed",
+     "reason": "company reimbursement arrives a month later",
+     "evidence_id": "EV127",
+     "themes": [
+      "T4"
+     ]
+    },
+    {
+     "review_id": "YT-0026",
+     "original_review_id": "yt_UgznzCull0md0zLUBvh4AaABAg",
+     "source": "YouTube",
+     "source_url": "https://www.youtube.com/watch?v=keb9rXjh8eA&lc=UgznzCull0md0zLUBvh4AaABAg",
+     "review_date": "2023-04-12",
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "partners never settle, just keep paying for each other",
+     "evidence_id": "EV128",
+     "themes": [
+      "T1",
+      "T2",
+      "T3",
+      "T4"
+     ]
+    },
+    {
+     "review_id": "YT-0027",
+     "original_review_id": "yt_UgwWJeGpDVqZLvDFm0Z4AaABAg",
+     "source": "YouTube",
+     "source_url": "https://www.youtube.com/watch?v=keb9rXjh8eA&lc=UgwWJeGpDVqZLvDFm0Z4AaABAg",
+     "review_date": "2023-04-27",
+     "rating": null,
+     "sentiment_label": "Neutral",
+     "reason": "chooses not to settle, expects it to even out",
+     "evidence_id": "EV129",
+     "themes": [
+      "T3",
+      "T4"
+     ]
+    },
+    {
+     "review_id": "YT-0028",
+     "original_review_id": "yt_UgwWJeGpDVqZLvDFm0Z4AaABAg.9p0Y-zi2YdU9p0ovHNOeoX",
+     "source": "YouTube",
+     "source_url": "https://www.youtube.com/watch?v=keb9rXjh8eA&lc=UgwWJeGpDVqZLvDFm0Z4AaABAg.9p0Y-zi2YdU9p0ovHNOeoX",
+     "review_date": "2023-04-27",
+     "rating": null,
+     "sentiment_label": "Neutral",
+     "reason": "plans weekly, in practice every other week",
+     "evidence_id": "EV130",
+     "themes": [
+      "T3",
+      "T4"
+     ]
+    },
+    {
+     "review_id": "YT-0044",
+     "original_review_id": "yt_UgytlJrkfg_SrLQoWeN4AaABAg",
+     "source": "YouTube",
+     "source_url": "https://www.youtube.com/watch?v=QINO9nckuOg&lc=UgytlJrkfg_SrLQoWeN4AaABAg",
+     "review_date": "2024-04-12",
+     "rating": null,
+     "sentiment_label": "Neutral",
+     "reason": "avoids confrontation and lets the bill go",
+     "evidence_id": "EV131",
+     "themes": [
+      "T2",
+      "T4"
+     ]
+    },
+    {
+     "review_id": "YT-0050",
+     "original_review_id": "yt_UgyiCj1mfKDC1DEtayZ4AaABAg",
+     "source": "YouTube",
+     "source_url": "https://www.youtube.com/watch?v=QINO9nckuOg&lc=UgyiCj1mfKDC1DEtayZ4AaABAg",
+     "review_date": "2024-04-13",
+     "rating": null,
+     "sentiment_label": "Neutral",
+     "reason": "people never pay or intend to pay",
+     "evidence_id": "EV132",
+     "themes": [
+      "T4",
+      "T5"
+     ]
+    },
+    {
+     "review_id": "YT-0089",
+     "original_review_id": "yt_Ugx2ONnuKL3ZCasf-tF4AaABAg",
+     "source": "YouTube",
+     "source_url": "https://www.youtube.com/watch?v=ah7Njefo3mo&lc=Ugx2ONnuKL3ZCasf-tF4AaABAg",
+     "review_date": "2024-06-17",
+     "rating": null,
+     "sentiment_label": "Positive",
+     "reason": "some friends never pay each other back",
+     "evidence_id": "EV133",
+     "themes": [
+      "T2",
+      "T4"
+     ]
+    },
+    {
+     "review_id": "YT-0152",
+     "original_review_id": "yt_UgyNiYJ9D35TgP1ypX54AaABAg",
+     "source": "YouTube",
+     "source_url": "https://www.youtube.com/watch?v=qIKMo4H9vAg&lc=UgyNiYJ9D35TgP1ypX54AaABAg",
+     "review_date": "2026-07-18",
+     "rating": null,
+     "sentiment_label": "Negative",
+     "reason": "friends agreed to pay back but were broke when it was time",
+     "evidence_id": "EV134",
+     "themes": [
+      "T4"
+     ]
+    },
+    {
+     "review_id": "YT-0155",
+     "original_review_id": "yt_Ugyy2cm-SNI--7lpMnB4AaABAg",
+     "source": "YouTube",
+     "source_url": "https://www.youtube.com/watch?v=qIKMo4H9vAg&lc=Ugyy2cm-SNI--7lpMnB4AaABAg",
+     "review_date": "2026-09-25",
+     "rating": null,
+     "sentiment_label": "Negative",
+     "reason": "the payer was short and had to chase people down",
+     "evidence_id": "EV135",
+     "themes": [
+      "T4"
+     ]
+    }
+   ],
+   "signalled_reasons": {
+    "a roommate delays shared bills": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV136"
+     ]
+    },
+    "a roommate leaves a shared bill unpaid for weeks": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV137"
+     ]
+    },
+    "a roommate's friend repaid part of 2.5k and the rest is still owed": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV138"
+     ]
+    },
+    "after more than a week people forget and only remember being asked for money": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV139"
+     ]
+    },
+    "asking people to pay you back is awkward": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV140"
+     ]
+    },
+    "before payment apps, getting money back from friends was slow and hard": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV141"
+     ]
+    },
+    "colleagues pay only after their next salary, if at all": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV142"
+     ]
+    },
+    "collecting after the trip is awkward": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV143"
+     ]
+    },
+    "do not expect even friends to pay back immediately": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV144"
+     ]
+    },
+    "each roommate repays on their own schedule, and late ones are chased for weeks": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV145"
+     ]
+    },
+    "friends are laid back and often pay later or not at all": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV146"
+     ]
+    },
+    "friends are slow to pay back group expenses": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV147"
+     ]
+    },
+    "friends forget and the lender does not want to bother them": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV148"
+     ]
+    },
+    "friends often fail to pay back group trip costs": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV149"
+     ]
+    },
+    "friends say they will pay back and it just delays and delays": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV150"
+     ]
+    },
+    "most people who cover a group expense are never fully repaid": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV151"
+     ]
+    },
+    "most repay, some never pay their split": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV152"
+     ]
+    },
+    "one person pays and then chases everyone": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV153"
+     ]
+    },
+    "only 28% of people who borrow for shared expenses repay immediately; many take months": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV154"
+     ]
+    },
+    "people avoid seeing what they owe": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV155"
+     ]
+    },
+    "people delay, ignore or avoid the money conversation instead of paying": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV156"
+     ]
+    },
+    "people dislike asking, so balances wait": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV157"
+     ]
+    },
+    "people do not ask for small amounts they are owed": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV158"
+     ]
+    },
+    "people feel bad asking for money": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV159"
+     ]
+    },
+    "people not comfortable asking for money back": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV160"
+     ]
+    },
+    "people who do not pay back on time": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV161"
+     ]
+    },
+    "people who do not pay on time": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV162"
+     ]
+    },
+    "reminders about who owes whom cause anxiety": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV163"
+     ]
+    },
+    "reminding someone they owe is an awful situation": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV164"
+     ]
+    },
+    "roommates avoid conversations and ignore reminders": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV036"
+     ]
+    },
+    "roommates delay paying shared bills": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV165"
+     ]
+    },
+    "roommates delay paying their share": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV166"
+     ]
+    },
+    "roommates delay payments, often for emotional reasons": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV167"
+     ]
+    },
+    "roommates procrastinate on bills": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV168"
+     ]
+    },
+    "roommates who do not pay up": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV169"
+     ]
+    },
+    "saying 'you owe me' out loud is awkward": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV170"
+     ]
+    },
+    "slow payers need friendly reminders": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV171"
+     ]
+    },
+    "some roommates routinely delay paying": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV172"
+     ]
+    },
+    "someone is consistently late with their share": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV173"
+     ]
+    },
+    "someone pays first and others settle later": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV174"
+     ]
+    },
+    "stubborn friends do not give money": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV175"
+     ]
+    },
+    "the person who paid has to chase the others": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV176"
+     ]
+    },
+    "unpaid bills end friendships": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV177"
+     ]
+    },
+    "unpaid shares need personal reminders": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV178"
+     ]
+    },
+    "with people who do not want to pay the debt keeps rising on the app": {
+     "n": 1,
+     "pct_of_dataset": 0.0,
+     "evidence_ids": [
+      "EV179"
+     ]
+    }
+   },
+   "representative_evidence_ids": [
+    "EV082",
+    "EV083",
+    "EV084",
+    "EV085",
+    "EV086",
+    "EV087"
+   ],
+   "inferred_evidence_ids": []
+  },
+  "Insufficient Evidence": {
+   "class": "Insufficient Evidence",
+   "n": 212,
+   "pct_of_dataset": 7.5,
+   "by_basis": {},
+   "by_confidence": {
+    "Low": 212
+   },
+   "by_source": {
+    "Google Play Store": 153,
+    "YouTube": 27,
+    "Articles and blogs": 9,
+    "Reddit": 23
+   },
+   "sentiment": {
+    "Positive": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "Negative": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "Neutral": {
+     "n": 106,
+     "pct": 50.0
+    },
+    "Mixed": {
+     "n": 105,
+     "pct": 49.5
+    },
+    "Uncertain": {
+     "n": 1,
+     "pct": 0.5
+    }
+   },
+   "reasons": {
+    "says nothing about how fast expenses get settled and gives no rating, tone or issue to predict from": 212
+   },
+   "theme_prevalence": {
+    "T1": {
+     "n": 33,
+     "pct_of_class": 15.6
+    },
+    "T2": {
+     "n": 8,
+     "pct_of_class": 3.8
+    },
+    "T3": {
+     "n": 0,
+     "pct_of_class": 0.0
+    },
+    "T4": {
+     "n": 0,
+     "pct_of_class": 0.0
+    },
+    "T5": {
+     "n": 0,
+     "pct_of_class": 0.0
+    }
+   },
+   "review_ids_note": "Use /reviews?return_class=Insufficient Evidence to read them."
+  }
+ },
+ "patterns": [
+  "Only 139 of 2,837 items (4.9%) say anything about how quickly balances get settled: 99 describe balances that stay open or people who pay late, and 40 describe settling soon after the trip or each month. The other 2,486 are predictions from stars, tone and issues, shown as Inferred; only 212 are Insufficient Evidence.",
+  "87 of them describe the writer's own group (54 open, 33 settled soon); 52 are general statements about how people behave ('people don't like asking', 'slow payers').",
+  "Nearly every reason given for a balance staying open is social, not technical: people dislike asking, forget, avoid the conversation or expect it to even out. Reviews of the app almost never explain a balance that stayed open; they explain the balances people could not trust or could not settle.",
+  "Stories of quick settling are rarer (40) and mostly say settling happens at the end of a trip or each month, once someone has worked out the amounts: 'a couple of etransfers to settle up' at the end of a week-long trip (GP-1682).",
+  "Expenses that settle quietly leave no trace, so what is written about is mostly the exceptions. Primary research with people who settled and people who did not has to fill this gap."
+ ],
+ "stated_returners_dissatisfied": {
+  "n": 0,
+  "of": 33,
+  "pct": 0.0
+ },
+ "comparison": {
+  "groups": {
+   "all": 139,
+   "return": 40,
+   "non_return": 99,
+   "return_stated_signalled": 40,
+   "non_return_stated_signalled": 99
+  },
+  "theme_prevalence_pct": {
+   "T1": {
+    "all": 11.5,
+    "return": 17.5,
+    "non_return": 9.1,
+    "return_stated_signalled": 17.5,
+    "non_return_stated_signalled": 9.1
+   },
+   "T2": {
+    "all": 20.1,
+    "return": 12.5,
+    "non_return": 23.2,
+    "return_stated_signalled": 12.5,
+    "non_return_stated_signalled": 23.2
+   },
+   "T3": {
+    "all": 35.3,
+    "return": 60.0,
+    "non_return": 25.3,
+    "return_stated_signalled": 60.0,
+    "non_return_stated_signalled": 25.3
+   },
+   "T4": {
+    "all": 61.9,
+    "return": 20.0,
+    "non_return": 78.8,
+    "return_stated_signalled": 20.0,
+    "non_return_stated_signalled": 78.8
+   },
+   "T5": {
+    "all": 28.1,
+    "return": 32.5,
+    "non_return": 26.3,
+    "return_stated_signalled": 32.5,
+    "non_return_stated_signalled": 26.3
+   }
+  },
+  "prevalence_pct": {
+   "add_effort": {
+    "label": "Entering expenses takes too many steps or too long",
+    "all": 0.0,
+    "return": 0.0,
+    "non_return": 0.0,
+    "return_stated_signalled": 0.0,
+    "non_return_stated_signalled": 0.0
+   },
+   "split_rules": {
+    "label": "Splits that need unequal shares, percentages or only some people",
+    "all": 2.9,
+    "return": 5.0,
+    "non_return": 2.0,
+    "return_stated_signalled": 5.0,
+    "non_return_stated_signalled": 2.0
+   },
+   "receipt_itemise": {
+    "label": "Receipts and itemised bills",
+    "all": 2.2,
+    "return": 5.0,
+    "non_return": 1.0,
+    "return_stated_signalled": 5.0,
+    "non_return_stated_signalled": 1.0
+   },
+   "currency": {
+    "label": "Several currencies on one trip",
+    "all": 1.4,
+    "return": 0.0,
+    "non_return": 2.0,
+    "return_stated_signalled": 0.0,
+    "non_return_stated_signalled": 2.0
+   },
+   "non_user_friction": {
+    "label": "Friends who are not on the app, and inviting them",
+    "all": 2.9,
+    "return": 5.0,
+    "non_return": 2.0,
+    "return_stated_signalled": 5.0,
+    "non_return_stated_signalled": 2.0
+   },
+   "caps_paywall": {
+    "label": "Free-tier daily cap, Pro paywall and ads",
+    "all": 2.2,
+    "return": 2.5,
+    "non_return": 2.0,
+    "return_stated_signalled": 2.5,
+    "non_return_stated_signalled": 2.0
+   },
+   "multi_group": {
+    "label": "Many groups, personal and one-to-one expenses",
+    "all": 1.4,
+    "return": 0.0,
+    "non_return": 2.0,
+    "return_stated_signalled": 0.0,
+    "non_return_stated_signalled": 2.0
+   },
+   "balance_wrong": {
+    "label": "Totals that look wrong or do not add up",
+    "all": 0.0,
+    "return": 0.0,
+    "non_return": 0.0,
+    "return_stated_signalled": 0.0,
+    "non_return_stated_signalled": 0.0
+   },
+   "sync_issue": {
+    "label": "Sync, offline, duplicates and bugs",
+    "all": 2.2,
+    "return": 2.5,
+    "non_return": 2.0,
+    "return_stated_signalled": 2.5,
+    "non_return_stated_signalled": 2.0
+   },
+   "edit_control": {
+    "label": "Anyone can edit or delete; no history or approval",
+    "all": 2.9,
+    "return": 0.0,
+    "non_return": 4.0,
+    "return_stated_signalled": 0.0,
+    "non_return_stated_signalled": 4.0
+   },
+   "simplify_confusion": {
+    "label": "Simplified debts and confusing balances",
+    "all": 1.4,
+    "return": 2.5,
+    "non_return": 1.0,
+    "return_stated_signalled": 2.5,
+    "non_return_stated_signalled": 1.0
+   },
+   "dispute_fairness": {
+    "label": "Fairness, trust and arguments",
+    "all": 11.5,
+    "return": 5.0,
+    "non_return": 14.1,
+    "return_stated_signalled": 5.0,
+    "non_return_stated_signalled": 14.1
+   },
+   "group_overview": {
+    "label": "Wanting a clearer overview of who owes whom",
+    "all": 4.3,
+    "return": 5.0,
+    "non_return": 4.0,
+    "return_stated_signalled": 5.0,
+    "non_return_stated_signalled": 4.0
+   },
+   "settle_flow": {
+    "label": "The settle-up flow itself",
+    "all": 28.1,
+    "return": 50.0,
+    "non_return": 19.2,
+    "return_stated_signalled": 50.0,
+    "non_return_stated_signalled": 19.2
+   },
+   "upi_gap": {
+    "label": "Payment methods: UPI, PayPal, Venmo, bank transfer",
+    "all": 10.8,
+    "return": 20.0,
+    "non_return": 7.1,
+    "return_stated_signalled": 20.0,
+    "non_return_stated_signalled": 7.1
+   },
+   "settle_bug": {
+    "label": "Settlements that disappear, reverse or do not register",
+    "all": 0.7,
+    "return": 0.0,
+    "non_return": 1.0,
+    "return_stated_signalled": 0.0,
+    "non_return_stated_signalled": 1.0
+   },
+   "confirm_settle": {
+    "label": "The person paid cannot confirm or reject a payment",
+    "all": 0.7,
+    "return": 0.0,
+    "non_return": 1.0,
+    "return_stated_signalled": 0.0,
+    "non_return_stated_signalled": 1.0
+   },
+   "reminder_request": {
+    "label": "Reminders and notifications",
+    "all": 19.4,
+    "return": 12.5,
+    "non_return": 22.2,
+    "return_stated_signalled": 12.5,
+    "non_return_stated_signalled": 22.2
+   },
+   "awkward_ask": {
+    "label": "Awkwardness of asking for money",
+    "all": 11.5,
+    "return": 7.5,
+    "non_return": 13.1,
+    "return_stated_signalled": 7.5,
+    "non_return_stated_signalled": 13.1
+   },
+   "slow_payer": {
+    "label": "People who pay late, forget or never pay",
+    "all": 50.4,
+    "return": 2.5,
+    "non_return": 69.7,
+    "return_stated_signalled": 2.5,
+    "non_return_stated_signalled": 69.7
+   }
+  },
+  "return_share_by_segment": {
+   "group_type": [
+    {
+     "segment": "Friends (general)",
+     "n": 834,
+     "return_pct": 57.8,
+     "non_return_pct": 35.5,
+     "insufficient_pct": 6.7,
+     "return_pct_of_classified": 62.0
+    },
+    {
+     "segment": "Trips and holidays",
+     "n": 608,
+     "return_pct": 67.3,
+     "non_return_pct": 28.8,
+     "insufficient_pct": 3.9,
+     "return_pct_of_classified": 70.0
+    },
+    {
+     "segment": "Flatmates and shared homes",
+     "n": 233,
+     "return_pct": 57.5,
+     "non_return_pct": 34.3,
+     "insufficient_pct": 8.2,
+     "return_pct_of_classified": 62.6
+    },
+    {
+     "segment": "Couples and partners",
+     "n": 101,
+     "return_pct": 56.4,
+     "non_return_pct": 36.6,
+     "insufficient_pct": 6.9,
+     "return_pct_of_classified": 60.6
+    },
+    {
+     "segment": "Family",
+     "n": 95,
+     "return_pct": 63.2,
+     "non_return_pct": 29.5,
+     "insufficient_pct": 7.4,
+     "return_pct_of_classified": 68.2
+    }
+   ],
+   "source": [
+    {
+     "segment": "Google Play Store",
+     "n": 2413,
+     "return_pct": 52.0,
+     "non_return_pct": 41.6,
+     "insufficient_pct": 6.3,
+     "return_pct_of_classified": 55.5
+    },
+    {
+     "segment": "Reddit",
+     "n": 179,
+     "return_pct": 34.6,
+     "non_return_pct": 52.5,
+     "insufficient_pct": 12.8,
+     "return_pct_of_classified": 39.7
+    },
+    {
+     "segment": "YouTube",
+     "n": 156,
+     "return_pct": 46.2,
+     "non_return_pct": 36.5,
+     "insufficient_pct": 17.3,
+     "return_pct_of_classified": 55.8
+    },
+    {
+     "segment": "Articles and blogs",
+     "n": 89,
+     "return_pct": 30.3,
+     "non_return_pct": 59.6,
+     "insufficient_pct": 10.1,
+     "return_pct_of_classified": 33.8
+    }
+   ],
+   "settle_method": [
+    {
+     "segment": "Recorded as paid in the app",
+     "n": 294,
+     "return_pct": 40.5,
+     "non_return_pct": 59.5,
+     "insufficient_pct": 0.0,
+     "return_pct_of_classified": 40.5
+    },
+    {
+     "segment": "PayPal, Venmo and international apps",
+     "n": 147,
+     "return_pct": 32.7,
+     "non_return_pct": 64.6,
+     "insufficient_pct": 2.7,
+     "return_pct_of_classified": 33.6
+    },
+    {
+     "segment": "UPI and Indian payment apps",
+     "n": 96,
+     "return_pct": 61.5,
+     "non_return_pct": 37.5,
+     "insufficient_pct": 1.0,
+     "return_pct_of_classified": 62.1
+    },
+    {
+     "segment": "Cash",
+     "n": 59,
+     "return_pct": 52.5,
+     "non_return_pct": 45.8,
+     "insufficient_pct": 1.7,
+     "return_pct_of_classified": 53.4
+    },
+    {
+     "segment": "Bank transfer",
+     "n": 31,
+     "return_pct": 61.3,
+     "non_return_pct": 38.7,
+     "insufficient_pct": 0.0,
+     "return_pct_of_classified": 61.3
+    }
+   ]
+  },
+  "caution": "Only 139 items say anything about how fast a group settles. The other settling-speed labels are predictions from stars, tone and issues, so they show how the review reads, not how fast anyone paid. The comparison of issues between quick and open uses only the 139 read items.",
+  "top_leaving_drivers": [
+   {
+    "issue": "People who pay late, forget or never pay",
+    "code": "slow_payer",
+    "non_return_pct": 69.7,
+    "return_pct": 2.5,
+    "gap_points": 67.2
+   },
+   {
+    "issue": "Reminders and notifications",
+    "code": "reminder_request",
+    "non_return_pct": 22.2,
+    "return_pct": 12.5,
+    "gap_points": 9.7
+   },
+   {
+    "issue": "Fairness, trust and arguments",
+    "code": "dispute_fairness",
+    "non_return_pct": 14.1,
+    "return_pct": 5.0,
+    "gap_points": 9.1
+   },
+   {
+    "issue": "Awkwardness of asking for money",
+    "code": "awkward_ask",
+    "non_return_pct": 13.1,
+    "return_pct": 7.5,
+    "gap_points": 5.6
+   },
+   {
+    "issue": "Anyone can edit or delete; no history or approval",
+    "code": "edit_control",
+    "non_return_pct": 4.0,
+    "return_pct": 0.0,
+    "gap_points": 4.0
+   },
+   {
+    "issue": "Several currencies on one trip",
+    "code": "currency",
+    "non_return_pct": 2.0,
+    "return_pct": 0.0,
+    "gap_points": 2.0
+   }
+  ],
+  "top_staying_drivers": [
+   {
+    "issue": "The settle-up flow itself",
+    "code": "settle_flow",
+    "return_pct": 50.0,
+    "non_return_pct": 19.2,
+    "gap_points": 30.8
+   },
+   {
+    "issue": "Payment methods: UPI, PayPal, Venmo, bank transfer",
+    "code": "upi_gap",
+    "return_pct": 20.0,
+    "non_return_pct": 7.1,
+    "gap_points": 12.9
+   },
+   {
+    "issue": "Receipts and itemised bills",
+    "code": "receipt_itemise",
+    "return_pct": 5.0,
+    "non_return_pct": 1.0,
+    "gap_points": 4.0
+   },
+   {
+    "issue": "Splits that need unequal shares, percentages or only some people",
+    "code": "split_rules",
+    "return_pct": 5.0,
+    "non_return_pct": 2.0,
+    "gap_points": 3.0
+   },
+   {
+    "issue": "Friends who are not on the app, and inviting them",
+    "code": "non_user_friction",
+    "return_pct": 5.0,
+    "non_return_pct": 2.0,
+    "gap_points": 3.0
+   },
+   {
+    "issue": "Simplified debts and confusing balances",
+    "code": "simplify_confusion",
+    "return_pct": 2.5,
+    "non_return_pct": 1.0,
+    "gap_points": 1.5
+   }
+  ]
+ }
+}

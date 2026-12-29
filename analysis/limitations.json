@@ -1,0 +1,72 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2026-12-28T14:56:25+00:00",
+ "dataset_reviews": 2837,
+ "dataset_characteristics": {
+  "negative_representation": {
+   "negative_pct": 17.2,
+   "positive_pct": 43.2,
+   "complaint_platform_reviews": 0,
+   "complaint_platform_pct": 0.0,
+   "note": "Play Store reviews skew to extremes, and people who never had a problem settling leave no review. Expenses that settle quietly leave no trace."
+  },
+  "google_play_dominance": {
+   "n": 2413,
+   "pct": 85.1,
+   "note": "Pooled percentages mostly describe Google Play app reviews, which are short (median 37 words) and about the app, not about what happened in the group."
+  },
+  "missing_group_and_method": {
+   "method_missing_pct": 81.1,
+   "group_missing_pct": 50.6,
+   "note": "Group type and payment method are keyword tags from the review text, not profile fields; group size and amounts are almost never stated."
+  },
+  "settling_evidence": {
+   "return": 40,
+   "non_return": 99,
+   "classified_pct": 92.5,
+   "stated_pct": 3.1,
+   "signalled_pct": 1.8,
+   "inferred_pct": 87.6,
+   "insufficient_pct": 7.5,
+   "note": "Only 139 items say anything about how quickly balances settle. The rest are predictions from stars, tone and issues. They are descriptions, not rates, and say nothing about the quiet majority."
+  },
+  "reddit_text": {
+   "posts": 13,
+   "comments": 166,
+   "threads": 13,
+   "median_words": 42,
+   "note": "13 threads, 9 from Indian communities and 4 from travel and general advice forums, picked by search for money owed between people, which favours stories of not being paid. A piece links to its thread, not to the single comment."
+  },
+  "source_coverage": {
+   "apple_app_store_excluded": 0,
+   "reason": "not collected",
+   "older_complaint_site_entries_excluded": 0,
+   "trustpilot": "not collected",
+   "youtube": "156 comments kept after reading everything collected",
+   "reddit": "179 pieces kept from 278 copied by hand from 13 threads",
+   "note": "Collected: Google Play (India), YouTube comments on expense-splitting and money videos, and articles on splitting costs with friends. Reddit threads were copied by hand (13 threads, 278 pieces read, 179 kept). Not collected: Apple App Store, social media."
+  },
+  "time_skew": {
+   "reviews_in_2026_pct": 6.8,
+   "reviews_since_2023_pct": 41.0,
+   "note": "Reviews run from 2012 to 2026 and the most recent years are the largest, when the free-tier cap and paywall drove many reviews."
+  },
+  "no_star_ratings": {
+   "reviews_without_rating": 424,
+   "pct": 14.9
+  }
+ },
+ "method_limitations": {
+  "coding": "Issue, need, alternative, group-type and payment-method flags are phrase rules, not a trained classifier; they can miss paraphrases and mis-fire on similar words. Measured precision is given per code in the AI Evidence Log.",
+  "sentiment": "Sentiment labels come from a word-list draft plus the star rating where the text is neutral; a random sample was re-read by the analyst (see the AI Evidence Log).",
+  "multi_label_counting": "Theme counts overlap by design; do not add them.",
+  "small_groups": "Only 139 items say anything about settling speed, and role, conversation and motive statements are a few dozen each. These are too small for statistical claims.",
+  "no_llm": "These results were not produced by a language model. The language-model backend (backend/) analyses uploaded files and answers questions.",
+  "not_validated": "Settling-speed, role and quote labels were read by one analyst; a second reader has not checked them."
+ },
+ "interpretation_guidance": [
+  "Theme counts show what people talk about in reviews, not how many Splitwise users have a problem.",
+  "Treat settling-speed labels as descriptions of what people wrote, not as rates.",
+  "Prefer equal-weight source comparisons when judging whether a pattern is general."
+ ]
+}

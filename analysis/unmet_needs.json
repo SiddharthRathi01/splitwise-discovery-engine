@@ -1,0 +1,1836 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2026-12-28T14:56:25+00:00",
+ "dataset_reviews": 2837,
+ "unmet_needs": [
+  {
+   "unmet_need_id": "N09",
+   "name": "Free use for regular groups (no daily cap)",
+   "definition": "A free tier that lets a group log a whole trip or month without a daily limit, or a one-time price.",
+   "n_reviews": 247,
+   "pct_of_dataset": 8.7,
+   "by_source": {
+    "Google Play Store": 246,
+    "YouTube": 0,
+    "Articles and blogs": 0,
+    "Reddit": 1
+   },
+   "sentiment": {
+    "Positive": {
+     "n": 24,
+     "pct": 9.7
+    },
+    "Negative": {
+     "n": 78,
+     "pct": 31.6
+    },
+    "Neutral": {
+     "n": 3,
+     "pct": 1.2
+    },
+    "Mixed": {
+     "n": 126,
+     "pct": 51.0
+    },
+    "Uncertain": {
+     "n": 16,
+     "pct": 6.5
+    }
+   },
+   "group_types": {
+    "Trips and holidays": 103,
+    "Friends (general)": 68,
+    "Couples and partners": 23,
+    "Flatmates and shared homes": 17,
+    "Family": 14
+   },
+   "alternatives_mentioned_in_these_reviews_rule_based": {
+    "Other splitting apps (Splid, Tricount, Settle Up, Splitkaro and similar)": 15,
+    "Payment apps (UPI, Google Pay, PhonePe, Paytm, PayPal, Venmo, bank transfer)": 8,
+    "Spreadsheets, notes and chat groups (Excel, Sheets, WhatsApp)": 23,
+    "Cash and settling on the spot, or one person fronting everything": 1
+   },
+   "settling_relevance": {
+    "stays_open_pct": 0.0,
+    "stays_open_items": 0,
+    "talks_about_settling_pct": 21.9,
+    "baseline_talks_about_settling_pct": 35.3
+   },
+   "rule_precision_estimate": 0.85,
+   "linked_opportunity": "O8",
+   "review_ids": [
+    "GP-0037",
+    "GP-0563",
+    "GP-0734",
+    "GP-0891",
+    "GP-0892",
+    "GP-0946",
+    "GP-1020",
+    "GP-1079",
+    "GP-1111",
+    "GP-1189",
+    "GP-1194",
+    "GP-1207",
+    "GP-1288",
+    "GP-1296",
+    "GP-1382",
+    "GP-1411",
+    "GP-1429",
+    "GP-1431",
+    "GP-1475",
+    "GP-1509",
+    "GP-1517",
+    "GP-1527",
+    "GP-1530",
+    "GP-1534",
+    "GP-1543",
+    "GP-1550",
+    "GP-1551",
+    "GP-1552",
+    "GP-1553",
+    "GP-1554",
+    "GP-1556",
+    "GP-1557",
+    "GP-1561",
+    "GP-1562",
+    "GP-1563",
+    "GP-1565",
+    "GP-1566",
+    "GP-1567",
+    "GP-1568",
+    "GP-1569",
+    "GP-1570",
+    "GP-1571",
+    "GP-1572",
+    "GP-1573",
+    "GP-1574",
+    "GP-1575",
+    "GP-1576",
+    "GP-1577",
+    "GP-1578",
+    "GP-1579",
+    "GP-1581",
+    "GP-1582",
+    "GP-1583",
+    "GP-1585",
+    "GP-1586",
+    "GP-1589",
+    "GP-1591",
+    "GP-1593",
+    "GP-1595",
+    "GP-1596",
+    "GP-1598",
+    "GP-1599",
+    "GP-1600",
+    "GP-1601",
+    "GP-1603",
+    "GP-1607",
+    "GP-1608",
+    "GP-1609",
+    "GP-1610",
+    "GP-1611",
+    "GP-1612",
+    "GP-1615",
+    "GP-1616",
+    "GP-1618",
+    "GP-1619",
+    "GP-1620",
+    "GP-1621",
+    "GP-1623",
+    "GP-1626",
+    "GP-1628",
+    "GP-1629",
+    "GP-1631",
+    "GP-1633",
+    "GP-1634",
+    "GP-1636",
+    "GP-1637",
+    "GP-1639",
+    "GP-1641",
+    "GP-1643",
+    "GP-1645",
+    "GP-1648",
+    "GP-1652",
+    "GP-1653",
+    "GP-1654",
+    "GP-1655",
+    "GP-1656",
+    "GP-1657",
+    "GP-1658",
+    "GP-1659",
+    "GP-1660",
+    "GP-1662",
+    "GP-1663",
+    "GP-1665",
+    "GP-1667",
+    "GP-1669",
+    "GP-1676",
+    "GP-1677",
+    "GP-1680",
+    "GP-1683",
+    "GP-1684",
+    "GP-1685",
+    "GP-1690",
+    "GP-1693",
+    "GP-1695",
+    "GP-1699",
+    "GP-1702",
+    "GP-1705",
+    "GP-1707",
+    "GP-1713",
+    "GP-1716",
+    "GP-1717",
+    "GP-1722",
+    "GP-1728",
+    "GP-1732",
+    "GP-1742",
+    "GP-1744",
+    "GP-1747",
+    "GP-1756",
+    "GP-1758",
+    "GP-1761",
+    "GP-1764",
+    "GP-1766",
+    "GP-1768",
+    "GP-1775",
+    "GP-1777",
+    "GP-1778",
+    "GP-1780",
+    "GP-1783",
+    "GP-1785",
+    "GP-1786",
+    "GP-1788",
+    "GP-1790",
+    "GP-1795",
+    "GP-1798",
+    "GP-1803",
+    "GP-1805",
+    "GP-1808",
+    "GP-1811",
+    "GP-1820",
+    "GP-1822",
+    "GP-1829",
+    "GP-1831",
+    "GP-1833",
+    "GP-1835",
+    "GP-1848",
+    "GP-1849",
+    "GP-1850",
+    "GP-1851",
+    "GP-1854",
+    "GP-1857",
+    "GP-1861",
+    "GP-1862",
+    "GP-1863",
+    "GP-1881",
+    "GP-1882",
+    "GP-1883",
+    "GP-1885",
+    "GP-1888",
+    "GP-1893",
+    "GP-1906",
+    "GP-1907",
+    "GP-1911",
+    "GP-1912",
+    "GP-1917",
+    "GP-1932",
+    "GP-1934",
+    "GP-1940",
+    "GP-1942",
+    "GP-1945",
+    "GP-1946",
+    "GP-1947",
+    "GP-1948",
+    "GP-1956",
+    "GP-1963",
+    "GP-1968",
+    "GP-1972",
+    "GP-1976",
+    "GP-1981",
+    "GP-1982",
+    "GP-1987",
+    "GP-1998",
+    "GP-2006",
+    "GP-2018",
+    "GP-2024",
+    "GP-2047",
+    "GP-2056",
+    "GP-2070",
+    "GP-2074",
+    "GP-2077",
+    "GP-2089",
+    "GP-2092",
+    "GP-2102",
+    "GP-2108",
+    "GP-2110",
+    "GP-2111",
+    "GP-2113",
+    "GP-2120",
+    "GP-2122",
+    "GP-2129",
+    "GP-2130",
+    "GP-2137",
+    "GP-2138",
+    "GP-2139",
+    "GP-2142",
+    "GP-2144",
+    "GP-2156",
+    "GP-2159",
+    "GP-2162",
+    "GP-2166",
+    "GP-2172",
+    "GP-2174",
+    "GP-2197",
+    "GP-2200",
+    "GP-2207",
+    "GP-2218",
+    "GP-2219",
+    "GP-2220",
+    "GP-2226",
+    "GP-2255",
+    "GP-2268",
+    "GP-2276",
+    "GP-2301",
+    "GP-2302",
+    "GP-2328",
+    "GP-2339",
+    "GP-2341",
+    "GP-2342",
+    "GP-2351",
+    "GP-2368",
+    "GP-2379",
+    "GP-2380",
+    "GP-2382",
+    "GP-2387",
+    "GP-2390",
+    "GP-2391",
+    "GP-2401",
+    "RD-0179"
+   ],
+   "evidence_ids": [
+    "EV006",
+    "EV209",
+    "EV210"
+   ],
+   "rank_by_frequency": 1
+  },
+  {
+   "unmet_need_id": "N10",
+   "name": "Several currencies on one trip",
+   "definition": "Entering costs in several currencies and settling in one, with a rate people can set.",
+   "n_reviews": 112,
+   "pct_of_dataset": 3.9,
+   "by_source": {
+    "Google Play Store": 109,
+    "YouTube": 1,
+    "Articles and blogs": 1,
+    "Reddit": 1
+   },
+   "sentiment": {
+    "Positive": {
+     "n": 41,
+     "pct": 36.6
+    },
+    "Negative": {
+     "n": 23,
+     "pct": 20.5
+    },
+    "Neutral": {
+     "n": 6,
+     "pct": 5.4
+    },
+    "Mixed": {
+     "n": 41,
+     "pct": 36.6
+    },
+    "Uncertain": {
+     "n": 1,
+     "pct": 0.9
+    }
+   },
+   "group_types": {
+    "Trips and holidays": 41,
+    "Friends (general)": 27,
+    "Flatmates and shared homes": 4,
+    "Family": 4,
+    "Couples and partners": 2
+   },
+   "alternatives_mentioned_in_these_reviews_rule_based": {
+    "Other splitting apps (Splid, Tricount, Settle Up, Splitkaro and similar)": 3,
+    "Payment apps (UPI, Google Pay, PhonePe, Paytm, PayPal, Venmo, bank transfer)": 4,
+    "Spreadsheets, notes and chat groups (Excel, Sheets, WhatsApp)": 9,
+    "Cash and settling on the spot, or one person fronting everything": 1
+   },
+   "settling_relevance": {
+    "stays_open_pct": 3.6,
+    "stays_open_items": 4,
+    "talks_about_settling_pct": 33.0,
+    "baseline_talks_about_settling_pct": 35.3
+   },
+   "rule_precision_estimate": 1.0,
+   "linked_opportunity": "O6",
+   "review_ids": [
+    "AR-0054",
+    "GP-0002",
+    "GP-0007",
+    "GP-0012",
+    "GP-0023",
+    "GP-0029",
+    "GP-0031",
+    "GP-0036",
+    "GP-0037",
+    "GP-0052",
+    "GP-0057",
+    "GP-0060",
+    "GP-0093",
+    "GP-0145",
+    "GP-0154",
+    "GP-0229",
+    "GP-0261",
+    "GP-0302",
+    "GP-0311",
+    "GP-0332",
+    "GP-0334",
+    "GP-0355",
+    "GP-0358",
+    "GP-0367",
+    "GP-0426",
+    "GP-0482",
+    "GP-0485",
+    "GP-0511",
+    "GP-0512",
+    "GP-0515",
+    "GP-0521",
+    "GP-0530",
+    "GP-0577",
+    "GP-0584",
+    "GP-0586",
+    "GP-0587",
+    "GP-0590",
+    "GP-0646",
+    "GP-0655",
+    "GP-0677",
+    "GP-0706",
+    "GP-0750",
+    "GP-0755",
+    "GP-0765",
+    "GP-0769",
+    "GP-0783",
+    "GP-0792",
+    "GP-0813",
+    "GP-0869",
+    "GP-0898",
+    "GP-0916",
+    "GP-0953",
+    "GP-0961",
+    "GP-1020",
+    "GP-1039",
+    "GP-1093",
+    "GP-1120",
+    "GP-1122",
+    "GP-1158",
+    "GP-1198",
+    "GP-1205",
+    "GP-1212",
+    "GP-1218",
+    "GP-1335",
+    "GP-1400",
+    "GP-1431",
+    "GP-1444",
+    "GP-1450",
+    "GP-1467",
+    "GP-1475",
+    "GP-1487",
+    "GP-1498",
+    "GP-1501",
+    "GP-1512",
+    "GP-1518",
+    "GP-1530",
+    "GP-1586",
+    "GP-1594",
+    "GP-1597",
+    "GP-1655",
+    "GP-1663",
+    "GP-1775",
+    "GP-1786",
+    "GP-1812",
+    "GP-1942",
+    "GP-1950",
+    "GP-1955",
+    "GP-1975",
+    "GP-1988",
+    "GP-1997",
+    "GP-2074",
+    "GP-2096",
+    "GP-2119",
+    "GP-2139",
+    "GP-2149",
+    "GP-2156",
+    "GP-2172",
+    "GP-2181",
+    "GP-2194",
+    "GP-2217",
+    "GP-2263",
+    "GP-2301",
+    "GP-2334",
+    "GP-2342",
+    "GP-2347",
+    "GP-2356",
+    "GP-2380",
+    "GP-2387",
+    "GP-2388",
+    "GP-2400",
+    "RD-0134",
+    "YT-0110"
+   ],
+   "evidence_ids": [
+    "EV004",
+    "EV119",
+    "EV211"
+   ],
+   "rank_by_frequency": 2
+  },
+  {
+   "unmet_need_id": "N02",
+   "name": "Pay inside the app with UPI or local payment methods",
+   "definition": "People ask for UPI, Google Pay, PhonePe, bank transfer or other local ways to pay from the settle-up screen. This brief rules out changing how payments or UPI work, so it is evidence of friction, not a solution.",
+   "n_reviews": 108,
+   "pct_of_dataset": 3.8,
+   "by_source": {
+    "Google Play Store": 100,
+    "YouTube": 1,
+    "Articles and blogs": 4,
+    "Reddit": 3
+   },
+   "sentiment": {
+    "Positive": {
+     "n": 51,
+     "pct": 47.2
+    },
+    "Negative": {
+     "n": 22,
+     "pct": 20.4
+    },
+    "Neutral": {
+     "n": 6,
+     "pct": 5.6
+    },
+    "Mixed": {
+     "n": 28,
+     "pct": 25.9
+    },
+    "Uncertain": {
+     "n": 1,
+     "pct": 0.9
+    }
+   },
+   "group_types": {
+    "Friends (general)": 18,
+    "Flatmates and shared homes": 9,
+    "Trips and holidays": 9,
+    "Family": 2,
+    "Colleagues and office groups": 1
+   },
+   "alternatives_mentioned_in_these_reviews_rule_based": {
+    "Other splitting apps (Splid, Tricount, Settle Up, Splitkaro and similar)": 1,
+    "Payment apps (UPI, Google Pay, PhonePe, Paytm, PayPal, Venmo, bank transfer)": 88,
+    "Spreadsheets, notes and chat groups (Excel, Sheets, WhatsApp)": 6,
+    "Cash and settling on the spot, or one person fronting everything": 4
+   },
+   "settling_relevance": {
+    "stays_open_pct": 0.9,
+    "stays_open_items": 1,
+    "talks_about_settling_pct": 100.0,
+    "baseline_talks_about_settling_pct": 35.3
+   },
+   "rule_precision_estimate": 0.8,
+   "linked_opportunity": "O2",
+   "review_ids": [
+    "AR-0006",
+    "AR-0008",
+    "AR-0009",
+    "AR-0050",
+    "GP-0004",
+    "GP-0202",
+    "GP-0224",
+    "GP-0266",
+    "GP-0279",
+    "GP-0303",
+    "GP-0399",
+    "GP-0415",
+    "GP-0427",
+    "GP-0432",
+    "GP-0491",
+    "GP-0542",
+    "GP-0550",
+    "GP-0565",
+    "GP-0578",
+    "GP-0580",
+    "GP-0592",
+    "GP-0607",
+    "GP-0608",
+    "GP-0609",
+    "GP-0622",
+    "GP-0651",
+    "GP-0669",
+    "GP-0673",
+    "GP-0681",
+    "GP-0689",
+    "GP-0690",
+    "GP-0705",
+    "GP-0717",
+    "GP-0731",
+    "GP-0745",
+    "GP-0761",
+    "GP-0775",
+    "GP-0778",
+    "GP-0782",
+    "GP-0788",
+    "GP-0804",
+    "GP-0810",
+    "GP-0815",
+    "GP-0843",
+    "GP-0869",
+    "GP-0875",
+    "GP-0886",
+    "GP-0897",
+    "GP-0899",
+    "GP-0915",
+    "GP-0919",
+    "GP-0921",
+    "GP-0938",
+    "GP-0967",
+    "GP-0980",
+    "GP-0987",
+    "GP-0990",
+    "GP-0994",
+    "GP-0998",
+    "GP-1000",
+    "GP-1022",
+    "GP-1040",
+    "GP-1052",
+    "GP-1089",
+    "GP-1091",
+    "GP-1092",
+    "GP-1115",
+    "GP-1124",
+    "GP-1181",
+    "GP-1199",
+    "GP-1210",
+    "GP-1211",
+    "GP-1241",
+    "GP-1253",
+    "GP-1292",
+    "GP-1299",
+    "GP-1305",
+    "GP-1343",
+    "GP-1346",
+    "GP-1365",
+    "GP-1366",
+    "GP-1411",
+    "GP-1420",
+    "GP-1428",
+    "GP-1435",
+    "GP-1455",
+    "GP-1456",
+    "GP-1486",
+    "GP-1513",
+    "GP-1519",
+    "GP-1610",
+    "GP-1687",
+    "GP-1720",
+    "GP-1728",
+    "GP-1772",
+    "GP-1861",
+    "GP-1864",
+    "GP-1889",
+    "GP-1979",
+    "GP-1980",
+    "GP-2235",
+    "GP-2264",
+    "GP-2308",
+    "GP-2388",
+    "RD-0026",
+    "RD-0034",
+    "RD-0052",
+    "YT-0121"
+   ],
+   "evidence_ids": [
+    "EV196",
+    "EV184",
+    "EV024"
+   ],
+   "rank_by_frequency": 3
+  },
+  {
+   "unmet_need_id": "N12",
+   "name": "A clearer group view of who owes whom",
+   "definition": "A group total, who still owes what, which expenses are open, and a clear way to close a group.",
+   "n_reviews": 88,
+   "pct_of_dataset": 3.1,
+   "by_source": {
+    "Google Play Store": 78,
+    "YouTube": 3,
+    "Articles and blogs": 6,
+    "Reddit": 1
+   },
+   "sentiment": {
+    "Positive": {
+     "n": 37,
+     "pct": 42.0
+    },
+    "Negative": {
+     "n": 16,
+     "pct": 18.2
+    },
+    "Neutral": {
+     "n": 7,
+     "pct": 8.0
+    },
+    "Mixed": {
+     "n": 27,
+     "pct": 30.7
+    },
+    "Uncertain": {
+     "n": 1,
+     "pct": 1.1
+    }
+   },
+   "group_types": {
+    "Friends (general)": 19,
+    "Trips and holidays": 13,
+    "Flatmates and shared homes": 10,
+    "Couples and partners": 3,
+    "Family": 3
+   },
+   "alternatives_mentioned_in_these_reviews_rule_based": {
+    "Payment apps (UPI, Google Pay, PhonePe, Paytm, PayPal, Venmo, bank transfer)": 5,
+    "Spreadsheets, notes and chat groups (Excel, Sheets, WhatsApp)": 6,
+    "Cash and settling on the spot, or one person fronting everything": 1
+   },
+   "settling_relevance": {
+    "stays_open_pct": 4.5,
+    "stays_open_items": 4,
+    "talks_about_settling_pct": 45.5,
+    "baseline_talks_about_settling_pct": 35.3
+   },
+   "rule_precision_estimate": 0.7,
+   "linked_opportunity": "O9",
+   "review_ids": [
+    "AR-0004",
+    "AR-0006",
+    "AR-0007",
+    "AR-0010",
+    "AR-0053",
+    "AR-0089",
+    "GP-0005",
+    "GP-0007",
+    "GP-0036",
+    "GP-0037",
+    "GP-0038",
+    "GP-0050",
+    "GP-0109",
+    "GP-0145",
+    "GP-0169",
+    "GP-0195",
+    "GP-0227",
+    "GP-0232",
+    "GP-0264",
+    "GP-0300",
+    "GP-0352",
+    "GP-0366",
+    "GP-0389",
+    "GP-0396",
+    "GP-0429",
+    "GP-0442",
+    "GP-0449",
+    "GP-0457",
+    "GP-0472",
+    "GP-0490",
+    "GP-0503",
+    "GP-0575",
+    "GP-0585",
+    "GP-0594",
+    "GP-0624",
+    "GP-0649",
+    "GP-0714",
+    "GP-0770",
+    "GP-0794",
+    "GP-0829",
+    "GP-0837",
+    "GP-0864",
+    "GP-0886",
+    "GP-0887",
+    "GP-0928",
+    "GP-0974",
+    "GP-1012",
+    "GP-1050",
+    "GP-1066",
+    "GP-1098",
+    "GP-1120",
+    "GP-1137",
+    "GP-1146",
+    "GP-1154",
+    "GP-1158",
+    "GP-1176",
+    "GP-1193",
+    "GP-1215",
+    "GP-1220",
+    "GP-1236",
+    "GP-1265",
+    "GP-1272",
+    "GP-1315",
+    "GP-1481",
+    "GP-1499",
+    "GP-1528",
+    "GP-1533",
+    "GP-1565",
+    "GP-1575",
+    "GP-1619",
+    "GP-1635",
+    "GP-1712",
+    "GP-1736",
+    "GP-1825",
+    "GP-1856",
+    "GP-1921",
+    "GP-1981",
+    "GP-2036",
+    "GP-2149",
+    "GP-2233",
+    "GP-2299",
+    "GP-2364",
+    "GP-2365",
+    "GP-2378",
+    "RD-0064",
+    "YT-0021",
+    "YT-0024",
+    "YT-0031"
+   ],
+   "evidence_ids": [
+    "EV013",
+    "EV028",
+    "EV215"
+   ],
+   "rank_by_frequency": 4
+  },
+  {
+   "unmet_need_id": "N06",
+   "name": "Balances that stay accurate and in sync",
+   "definition": "Totals that match the manual sum, update for everyone, and do not flip, vanish or auto-settle.",
+   "n_reviews": 67,
+   "pct_of_dataset": 2.4,
+   "by_source": {
+    "Google Play Store": 64,
+    "YouTube": 1,
+    "Articles and blogs": 2,
+    "Reddit": 0
+   },
+   "sentiment": {
+    "Positive": {
+     "n": 8,
+     "pct": 11.9
+    },
+    "Negative": {
+     "n": 27,
+     "pct": 40.3
+    },
+    "Neutral": {
+     "n": 5,
+     "pct": 7.5
+    },
+    "Mixed": {
+     "n": 26,
+     "pct": 38.8
+    },
+    "Uncertain": {
+     "n": 1,
+     "pct": 1.5
+    }
+   },
+   "group_types": {
+    "Friends (general)": 18,
+    "Trips and holidays": 6,
+    "Flatmates and shared homes": 5,
+    "Family": 1
+   },
+   "alternatives_mentioned_in_these_reviews_rule_based": {
+    "Other splitting apps (Splid, Tricount, Settle Up, Splitkaro and similar)": 1,
+    "Payment apps (UPI, Google Pay, PhonePe, Paytm, PayPal, Venmo, bank transfer)": 4,
+    "Spreadsheets, notes and chat groups (Excel, Sheets, WhatsApp)": 4,
+    "Cash and settling on the spot, or one person fronting everything": 1
+   },
+   "settling_relevance": {
+    "stays_open_pct": 1.5,
+    "stays_open_items": 1,
+    "talks_about_settling_pct": 28.4,
+    "baseline_talks_about_settling_pct": 35.3
+   },
+   "rule_precision_estimate": 0.85,
+   "linked_opportunity": "O4",
+   "review_ids": [
+    "AR-0027",
+    "AR-0039",
+    "GP-0014",
+    "GP-0019",
+    "GP-0025",
+    "GP-0042",
+    "GP-0043",
+    "GP-0045",
+    "GP-0046",
+    "GP-0047",
+    "GP-0067",
+    "GP-0101",
+    "GP-0116",
+    "GP-0121",
+    "GP-0132",
+    "GP-0135",
+    "GP-0142",
+    "GP-0150",
+    "GP-0187",
+    "GP-0207",
+    "GP-0305",
+    "GP-0333",
+    "GP-0426",
+    "GP-0586",
+    "GP-0642",
+    "GP-0809",
+    "GP-0870",
+    "GP-0919",
+    "GP-0996",
+    "GP-1032",
+    "GP-1064",
+    "GP-1078",
+    "GP-1082",
+    "GP-1096",
+    "GP-1103",
+    "GP-1149",
+    "GP-1183",
+    "GP-1192",
+    "GP-1212",
+    "GP-1219",
+    "GP-1266",
+    "GP-1319",
+    "GP-1378",
+    "GP-1424",
+    "GP-1428",
+    "GP-1448",
+    "GP-1453",
+    "GP-1495",
+    "GP-1508",
+    "GP-1518",
+    "GP-1532",
+    "GP-1737",
+    "GP-1854",
+    "GP-1889",
+    "GP-1944",
+    "GP-2087",
+    "GP-2098",
+    "GP-2125",
+    "GP-2180",
+    "GP-2204",
+    "GP-2206",
+    "GP-2287",
+    "GP-2307",
+    "GP-2356",
+    "GP-2401",
+    "GP-2402",
+    "YT-0066"
+   ],
+   "evidence_ids": [
+    "EV009",
+    "EV036",
+    "EV205"
+   ],
+   "rank_by_frequency": 5
+  },
+  {
+   "unmet_need_id": "N13",
+   "name": "Export, reports and personal expense tracking",
+   "definition": "Export, summaries, categories and a personal spending view.",
+   "n_reviews": 61,
+   "pct_of_dataset": 2.2,
+   "by_source": {
+    "Google Play Store": 57,
+    "YouTube": 1,
+    "Articles and blogs": 3,
+    "Reddit": 0
+   },
+   "sentiment": {
+    "Positive": {
+     "n": 26,
+     "pct": 42.6
+    },
+    "Negative": {
+     "n": 4,
+     "pct": 6.6
+    },
+    "Neutral": {
+     "n": 3,
+     "pct": 4.9
+    },
+    "Mixed": {
+     "n": 28,
+     "pct": 45.9
+    },
+    "Uncertain": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "group_types": {
+    "Friends (general)": 19,
+    "Trips and holidays": 9,
+    "Flatmates and shared homes": 6,
+    "Colleagues and office groups": 1
+   },
+   "alternatives_mentioned_in_these_reviews_rule_based": {
+    "Other splitting apps (Splid, Tricount, Settle Up, Splitkaro and similar)": 1,
+    "Payment apps (UPI, Google Pay, PhonePe, Paytm, PayPal, Venmo, bank transfer)": 2,
+    "Spreadsheets, notes and chat groups (Excel, Sheets, WhatsApp)": 12
+   },
+   "settling_relevance": {
+    "stays_open_pct": 1.6,
+    "stays_open_items": 1,
+    "talks_about_settling_pct": 24.6,
+    "baseline_talks_about_settling_pct": 35.3
+   },
+   "rule_precision_estimate": 0.7,
+   "linked_opportunity": "O9",
+   "review_ids": [
+    "AR-0011",
+    "AR-0026",
+    "AR-0027",
+    "GP-0037",
+    "GP-0051",
+    "GP-0075",
+    "GP-0134",
+    "GP-0151",
+    "GP-0171",
+    "GP-0172",
+    "GP-0267",
+    "GP-0270",
+    "GP-0293",
+    "GP-0331",
+    "GP-0376",
+    "GP-0400",
+    "GP-0426",
+    "GP-0443",
+    "GP-0527",
+    "GP-0570",
+    "GP-0574",
+    "GP-0631",
+    "GP-0675",
+    "GP-0680",
+    "GP-0691",
+    "GP-0712",
+    "GP-0714",
+    "GP-0739",
+    "GP-0751",
+    "GP-0782",
+    "GP-0821",
+    "GP-0824",
+    "GP-0861",
+    "GP-0863",
+    "GP-0917",
+    "GP-0934",
+    "GP-1003",
+    "GP-1096",
+    "GP-1112",
+    "GP-1130",
+    "GP-1256",
+    "GP-1260",
+    "GP-1293",
+    "GP-1297",
+    "GP-1375",
+    "GP-1401",
+    "GP-1444",
+    "GP-1464",
+    "GP-1514",
+    "GP-1591",
+    "GP-1662",
+    "GP-1863",
+    "GP-1881",
+    "GP-1889",
+    "GP-1981",
+    "GP-2139",
+    "GP-2178",
+    "GP-2186",
+    "GP-2191",
+    "GP-2397",
+    "YT-0109"
+   ],
+   "evidence_ids": [
+    "EV216",
+    "EV217",
+    "EV218"
+   ],
+   "rank_by_frequency": 6
+  },
+  {
+   "unmet_need_id": "N07",
+   "name": "Flexible splits: shares, percentages, items, exclusions",
+   "definition": "Splitting the way the group actually splits: by shares or percentage, by item from a receipt, or leaving some people out.",
+   "n_reviews": 57,
+   "pct_of_dataset": 2.0,
+   "by_source": {
+    "Google Play Store": 51,
+    "YouTube": 2,
+    "Articles and blogs": 2,
+    "Reddit": 2
+   },
+   "sentiment": {
+    "Positive": {
+     "n": 28,
+     "pct": 49.1
+    },
+    "Negative": {
+     "n": 6,
+     "pct": 10.5
+    },
+    "Neutral": {
+     "n": 4,
+     "pct": 7.0
+    },
+    "Mixed": {
+     "n": 19,
+     "pct": 33.3
+    },
+    "Uncertain": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "group_types": {
+    "Friends (general)": 18,
+    "Trips and holidays": 9,
+    "Flatmates and shared homes": 6,
+    "Couples and partners": 3,
+    "Family": 2
+   },
+   "alternatives_mentioned_in_these_reviews_rule_based": {
+    "Payment apps (UPI, Google Pay, PhonePe, Paytm, PayPal, Venmo, bank transfer)": 1,
+    "Spreadsheets, notes and chat groups (Excel, Sheets, WhatsApp)": 8
+   },
+   "settling_relevance": {
+    "stays_open_pct": 3.5,
+    "stays_open_items": 2,
+    "talks_about_settling_pct": 29.8,
+    "baseline_talks_about_settling_pct": 35.3
+   },
+   "rule_precision_estimate": 0.75,
+   "linked_opportunity": "O6",
+   "review_ids": [
+    "AR-0027",
+    "AR-0065",
+    "GP-0106",
+    "GP-0246",
+    "GP-0251",
+    "GP-0254",
+    "GP-0345",
+    "GP-0362",
+    "GP-0365",
+    "GP-0383",
+    "GP-0384",
+    "GP-0415",
+    "GP-0420",
+    "GP-0480",
+    "GP-0485",
+    "GP-0503",
+    "GP-0582",
+    "GP-0612",
+    "GP-0618",
+    "GP-0684",
+    "GP-0697",
+    "GP-0714",
+    "GP-0753",
+    "GP-0830",
+    "GP-0859",
+    "GP-0908",
+    "GP-1031",
+    "GP-1106",
+    "GP-1166",
+    "GP-1205",
+    "GP-1251",
+    "GP-1266",
+    "GP-1296",
+    "GP-1406",
+    "GP-1429",
+    "GP-1477",
+    "GP-1492",
+    "GP-1509",
+    "GP-1515",
+    "GP-1527",
+    "GP-1594",
+    "GP-1703",
+    "GP-1915",
+    "GP-1919",
+    "GP-1980",
+    "GP-2089",
+    "GP-2096",
+    "GP-2114",
+    "GP-2153",
+    "GP-2158",
+    "GP-2216",
+    "GP-2317",
+    "GP-2397",
+    "RD-0064",
+    "RD-0100",
+    "YT-0017",
+    "YT-0097"
+   ],
+   "evidence_ids": [
+    "EV002",
+    "EV188",
+    "EV206"
+   ],
+   "rank_by_frequency": 7
+  },
+  {
+   "unmet_need_id": "N01",
+   "name": "Reminders or follow-up on unpaid balances",
+   "definition": "People ask the app to remind or message the person who owes. Some ask for automatic reminders, which this brief rules out as a solution; the need underneath is that asking should not fall on the person owed.",
+   "n_reviews": 56,
+   "pct_of_dataset": 2.0,
+   "by_source": {
+    "Google Play Store": 39,
+    "YouTube": 0,
+    "Articles and blogs": 6,
+    "Reddit": 11
+   },
+   "sentiment": {
+    "Positive": {
+     "n": 26,
+     "pct": 46.4
+    },
+    "Negative": {
+     "n": 4,
+     "pct": 7.1
+    },
+    "Neutral": {
+     "n": 9,
+     "pct": 16.1
+    },
+    "Mixed": {
+     "n": 17,
+     "pct": 30.4
+    },
+    "Uncertain": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "group_types": {
+    "Friends (general)": 20,
+    "Flatmates and shared homes": 8,
+    "Trips and holidays": 7,
+    "Couples and partners": 3,
+    "Family": 3
+   },
+   "alternatives_mentioned_in_these_reviews_rule_based": {
+    "Payment apps (UPI, Google Pay, PhonePe, Paytm, PayPal, Venmo, bank transfer)": 4,
+    "Spreadsheets, notes and chat groups (Excel, Sheets, WhatsApp)": 5,
+    "Cash and settling on the spot, or one person fronting everything": 1
+   },
+   "settling_relevance": {
+    "stays_open_pct": 16.1,
+    "stays_open_items": 9,
+    "talks_about_settling_pct": 100.0,
+    "baseline_talks_about_settling_pct": 35.3
+   },
+   "rule_precision_estimate": 0.75,
+   "linked_opportunity": "O1",
+   "review_ids": [
+    "AR-0006",
+    "AR-0009",
+    "AR-0052",
+    "AR-0072",
+    "AR-0082",
+    "AR-0088",
+    "GP-0007",
+    "GP-0022",
+    "GP-0038",
+    "GP-0073",
+    "GP-0220",
+    "GP-0382",
+    "GP-0456",
+    "GP-0483",
+    "GP-0499",
+    "GP-0533",
+    "GP-0539",
+    "GP-0678",
+    "GP-0704",
+    "GP-0747",
+    "GP-0771",
+    "GP-0820",
+    "GP-0850",
+    "GP-0929",
+    "GP-0942",
+    "GP-0949",
+    "GP-1116",
+    "GP-1118",
+    "GP-1128",
+    "GP-1160",
+    "GP-1186",
+    "GP-1363",
+    "GP-1416",
+    "GP-1444",
+    "GP-1465",
+    "GP-1498",
+    "GP-1502",
+    "GP-1509",
+    "GP-1618",
+    "GP-1621",
+    "GP-1842",
+    "GP-1856",
+    "GP-2180",
+    "GP-2299",
+    "GP-2405",
+    "RD-0001",
+    "RD-0005",
+    "RD-0017",
+    "RD-0058",
+    "RD-0066",
+    "RD-0093",
+    "RD-0126",
+    "RD-0143",
+    "RD-0147",
+    "RD-0152",
+    "RD-0157"
+   ],
+   "evidence_ids": [
+    "EV018",
+    "EV038",
+    "EV195"
+   ],
+   "rank_by_frequency": 8
+  },
+  {
+   "unmet_need_id": "N08",
+   "name": "Include people who do not use the app",
+   "definition": "Adding someone without making them install, sign up or give an email or phone number.",
+   "n_reviews": 40,
+   "pct_of_dataset": 1.4,
+   "by_source": {
+    "Google Play Store": 38,
+    "YouTube": 0,
+    "Articles and blogs": 1,
+    "Reddit": 1
+   },
+   "sentiment": {
+    "Positive": {
+     "n": 8,
+     "pct": 20.0
+    },
+    "Negative": {
+     "n": 11,
+     "pct": 27.5
+    },
+    "Neutral": {
+     "n": 1,
+     "pct": 2.5
+    },
+    "Mixed": {
+     "n": 20,
+     "pct": 50.0
+    },
+    "Uncertain": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "group_types": {
+    "Friends (general)": 12,
+    "Trips and holidays": 7,
+    "Couples and partners": 3,
+    "Flatmates and shared homes": 2,
+    "Family": 1
+   },
+   "alternatives_mentioned_in_these_reviews_rule_based": {
+    "Other splitting apps (Splid, Tricount, Settle Up, Splitkaro and similar)": 1,
+    "Payment apps (UPI, Google Pay, PhonePe, Paytm, PayPal, Venmo, bank transfer)": 1,
+    "Spreadsheets, notes and chat groups (Excel, Sheets, WhatsApp)": 3
+   },
+   "settling_relevance": {
+    "stays_open_pct": 0.0,
+    "stays_open_items": 0,
+    "talks_about_settling_pct": 22.5,
+    "baseline_talks_about_settling_pct": 35.3
+   },
+   "rule_precision_estimate": 0.85,
+   "linked_opportunity": "O7",
+   "review_ids": [
+    "AR-0018",
+    "GP-0013",
+    "GP-0027",
+    "GP-0065",
+    "GP-0076",
+    "GP-0101",
+    "GP-0122",
+    "GP-0149",
+    "GP-0257",
+    "GP-0304",
+    "GP-0321",
+    "GP-0381",
+    "GP-0404",
+    "GP-0416",
+    "GP-0465",
+    "GP-0484",
+    "GP-0503",
+    "GP-0524",
+    "GP-0554",
+    "GP-0572",
+    "GP-0724",
+    "GP-0772",
+    "GP-0828",
+    "GP-0845",
+    "GP-1043",
+    "GP-1115",
+    "GP-1147",
+    "GP-1223",
+    "GP-1363",
+    "GP-1523",
+    "GP-1619",
+    "GP-1737",
+    "GP-1910",
+    "GP-2139",
+    "GP-2164",
+    "GP-2198",
+    "GP-2336",
+    "GP-2341",
+    "GP-2382",
+    "RD-0025"
+   ],
+   "evidence_ids": [
+    "EV005",
+    "EV207",
+    "EV208"
+   ],
+   "rank_by_frequency": 9
+  },
+  {
+   "unmet_need_id": "N14",
+   "name": "A less awkward way to ask for money",
+   "definition": "A way to ask that does not feel like asking: gentle wording, a note from the app, or something that does not name the person owed.",
+   "n_reviews": 39,
+   "pct_of_dataset": 1.4,
+   "by_source": {
+    "Google Play Store": 11,
+    "YouTube": 1,
+    "Articles and blogs": 12,
+    "Reddit": 15
+   },
+   "sentiment": {
+    "Positive": {
+     "n": 11,
+     "pct": 28.2
+    },
+    "Negative": {
+     "n": 13,
+     "pct": 33.3
+    },
+    "Neutral": {
+     "n": 4,
+     "pct": 10.3
+    },
+    "Mixed": {
+     "n": 11,
+     "pct": 28.2
+    },
+    "Uncertain": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "group_types": {
+    "Friends (general)": 18,
+    "Trips and holidays": 12,
+    "Flatmates and shared homes": 3,
+    "Family": 3,
+    "Couples and partners": 2
+   },
+   "alternatives_mentioned_in_these_reviews_rule_based": {
+    "Other splitting apps (Splid, Tricount, Settle Up, Splitkaro and similar)": 1,
+    "Payment apps (UPI, Google Pay, PhonePe, Paytm, PayPal, Venmo, bank transfer)": 4,
+    "Spreadsheets, notes and chat groups (Excel, Sheets, WhatsApp)": 3,
+    "Cash and settling on the spot, or one person fronting everything": 2
+   },
+   "settling_relevance": {
+    "stays_open_pct": 33.3,
+    "stays_open_items": 13,
+    "talks_about_settling_pct": 94.9,
+    "baseline_talks_about_settling_pct": 35.3
+   },
+   "rule_precision_estimate": 0.75,
+   "linked_opportunity": "O1",
+   "review_ids": [
+    "AR-0006",
+    "AR-0013",
+    "AR-0023",
+    "AR-0032",
+    "AR-0039",
+    "AR-0063",
+    "AR-0075",
+    "AR-0076",
+    "AR-0078",
+    "AR-0082",
+    "AR-0083",
+    "AR-0085",
+    "GP-0483",
+    "GP-0634",
+    "GP-0775",
+    "GP-0949",
+    "GP-1242",
+    "GP-1363",
+    "GP-1597",
+    "GP-1856",
+    "GP-1975",
+    "GP-2179",
+    "GP-2299",
+    "RD-0001",
+    "RD-0005",
+    "RD-0019",
+    "RD-0022",
+    "RD-0025",
+    "RD-0034",
+    "RD-0041",
+    "RD-0054",
+    "RD-0064",
+    "RD-0071",
+    "RD-0093",
+    "RD-0103",
+    "RD-0156",
+    "RD-0157",
+    "RD-0164",
+    "YT-0155"
+   ],
+   "evidence_ids": [
+    "EV219",
+    "EV220",
+    "EV221"
+   ],
+   "rank_by_frequency": 10
+  },
+  {
+   "unmet_need_id": "N03",
+   "name": "Receiver can confirm or reject a payment",
+   "definition": "The person who is paid wants to confirm it arrived, and not have the other person mark a balance settled alone.",
+   "n_reviews": 33,
+   "pct_of_dataset": 1.2,
+   "by_source": {
+    "Google Play Store": 33,
+    "YouTube": 0,
+    "Articles and blogs": 0,
+    "Reddit": 0
+   },
+   "sentiment": {
+    "Positive": {
+     "n": 9,
+     "pct": 27.3
+    },
+    "Negative": {
+     "n": 6,
+     "pct": 18.2
+    },
+    "Neutral": {
+     "n": 4,
+     "pct": 12.1
+    },
+    "Mixed": {
+     "n": 13,
+     "pct": 39.4
+    },
+    "Uncertain": {
+     "n": 1,
+     "pct": 3.0
+    }
+   },
+   "group_types": {
+    "Friends (general)": 7,
+    "Trips and holidays": 3,
+    "Flatmates and shared homes": 1,
+    "Couples and partners": 1
+   },
+   "alternatives_mentioned_in_these_reviews_rule_based": {
+    "Other splitting apps (Splid, Tricount, Settle Up, Splitkaro and similar)": 1,
+    "Payment apps (UPI, Google Pay, PhonePe, Paytm, PayPal, Venmo, bank transfer)": 2,
+    "Spreadsheets, notes and chat groups (Excel, Sheets, WhatsApp)": 1
+   },
+   "settling_relevance": {
+    "stays_open_pct": 0.0,
+    "stays_open_items": 0,
+    "talks_about_settling_pct": 93.9,
+    "baseline_talks_about_settling_pct": 35.3
+   },
+   "rule_precision_estimate": 0.85,
+   "linked_opportunity": "O3",
+   "review_ids": [
+    "GP-0089",
+    "GP-0110",
+    "GP-0200",
+    "GP-0213",
+    "GP-0290",
+    "GP-0349",
+    "GP-0355",
+    "GP-0370",
+    "GP-0400",
+    "GP-0402",
+    "GP-0445",
+    "GP-0513",
+    "GP-0535",
+    "GP-0703",
+    "GP-0756",
+    "GP-0757",
+    "GP-0767",
+    "GP-0799",
+    "GP-0805",
+    "GP-0876",
+    "GP-0913",
+    "GP-0939",
+    "GP-0965",
+    "GP-1036",
+    "GP-1097",
+    "GP-1140",
+    "GP-1249",
+    "GP-1472",
+    "GP-1486",
+    "GP-1806",
+    "GP-1892",
+    "GP-2154",
+    "GP-2397"
+   ],
+   "evidence_ids": [
+    "EV017",
+    "EV197",
+    "EV198"
+   ],
+   "rank_by_frequency": 11
+  },
+  {
+   "unmet_need_id": "N04",
+   "name": "Part payments and per-expense settling",
+   "definition": "Paying in parts, settling one expense and not another, and seeing which items are paid or unpaid.",
+   "n_reviews": 23,
+   "pct_of_dataset": 0.8,
+   "by_source": {
+    "Google Play Store": 23,
+    "YouTube": 0,
+    "Articles and blogs": 0,
+    "Reddit": 0
+   },
+   "sentiment": {
+    "Positive": {
+     "n": 3,
+     "pct": 13.0
+    },
+    "Negative": {
+     "n": 5,
+     "pct": 21.7
+    },
+    "Neutral": {
+     "n": 5,
+     "pct": 21.7
+    },
+    "Mixed": {
+     "n": 10,
+     "pct": 43.5
+    },
+    "Uncertain": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "group_types": {
+    "Flatmates and shared homes": 4,
+    "Friends (general)": 4,
+    "Couples and partners": 2,
+    "Trips and holidays": 1
+   },
+   "alternatives_mentioned_in_these_reviews_rule_based": {},
+   "settling_relevance": {
+    "stays_open_pct": 0.0,
+    "stays_open_items": 0,
+    "talks_about_settling_pct": 78.3,
+    "baseline_talks_about_settling_pct": 35.3
+   },
+   "rule_precision_estimate": 0.9,
+   "linked_opportunity": "O3",
+   "review_ids": [
+    "GP-0364",
+    "GP-0394",
+    "GP-0463",
+    "GP-0536",
+    "GP-0550",
+    "GP-0644",
+    "GP-0659",
+    "GP-0882",
+    "GP-0930",
+    "GP-0937",
+    "GP-1015",
+    "GP-1058",
+    "GP-1091",
+    "GP-1273",
+    "GP-1284",
+    "GP-1383",
+    "GP-1507",
+    "GP-1619",
+    "GP-1739",
+    "GP-1873",
+    "GP-1951",
+    "GP-2126",
+    "GP-2277"
+   ],
+   "evidence_ids": [
+    "EV199",
+    "EV200",
+    "EV201"
+   ],
+   "rank_by_frequency": 12
+  },
+  {
+   "unmet_need_id": "N05",
+   "name": "Control over who can edit or delete expenses",
+   "definition": "Permissions, an admin, approval before changes, and a history of who changed what.",
+   "n_reviews": 16,
+   "pct_of_dataset": 0.6,
+   "by_source": {
+    "Google Play Store": 16,
+    "YouTube": 0,
+    "Articles and blogs": 0,
+    "Reddit": 0
+   },
+   "sentiment": {
+    "Positive": {
+     "n": 5,
+     "pct": 31.2
+    },
+    "Negative": {
+     "n": 3,
+     "pct": 18.8
+    },
+    "Neutral": {
+     "n": 3,
+     "pct": 18.8
+    },
+    "Mixed": {
+     "n": 5,
+     "pct": 31.2
+    },
+    "Uncertain": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "group_types": {
+    "Friends (general)": 1
+   },
+   "alternatives_mentioned_in_these_reviews_rule_based": {
+    "Spreadsheets, notes and chat groups (Excel, Sheets, WhatsApp)": 1
+   },
+   "settling_relevance": {
+    "stays_open_pct": 0.0,
+    "stays_open_items": 0,
+    "talks_about_settling_pct": 25.0,
+    "baseline_talks_about_settling_pct": 35.3
+   },
+   "rule_precision_estimate": 0.9,
+   "linked_opportunity": "O4",
+   "review_ids": [
+    "GP-0237",
+    "GP-0286",
+    "GP-0317",
+    "GP-0340",
+    "GP-0391",
+    "GP-0501",
+    "GP-0693",
+    "GP-0799",
+    "GP-0878",
+    "GP-1209",
+    "GP-1239",
+    "GP-1266",
+    "GP-1325",
+    "GP-1344",
+    "GP-1500",
+    "GP-1729"
+   ],
+   "evidence_ids": [
+    "EV202",
+    "EV203",
+    "EV204"
+   ],
+   "rank_by_frequency": 13
+  },
+  {
+   "unmet_need_id": "N11",
+   "name": "Recurring bills and shared subscriptions",
+   "definition": "Rent, utilities and subscriptions that repeat every month without being re-entered.",
+   "n_reviews": 6,
+   "pct_of_dataset": 0.2,
+   "by_source": {
+    "Google Play Store": 6,
+    "YouTube": 0,
+    "Articles and blogs": 0,
+    "Reddit": 0
+   },
+   "sentiment": {
+    "Positive": {
+     "n": 4,
+     "pct": 66.7
+    },
+    "Negative": {
+     "n": 1,
+     "pct": 16.7
+    },
+    "Neutral": {
+     "n": 1,
+     "pct": 16.7
+    },
+    "Mixed": {
+     "n": 0,
+     "pct": 0.0
+    },
+    "Uncertain": {
+     "n": 0,
+     "pct": 0.0
+    }
+   },
+   "group_types": {
+    "Trips and holidays": 2,
+    "Flatmates and shared homes": 2
+   },
+   "alternatives_mentioned_in_these_reviews_rule_based": {},
+   "settling_relevance": {
+    "stays_open_pct": 0.0,
+    "stays_open_items": 0,
+    "talks_about_settling_pct": 33.3,
+    "baseline_talks_about_settling_pct": 35.3
+   },
+   "rule_precision_estimate": 0.8,
+   "linked_opportunity": "O6",
+   "review_ids": [
+    "GP-0283",
+    "GP-0463",
+    "GP-0649",
+    "GP-0949",
+    "GP-2356",
+    "GP-2376"
+   ],
+   "evidence_ids": [
+    "EV212",
+    "EV213",
+    "EV214"
+   ],
+   "rank_by_frequency": 14
+  }
+ ],
+ "method": "Fourteen need types come from recurring requests and frustrations (phrase scans and reading). A review counts for a need only if it matches the need's phrases and asks for something or complains (request words, or a Negative or Mixed label). Counts are indicative; rule_precision_estimate is the share of randomly read matches that really expressed the need.",
+ "illustrative_evidence_ids": [
+  "EV006",
+  "EV004",
+  "EV196",
+  "EV013",
+  "EV009",
+  "EV216",
+  "EV002",
+  "EV018"
+ ]
+}

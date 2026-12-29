@@ -1,0 +1,204 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2026-12-28T14:56:25+00:00",
+ "product": "Splitwise",
+ "business_metric": "Percentage of shared expenses fully settled within 7 days of being added",
+ "dataset": {
+  "reviews_analysed": 2837,
+  "master_file": "output/splitwise_discovery_master.csv",
+  "date_range": {
+   "earliest": "2012-01-16",
+   "latest": "2026-12-18"
+  },
+  "by_source": [
+   {
+    "source": "Google Play Store",
+    "n": 2413,
+    "pct": 85.1
+   },
+   {
+    "source": "YouTube",
+    "n": 156,
+    "pct": 5.5
+   },
+   {
+    "source": "Articles and blogs",
+    "n": 89,
+    "pct": 3.1
+   },
+   {
+    "source": "Reddit",
+    "n": 179,
+    "pct": 6.3
+   }
+  ],
+  "sentiment": {
+   "Positive": {
+    "n": 1225,
+    "pct": 43.2
+   },
+   "Negative": {
+    "n": 489,
+    "pct": 17.2
+   },
+   "Neutral": {
+    "n": 353,
+    "pct": 12.4
+   },
+   "Mixed": {
+    "n": 711,
+    "pct": 25.1
+   },
+   "Uncertain": {
+    "n": 59,
+    "pct": 2.1
+   }
+  },
+  "rating": {
+   "rated_reviews": 2413,
+   "mean": 3.33,
+   "pct_1_2_star": 28.7,
+   "distribution": {
+    "1": 327,
+    "2": 366,
+    "3": 504,
+    "4": 609,
+    "5": 607
+   }
+  },
+  "group_type_stated": 1401,
+  "settle_method_stated": 536
+ },
+ "headline_metrics": {
+  "themes": [
+   {
+    "theme_id": "T3",
+    "name": "Settling up in practice: how the money actually moves and gets recorded",
+    "review_count": 808,
+    "pct_of_dataset": 28.5
+   },
+   {
+    "theme_id": "T5",
+    "name": "What already works: a clear record, fewer arguments, easy settling",
+    "review_count": 962,
+    "pct_of_dataset": 33.9
+   },
+   {
+    "theme_id": "T1",
+    "name": "Adding and recording expenses: effort, split rules, who must be in the app, and the free-tier cap",
+    "review_count": 575,
+    "pct_of_dataset": 20.3
+   },
+   {
+    "theme_id": "T2",
+    "name": "Trusting the balance: wrong totals, sync, edits and unclear debts",
+    "review_count": 624,
+    "pct_of_dataset": 22.0
+   },
+   {
+    "theme_id": "T4",
+    "name": "Chasing, reminders and awkwardness: who asks, who pays late",
+    "review_count": 268,
+    "pct_of_dataset": 9.4
+   }
+  ],
+  "return_behaviour": [
+   {
+    "class": "Settles quickly",
+    "n": 1416,
+    "pct_of_dataset": 49.9,
+    "by_basis": {
+     "Stated": 33,
+     "Signalled": 7,
+     "Inferred": 1376
+    }
+   },
+   {
+    "class": "Stays open",
+    "n": 1209,
+    "pct_of_dataset": 42.6,
+    "by_basis": {
+     "Stated": 54,
+     "Signalled": 45,
+     "Inferred": 1110
+    }
+   },
+   {
+    "class": "Insufficient Evidence",
+    "n": 212,
+    "pct_of_dataset": 7.5,
+    "by_basis": {}
+   }
+  ],
+  "top_findings": [
+   {
+    "finding_id": "F1",
+    "title": "Getting paid back depends on someone asking, and people avoid asking",
+    "reviews": 268
+   },
+   {
+    "finding_id": "F2",
+    "title": "Settling is where the balance meets real money, and the hand-off is clumsy",
+    "reviews": 808
+   },
+   {
+    "finding_id": "F3",
+    "title": "A balance people doubt is not a balance people pay",
+    "reviews": 624
+   }
+  ],
+  "top_opportunities": [
+   {
+    "opportunity_id": "O2",
+    "title": "Make 'who pays whom, how much, and how' unmistakable at the end",
+    "priority": "High",
+    "score": 0.883
+   },
+   {
+    "opportunity_id": "O1",
+    "title": "Help the person who is owed to ask, without it feeling like asking",
+    "priority": "High",
+    "score": 0.781
+   },
+   {
+    "opportunity_id": "O9",
+    "title": "A group view of what is still open, and a clear way to close it",
+    "priority": "High",
+    "score": 0.727
+   },
+   {
+    "opportunity_id": "O4",
+    "title": "Balances people can trust: no silent changes, wrong totals or lost payments",
+    "priority": "Medium",
+    "score": 0.693
+   },
+   {
+    "opportunity_id": "O5",
+    "title": "Make recording an expense quick enough to do in the moment",
+    "priority": "Medium",
+    "score": 0.619
+   }
+  ],
+  "reviews_with_at_least_one_theme": 2120
+ },
+ "method": {
+  "summary": "Phrase-rule coding of every item (24 problem and praise codes, 14 unmet needs, alternatives, group types and payment methods), with settling-speed statements, roles and quotes read and labelled by hand by the analyst (Claude); every count and score is computed in code. No language model produced these numbers. The same engine runs live on an uploaded file, where a language model reads each comment.",
+  "validation": "Rule precision was spot-checked on randomly read matches per code, and sentiment labels were compared with a hand-read random sample. The engine's live output was compared with a hand-labelled golden set (see the AI Evidence Log and the Golden data set page)."
+ },
+ "files": [
+  "overview.json",
+  "themes.json",
+  "findings.json",
+  "questions.json",
+  "behaviour.json",
+  "alternatives.json",
+  "segments.json",
+  "unmet_needs.json",
+  "opportunities.json",
+  "evidence.json",
+  "limitations.json",
+  "reviews.json",
+  "trust.json",
+  "manifest.json"
+ ]
+}

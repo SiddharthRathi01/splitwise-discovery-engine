@@ -1,0 +1,301 @@
+{
+ "schema_version": "1.0",
+ "generated_at": "2026-12-28T14:56:25+00:00",
+ "dataset_reviews": 2837,
+ "questions": [
+  {
+   "question": "Why do people add shared expenses to an app, and what do they expect to happen next?",
+   "summary": "People add expenses to stop remembering and calculating: 313 items praise having a clear record of who owes whom, 31 praise fewer arguments and awkward moments, and 797 say it is easy. What they expect next is that the app works out who pays whom and that the group can see it ('We always knew where we stood'). Few say they expect it to get them paid: only 65 praise the settling step itself, and 237 talk about payment methods, mostly asking for more.",
+   "evidence_strength": "strong",
+   "gaps": [
+    "Reviews of the app explain why people started using it, not why a particular expense was added.",
+    "Expectations about what happens after adding are stated mostly as complaints when they are not met."
+   ],
+   "evidence_ids": [
+    "EV300",
+    "EV301",
+    "EV309",
+    "EV310",
+    "EV314",
+    "EV315",
+    "EV256",
+    "EV319",
+    "EV325",
+    "EV326"
+   ],
+   "question_id": "Q1"
+  },
+  {
+   "question": "What happens between an expense being added and it being settled?",
+   "summary": "Reviews describe a short list of things: the app shows the balance, someone has to decide to pay (often after the trip or at month end), payment happens in another app or in cash, and someone records it. The step people complain about is the last one: 17 describe settlements that reverse or do not register, 55 say the person paid cannot confirm, and 182 ask for reminders. Between adding and settling, the stories are mostly about waiting: 99 describe people who forget, avoid, delay or never pay.",
+   "evidence_strength": "moderate",
+   "gaps": [
+    "Only 139 of 2,837 items (4.9%) say anything about how long settling took."
+   ],
+   "evidence_ids": [
+    "EV086",
+    "EV083",
+    "EV084",
+    "EV090",
+    "EV093",
+    "EV092"
+   ],
+   "question_id": "Q2"
+  },
+  {
+   "question": "What makes some expenses settle within days and others stay open for months?",
+   "summary": "The reviews that speak to it point to people more than to the app. Balances stay open when the person owed does not want to ask (awkwardness, avoiding confrontation), when the person who owes forgets or delays, when amounts are small, when the group expects things to even out, and when the number is in doubt. Balances settle quickly when the group has an agreed moment (end of the trip, month end), when the amounts are clear and when payment is easy. Of 139 items that say anything, 99 describe open balances and 40 quick settling; the quiet majority leave no trace.",
+   "evidence_strength": "weak",
+   "gaps": [
+    "40 items describe quick settling, too few to say what separates it from the rest.",
+    "Expenses that settle quietly leave no trace, so this must be tested with people who settle quickly and people who do not."
+   ],
+   "evidence_ids": [
+    "EV043",
+    "EV044",
+    "EV049",
+    "EV162",
+    "EV157",
+    "EV155",
+    "EV175"
+   ],
+   "question_id": "Q3"
+  },
+  {
+   "question": "How do people settle in practice (in the app, directly through UPI, in cash), and what do they do afterwards?",
+   "summary": "People pay outside the app and record it: 294 reviews mention recording or marking a payment, 96 mention UPI or Indian payment apps, 147 PayPal or Venmo, 59 cash and 31 bank transfer. In India, one article says most expense apps do not move money: people 'pay via UPI in your payment app and simply mark those transfers as settled'. What they do afterwards is mark the balance settled, and the reviews that complain describe that step going wrong or being one-sided.",
+   "settle_methods": [
+    {
+     "method": "UPI and Indian payment apps",
+     "mentions": 96
+    },
+    {
+     "method": "PayPal, Venmo and international apps",
+     "mentions": 147
+    },
+    {
+     "method": "Cash",
+     "mentions": 59
+    },
+    {
+     "method": "Bank transfer",
+     "mentions": 31
+    },
+    {
+     "method": "Recorded as paid in the app",
+     "mentions": 294
+    }
+   ],
+   "evidence_strength": "moderate",
+   "gaps": [
+    "Reviews name payment methods mostly when asking for more, so counts show what is discussed, not what is used."
+   ],
+   "evidence_ids": [
+    "EV333",
+    "EV334",
+    "EV335",
+    "EV336",
+    "EV337",
+    "EV338",
+    "EV339",
+    "EV340"
+   ],
+   "question_id": "Q4"
+  },
+  {
+   "question": "Who in a group tends to pay first, who settles last, and how do people describe their own role?",
+   "summary": "Descriptions fall into five roles: people who pay first and collect later (16 examples read), people who take turns paying, people who chase or remind, people who forget or put off paying (describing themselves), and people who prefer that everyone pays for their own. The person who pays first also becomes the one who asks, and says so ('one person usually ends up paying for everything and chasing everyone else'). Almost no one describes themselves as the last to settle, and when they do it is about forgetting or expecting it to even out.",
+   "evidence_strength": "weak",
+   "gaps": [
+    "Role descriptions are rare; they appear in a few dozen items, most on YouTube, Reddit and in articles.",
+    "Few people describe their own slowness; most describe others'."
+   ],
+   "evidence_ids": [
+    "EV244",
+    "EV245",
+    "EV256",
+    "EV257",
+    "EV090",
+    "EV095",
+    "EV083",
+    "EV129",
+    "EV269",
+    "EV270"
+   ],
+   "question_id": "Q5"
+  },
+  {
+   "question": "What do people check, trust or doubt about the balances they see?",
+   "summary": "People check the total against a manual calculation ('when I calculate manually...'), check who paid, and doubt balances that change after an edit, show an amount to someone who never bought from them (simplified debts), or reverse after settling. 45 items say totals look wrong, 135 describe sync problems or vanishing entries, 100 want edit control or history and 99 are confused by simplified debts. What they trust is the record when everyone can see it and nobody can change it silently.",
+   "evidence_strength": "strong",
+   "gaps": [
+    "What people check outside the app is rarely described."
+   ],
+   "evidence_ids": [
+    "EV008",
+    "EV009",
+    "EV010",
+    "EV011",
+    "EV012",
+    "EV013"
+   ],
+   "question_id": "Q6"
+  },
+  {
+   "question": "What do people say to each other, outside the app, about money owed?",
+   "summary": "Mostly they do not say it. People describe avoiding the conversation, not wanting 'to spoil relations', letting the bill go, or having the app say it for them. Where they do talk, guidance says to agree the rules before the trip and to raise late payments calmly in private. 16 reviews mention WhatsApp, almost all asking for reminders or statements to go through it. What is left unsaid is the amount owed after a few weeks. Reddit threads add what people do say: they post the split in the group chat, ask everyone to send their share before the bill is paid, remind once a month, or stop paying first until the other person pays.",
+   "evidence_strength": "weak",
+   "gaps": [
+    "Conversation outside the app is mostly invisible in app reviews; YouTube comments, Reddit threads and articles hold most of what exists."
+   ],
+   "evidence_ids": [
+    "EV131",
+    "EV160",
+    "EV173",
+    "EV211",
+    "EV164",
+    "EV140",
+    "EV294",
+    "EV295"
+   ],
+   "question_id": "Q7"
+  },
+  {
+   "question": "How do these patterns differ across group types, group size and amounts involved?",
+   "summary": "Group type is clear in 49.4% of items: trips and holidays (608), friends in general (834), couples (101), flatmates (233), family (95) and colleagues (27). Trips are about settling once at the end; flatmates and couples are about recurring bills and ongoing balances, where balances reappear and edits matter more. Group size is stated in 219 items and amounts almost never, so those comparisons cannot be made from this data.",
+   "evidence_strength": "weak",
+   "gaps": [
+    "Group type is inferred from keywords; a review can name several.",
+    "Group size and amounts are rarely stated."
+   ],
+   "evidence_ids": [
+    "EV222",
+    "EV119",
+    "EV020",
+    "EV148",
+    "EV223",
+    "EV224"
+   ],
+   "question_id": "Q8"
+  },
+  {
+   "question": "What unmet needs emerge consistently across conversations?",
+   "summary": "The most frequent unmet needs are free use for regular groups (247), several currencies on one trip (112), pay inside the app with upi or local payment methods (108), a clearer group view of who owes whom (88), balances that stay accurate and in sync (67), export, reports and personal expense tracking (61). Two ask for what the brief rules out as a solution (automatic reminders, changes to payments), which tells us the need is real but the answer has to be different. The rest are about recording and trusting the balance.",
+   "unmet_needs": [
+    {
+     "unmet_need_id": "N09",
+     "name": "Free use for regular groups (no daily cap)",
+     "n_reviews": 247,
+     "pct_of_dataset": 8.7,
+     "linked_opportunity": "O8"
+    },
+    {
+     "unmet_need_id": "N10",
+     "name": "Several currencies on one trip",
+     "n_reviews": 112,
+     "pct_of_dataset": 3.9,
+     "linked_opportunity": "O6"
+    },
+    {
+     "unmet_need_id": "N02",
+     "name": "Pay inside the app with UPI or local payment methods",
+     "n_reviews": 108,
+     "pct_of_dataset": 3.8,
+     "linked_opportunity": "O2"
+    },
+    {
+     "unmet_need_id": "N12",
+     "name": "A clearer group view of who owes whom",
+     "n_reviews": 88,
+     "pct_of_dataset": 3.1,
+     "linked_opportunity": "O9"
+    },
+    {
+     "unmet_need_id": "N06",
+     "name": "Balances that stay accurate and in sync",
+     "n_reviews": 67,
+     "pct_of_dataset": 2.4,
+     "linked_opportunity": "O4"
+    },
+    {
+     "unmet_need_id": "N13",
+     "name": "Export, reports and personal expense tracking",
+     "n_reviews": 61,
+     "pct_of_dataset": 2.2,
+     "linked_opportunity": "O9"
+    },
+    {
+     "unmet_need_id": "N07",
+     "name": "Flexible splits: shares, percentages, items, exclusions",
+     "n_reviews": 57,
+     "pct_of_dataset": 2.0,
+     "linked_opportunity": "O6"
+    },
+    {
+     "unmet_need_id": "N01",
+     "name": "Reminders or follow-up on unpaid balances",
+     "n_reviews": 56,
+     "pct_of_dataset": 2.0,
+     "linked_opportunity": "O1"
+    },
+    {
+     "unmet_need_id": "N08",
+     "name": "Include people who do not use the app",
+     "n_reviews": 40,
+     "pct_of_dataset": 1.4,
+     "linked_opportunity": "O7"
+    },
+    {
+     "unmet_need_id": "N14",
+     "name": "A less awkward way to ask for money",
+     "n_reviews": 39,
+     "pct_of_dataset": 1.4,
+     "linked_opportunity": "O1"
+    },
+    {
+     "unmet_need_id": "N03",
+     "name": "Receiver can confirm or reject a payment",
+     "n_reviews": 33,
+     "pct_of_dataset": 1.2,
+     "linked_opportunity": "O3"
+    },
+    {
+     "unmet_need_id": "N04",
+     "name": "Part payments and per-expense settling",
+     "n_reviews": 23,
+     "pct_of_dataset": 0.8,
+     "linked_opportunity": "O3"
+    },
+    {
+     "unmet_need_id": "N05",
+     "name": "Control over who can edit or delete expenses",
+     "n_reviews": 16,
+     "pct_of_dataset": 0.6,
+     "linked_opportunity": "O4"
+    },
+    {
+     "unmet_need_id": "N11",
+     "name": "Recurring bills and shared subscriptions",
+     "n_reviews": 6,
+     "pct_of_dataset": 0.2,
+     "linked_opportunity": "O6"
+    }
+   ],
+   "evidence_strength": "strong",
+   "gaps": [
+    "Counts are indicative: need flags are rule-based (see unmet_needs.json for measured precision)."
+   ],
+   "evidence_ids": [
+    "EV006",
+    "EV004",
+    "EV196",
+    "EV013",
+    "EV009",
+    "EV216",
+    "EV002",
+    "EV018"
+   ],
+   "question_id": "Q9"
+  }
+ ]
+}

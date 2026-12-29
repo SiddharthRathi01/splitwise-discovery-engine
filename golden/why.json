@@ -1,0 +1,5 @@
+{
+  "GP-0318": ["Rejected", "It is a feature request. It says nothing about how fast money gets settled, so the engine's Settles quickly reading claims more than the comment says. Kept: Neutral, Insufficient Evidence."],
+  "RD-0132": ["Rejected", "The writer is asking a question about why someone has not paid. It does not say the balance stayed open or for how long, and it reads as a question, not a complaint. Kept: Neutral, Insufficient Evidence."],
+  "GP-1310": ["Corrected", "A happy 5-star review with a suggestion. The writer says people who are uncomfortable asking for their money back are left with just numbers, which points to balances staying open. The engine predicted Settles quickly from the five stars. Corrected the settling speed to Stays open; Positive was right."]
+}
